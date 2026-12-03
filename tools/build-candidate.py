@@ -19,6 +19,7 @@ if f"$this->version = '{version}';" not in entry.read_text():
     raise SystemExit("Version mismatch")
 
 files = [entry, *(root / name for name in ("config.xml", "index.php", "README.md", "TAX_COVERAGE.md", "LICENSE", "logo.png"))]
+files.extend(sorted(root.glob("README.[a-z][a-z].md")))
 runtime_types = {"src": {".php"}, "translations": {".php", ".xlf"}, "views": {".css", ".js", ".tpl"}}
 for directory, suffixes in runtime_types.items():
     for path in (root / directory).rglob("*"):
