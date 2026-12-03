@@ -1,0 +1,153 @@
+/* VAT profile management. The shared shell is loaded from portfolio-admin.css. */
+.jooim-vat-admin .jooim-vat-state { margin: 0 0 20px; }
+
+.jooim-vat-inline-actions,
+.jooim-vat-row-actions,
+.jooim-vat-form-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+
+.jooim-vat-list-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.jooim-vat-admin .jooim-vat-list-heading h3 { margin-bottom: 0 !important; }
+.jooim-vat-admin .jooim-vat-add-profile { display: inline-flex; align-items: center; gap: 6px; }
+.jooim-vat-table-wrap { max-width: 100%; overflow-x: auto; border: 1px solid var(--jb-border); border-radius: 10px; }
+.jooim-vat-admin .jooim-vat-table { min-width: 725px; margin: 0; }
+.jooim-vat-admin .jooim-vat-table th,
+.jooim-vat-admin .jooim-vat-table td { padding: 12px 14px; vertical-align: middle; overflow-wrap: anywhere; }
+.jooim-vat-admin .jooim-vat-table thead th {
+    background: #f4f8fb;
+    color: var(--jb-muted);
+    overflow-wrap: normal;
+    text-align: left;
+}
+.jooim-vat-admin .jooim-vat-table th:first-child { min-width: 145px; }
+.jooim-vat-admin .jooim-vat-table td:nth-child(3),
+.jooim-vat-admin .jooim-vat-table td:nth-child(4) { overflow-wrap: normal; }
+.jooim-vat-admin .jooim-vat-table tbody tr:nth-child(even) { background: var(--jb-surface-soft); }
+.jooim-vat-admin .jooim-vat-table th:last-child,
+.jooim-vat-admin .jooim-vat-table td:last-child { text-align: right; }
+.jooim-vat-admin .jooim-vat-table .jooim-vat-empty { text-align: left; color: var(--jb-muted); }
+.jooim-vat-row-actions { justify-content: flex-end; flex-wrap: nowrap; }
+
+.jooim-vat-admin .jooim-vat-icon-action {
+    display: inline-flex;
+    width: 42px;
+    min-width: 42px;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+.jooim-vat-back { display: inline-block; margin-bottom: 16px; color: var(--jb-primary); }
+
+.jooim-vat-editor { max-width: 900px; }
+.jooim-vat-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 28px; }
+.jooim-vat-field { min-width: 0; }
+.jooim-vat-admin label { display: block; margin: 0 0 9px; font-weight: 600; }
+.jooim-vat-form-actions { justify-content: flex-end; margin-top: 28px; padding-top: 20px; border-top: 1px solid #e2eaf0; }
+
+.jooim-vat-manual-fields dt { margin-top: 12px; font-weight: 650; }
+.jooim-vat-manual-fields dd { margin: 4px 0 0; color: var(--jb-muted); }
+.jooim-vat-dialog { max-width: min(460px, calc(100vw - 32px)); padding: 24px; border: 1px solid var(--jb-border); border-radius: 14px; color: var(--jb-ink); }
+.jooim-vat-dialog::backdrop { background: rgba(18, 48, 71, .45); }
+.jooim-vat-dialog .jooim-vat-inline-actions { justify-content: flex-end; }
+
+@media (max-width: 700px) {
+    .jooim-vat-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+    .jooim-vat-form-actions .btn { flex: 1 1 140px; }
+}
+
+.jooim-vat-admin .jooim-vat-editor input[readonly] {
+    background: var(--jb-surface-soft) !important;
+}
+
+.jooim-vat-editor-groups {
+    display: grid;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.jooim-vat-editor-group {
+    padding: 14px 16px;
+    border: 1px solid var(--jb-border);
+    border-radius: 10px;
+}
+
+.jooim-vat-editor-group > summary {
+    color: var(--jb-ink);
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.jooim-vat-editor-group > p { margin: 12px 0; }
+
+.jooim-vat-editor-row {
+    margin-bottom: 12px;
+    padding: 14px;
+    border: 1px solid var(--jb-border);
+    border-radius: 8px;
+    background: var(--jb-surface-soft);
+}
+
+.jooim-vat-editor-row [data-vat-remove-row] { margin-top: 12px; }
+
+.jooim-vat-number-section {
+    margin-top: 24px;
+    padding: 14px 16px;
+    border: 1px solid var(--jb-border);
+    border-radius: 10px;
+}
+
+.jooim-vat-number-section p { margin: 10px 0 0; }
+
+.jooim-vat-admin .jooim-vat-checkout {
+    margin-bottom: 24px;
+    padding: 18px;
+    border: 1px solid #d6e1ea;
+    border-radius: 10px;
+}
+
+.jooim-vat-admin .jooim-vat-table-wrap {
+    margin-bottom: 24px;
+}
+
+.jooim-vat-readiness { min-width: 205px; }
+.jooim-vat-readiness-ready { color: #176445; }
+.jooim-vat-readiness-pending { color: #79500e; }
+
+.jooim-vat-readiness-detail,
+.jooim-vat-readiness-action {
+    display: block;
+    margin-top: 4px;
+}
+
+.jooim-vat-admin .jooim-vat-readiness-action { color: var(--jb-primary); text-decoration: underline; }
+
+.jooim-vat-manual { max-width: 900px; }
+.jooim-vat-manual > h3:not(:first-child) { margin-top: 28px !important; }
+.jooim-vat-manual-steps { padding-inline-start: 22px; }
+.jooim-vat-manual-steps li { padding-inline-start: 4px; margin-bottom: 14px; }
+.jooim-vat-manual-steps p { margin: 4px 0 0; }
+.jooim-vat-manual > details { margin-top: 22px; }
+
+.jooim-vat-checkout .jooim-vat-payments {
+    min-width: 0;
+    margin: 0 0 16px;
+    padding: 12px 16px;
+    border: 1px solid #d5e0ea;
+    border-radius: 8px;
+}
+.jooim-vat-checkout .jooim-vat-payments legend {
+    width: auto;
+    margin: 0;
+    padding: 0 4px;
+    border: 0;
+    color: #123047;
+    font-size: 14px;
+    font-weight: 600;
+}
+.jooim-vat-checkout .jooim-vat-payments label {
+    display: block;
+    margin: 0 0 6px;
+}
+.jooim-vat-checkout .jooim-vat-payments small {
+    display: inline-block;
+    margin-left: 6px;
+}

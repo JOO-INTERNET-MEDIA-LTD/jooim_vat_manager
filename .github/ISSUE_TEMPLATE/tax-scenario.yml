@@ -1,0 +1,45 @@
+name: Tax scenario or checkout discrepancy
+description: Report an unexpected tax decision or a mismatch between checkout and the order.
+title: "[Tax] "
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: Module, PrestaShop and PHP versions
+      placeholder: "1.00.00, PrestaShop 9.2.1, PHP 8.4"
+    validations:
+      required: true
+  - type: dropdown
+    id: jurisdiction
+    attributes:
+      label: Destination market
+      options:
+        - European Union
+        - Great Britain
+        - Northern Ireland
+        - Canada
+        - Norway
+        - Other or multiple markets
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Synthetic reproduction
+      description: Include the dispatch and delivery tax areas, transaction date, B2B or B2C, product category, currency and amounts. Include the province for Canada. For a checkout report, identify the carrier type and payment module. For a rules report, you can paste a synthetic JSON case from the scenario checker.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Actual and expected results
+      description: Include the tax components, amount, and an official source if available. State where a mismatch appears in checkout, payment, order or invoice.
+    validations:
+      required: true
+  - type: checkboxes
+    id: data
+    attributes:
+      label: Public report
+      options:
+        - label: I used synthetic examples and removed customer data, VAT numbers, credentials and production logs.
+          required: true

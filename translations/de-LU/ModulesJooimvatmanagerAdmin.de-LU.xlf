@@ -1,0 +1,923 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="ModulesJooimvatmanagerAdmin" datatype="plaintext" source-language="en-US" target-language="de-LU">
+    <body>
+      <trans-unit id="389b04eaaf5e120861e4d31cf2ae06b6" resname="(VAT exempt)">
+        <source>(VAT exempt)</source>
+        <target state="needs-review-translation">(Mehrwertsteuerbefreit)</target>
+      </trans-unit>
+      <trans-unit id="105639f6b7c568ce5ecf630b6d196109" resname="A new module version is available.">
+        <source>A new module version is available.</source>
+        <target state="needs-review-translation">Eine neue Modulversion ist verfügbar.</target>
+      </trans-unit>
+      <trans-unit id="2583a9189056d67aea24dafb10e999ad" resname="A ready profile was edited">
+        <source>A ready profile was edited</source>
+        <target state="needs-review-translation">Ein fertiges Profil wurde bearbeitet</target>
+      </trans-unit>
+      <trans-unit id="e3228bac80f6a13f362fb5b3f4ac53b5" resname="A selected payment method is unavailable for VAT-exempt checkout. Check the installed payment modules and save the selection again.">
+        <source>A selected payment method is unavailable for VAT-exempt checkout. Check the installed payment modules and save the selection again.</source>
+        <target state="needs-review-translation">Eine ausgewählte Zahlungsmethode ist für den Bestellvorgang mit Mehrwertsteuerbefreiung nicht verfügbar. Überprüfen Sie die installierten Zahlungsmodule und speichern Sie die Auswahl erneut.</target>
+      </trans-unit>
+      <trans-unit id="3d6623b8d5249788a0d797d4bbc5e5a1" resname="Action required">
+        <source>Action required</source>
+        <target state="needs-review-translation">Aktion erforderlich</target>
+      </trans-unit>
+      <trans-unit id="06df33001c1d7187fdd81ea1f5b277aa" resname="Actions">
+        <source>Actions</source>
+        <target state="needs-review-translation">Aktionen</target>
+      </trans-unit>
+      <trans-unit id="7d39baa3ac22e88e68968ec22be322b2" resname="Add business premises if you have any. Enter their name and select their location.">
+        <source>Add business premises if you have any. Enter their name and select their location.</source>
+        <target state="needs-review-translation">Fügen Sie ggf. Geschäftsräume hinzu. Geben Sie ihren Namen ein und wählen Sie ihren Standort aus.</target>
+      </trans-unit>
+      <trans-unit id="91ed15d1184fe72b82238bdc28c54c1c" resname="Add establishment">
+        <source>Add establishment</source>
+        <target state="needs-review-translation">Einrichtung hinzufügen</target>
+      </trans-unit>
+      <trans-unit id="600e95f3ce0908869001d0ef9817d7d3" resname="Add profile">
+        <source>Add profile</source>
+        <target state="needs-review-translation">Profil hinzufügen</target>
+      </trans-unit>
+      <trans-unit id="dd1c686c1a042e91f27ba41b0084f20d" resname="Add registration">
+        <source>Add registration</source>
+        <target state="needs-review-translation">Registrierung hinzufügen</target>
+      </trans-unit>
+      <trans-unit id="406342a954042314e24526d80caddeb6" resname="Add warehouse">
+        <source>Add warehouse</source>
+        <target state="needs-review-translation">Lager hinzufügen</target>
+      </trans-unit>
+      <trans-unit id="d7a5be172f77453b4400144c8b66df1a" resname="Alberta">
+        <source>Alberta</source>
+        <target state="needs-review-translation">Alberta</target>
+      </trans-unit>
+      <trans-unit id="5ebf6336c582466109260325caedf541" resname="Another VAT calculation feature is active. Check the native VAT settings and tax modules.">
+        <source>Another VAT calculation feature is active. Check the native VAT settings and tax modules.</source>
+        <target state="needs-review-translation">Eine weitere Funktion zur Mehrwertsteuerberechnung ist aktiv. Überprüfen Sie die nativen Mehrwertsteuereinstellungen und Steuermodule.</target>
+      </trans-unit>
+      <trans-unit id="dffe7247636560407ae4284d726160c0" resname="Awaiting verification">
+        <source>Awaiting verification</source>
+        <target state="needs-review-translation">Warten auf Bestätigung</target>
+      </trans-unit>
+      <trans-unit id="2e06cfb271922146eaebed909ea2e886" resname="Back to profiles">
+        <source>Back to profiles</source>
+        <target state="needs-review-translation">Zurück zu den Profilen</target>
+      </trans-unit>
+      <trans-unit id="8ce94baacc570c97dae055b23ea897fa" resname="British Columbia">
+        <source>British Columbia</source>
+        <target state="needs-review-translation">Britisch-Kolumbien</target>
+      </trans-unit>
+      <trans-unit id="fc625d730209f3832275ce7cfa2ee44a" resname="Canada GST/HST">
+        <source>Canada GST/HST</source>
+        <target state="needs-review-translation">Kanada GST/HST</target>
+      </trans-unit>
+      <trans-unit id="225740c608d245fcec0b43b24b0eca12" resname="Canada provincial sales tax (PST)">
+        <source>Canada provincial sales tax (PST)</source>
+        <target state="needs-review-translation">Kanadische Provinzumsatzsteuer (PST)</target>
+      </trans-unit>
+      <trans-unit id="ea4788705e6873b424c65e91c2846b19" resname="Cancel">
+        <source>Cancel</source>
+        <target state="needs-review-translation">Abbrechen</target>
+      </trans-unit>
+      <trans-unit id="bcd17520737ad032118f213c91006a00" resname="Carrier for deliveries to EU businesses">
+        <source>Carrier for deliveries to EU businesses</source>
+        <target state="needs-review-translation">Spediteur für Lieferungen an EU-Unternehmen</target>
+      </trans-unit>
+      <trans-unit id="4278a771c88808e90cfee6dcfd53468e" resname="Cash on delivery is available with the JOObox module on qualifying shipments. Its amount limits use the recalculated cart, and the final total includes the disclosed fee after any eligible discounts. Cash at a local pickup point follows the normal shop rules.">
+        <source>Cash on delivery is available with the JOObox module on qualifying shipments. Its amount limits use the recalculated cart, and the final total includes the disclosed fee after any eligible discounts. Cash at a local pickup point follows the normal shop rules.</source>
+        <target state="needs-review-translation">Die Lieferung per Nachnahme ist mit dem JOObox-Modul für qualifizierte Sendungen möglich. Die Betragsbegrenzungen basieren auf dem neu berechneten Warenkorb und der endgültige Gesamtbetrag beinhaltet die offengelegte Gebühr nach Abzug aller berechtigten Rabatte. Für Bargeld an einer örtlichen Abholstelle gelten die normalen Geschäftsregeln.</target>
+      </trans-unit>
+      <trans-unit id="6ae3db221a2f6ed11458b771252f33a8" resname="Check a Québec QST number with Revenu Québec">
+        <source>Check a Québec QST number with Revenu Québec</source>
+        <target state="needs-review-translation">Überprüfen Sie eine Québec-QST-Nummer bei Revenu Québec</target>
+      </trans-unit>
+      <trans-unit id="aca58cba77651db28d87b8cd09e01f42" resname="Check a UK VAT number on GOV.UK">
+        <source>Check a UK VAT number on GOV.UK</source>
+        <target state="needs-review-translation">Überprüfen Sie eine britische Umsatzsteuer-Identifikationsnummer auf GOV.UK</target>
+      </trans-unit>
+      <trans-unit id="33d3aa2d7188e6dc22c9a7bedb907fec" resname="Check domestic VAT payer status in the Slovak Financial Administration register">
+        <source>Check domestic VAT payer status in the Slovak Financial Administration register</source>
+        <target state="needs-review-translation">Überprüfen Sie den Status eines inländischen Mehrwertsteuerzahlers im Register der slowakischen Finanzverwaltung</target>
+      </trans-unit>
+      <trans-unit id="158054c5b494c91a157c611e0f4c1d56" resname="Check in the national tax register">
+        <source>Check in the national tax register</source>
+        <target state="needs-review-translation">Schauen Sie im nationalen Steuerregister nach</target>
+      </trans-unit>
+      <trans-unit id="2c872e677f8b5831f20a66c65e7f8966" resname="Check now">
+        <source>Check now</source>
+        <target state="needs-review-translation">Jetzt prüfen</target>
+      </trans-unit>
+      <trans-unit id="990a1af2f7929fd9c80d90312f03ca9c" resname="Check now refreshes the GitHub release status. If the repository is private, open GitHub Releases while signed in. Verify the SHA256 file against the installation ZIP before uploading it in Module Manager.">
+        <source>Check now refreshes the GitHub release status. If the repository is private, open GitHub Releases while signed in. Verify the SHA256 file against the installation ZIP before uploading it in Module Manager.</source>
+        <target state="needs-review-translation">Jetzt prüfen aktualisiert den GitHub-Release-Status. Wenn das Repository privat ist, öffnen Sie GitHub Releases, während Sie angemeldet sind. Überprüfen Sie die SHA256-Datei anhand der Installations-ZIP-Datei, bevor Sie sie im Modul-Manager hochladen.</target>
+      </trans-unit>
+      <trans-unit id="b8ec0cd33fe38e02409c78b122fb4c48" resname="Check the billing company and VAT number, the delivery territory, and the selected carrier. Checkout recalculates after confirmation of an eligible carrier. Domestic deliveries, deliveries outside the supported VAT territories and an unsuccessful VIES check use the shop tax rules.">
+        <source>Check the billing company and VAT number, the delivery territory, and the selected carrier. Checkout recalculates after confirmation of an eligible carrier. Domestic deliveries, deliveries outside the supported VAT territories and an unsuccessful VIES check use the shop tax rules.</source>
+        <target state="needs-review-translation">Überprüfen Sie das Rechnungsunternehmen und die Umsatzsteuer-Identifikationsnummer, das Liefergebiet und den ausgewählten Spediteur. Das Bestellformular wird nach Bestätigung durch einen berechtigten Spediteur neu berechnet. Für Inlandslieferungen, Lieferungen außerhalb der unterstützten Umsatzsteuergebiete und eine erfolglose VIES-Prüfung gelten die Shop-Steuerregeln.</target>
+      </trans-unit>
+      <trans-unit id="9533b758f288ab4431777db3fde3466e" resname="Check the Checkout readiness column in the profile table. Use the action in that row to add the warehouse, correct its location or verify the VAT number. A profile can have a valid VAT number and still require a warehouse.">
+        <source>Check the Checkout readiness column in the profile table. Use the action in that row to add the warehouse, correct its location or verify the VAT number. A profile can have a valid VAT number and still require a warehouse.</source>
+        <target state="needs-review-translation">Überprüfen Sie den Profilstatus für die Spalte „Bestellungen“ in der Profiltabelle. Verwenden Sie die Aktion in dieser Zeile, um das Lager hinzuzufügen, seinen Standort zu korrigieren oder die Umsatzsteuer-Identifikationsnummer zu überprüfen. Ein Profil kann eine gültige Umsatzsteuer-Identifikationsnummer haben und dennoch ein Lager erfordern.</target>
+      </trans-unit>
+      <trans-unit id="d567c8d56c3cf923ca6425209d80c99e" resname="Check the customer company, VAT number and delivery details before dispatch.">
+        <source>Check the customer company, VAT number and delivery details before dispatch.</source>
+        <target state="needs-review-translation">Überprüfen Sie vor dem Versand das Unternehmen des Kunden, die Umsatzsteuer-Identifikationsnummer und die Lieferdetails.</target>
+      </trans-unit>
+      <trans-unit id="5540f4b82133cee8fc9102eeb841e55a" resname="Check the dispatch country and postcode. This checkout requires a warehouse in a supported VAT territory.">
+        <source>Check the dispatch country and postcode. This checkout requires a warehouse in a supported VAT territory.</source>
+        <target state="needs-review-translation">Überprüfen Sie das Versandland und die Postleitzahl. Für dieses Bestellformular ist ein Lager in einem unterstützten Mehrwertsteuergebiet erforderlich.</target>
+      </trans-unit>
+      <trans-unit id="1d36d85d98654bfc16ae84415e485a10" resname="Check the selections and complete each row you added.">
+        <source>Check the selections and complete each row you added.</source>
+        <target state="needs-review-translation">Überprüfen Sie die Auswahl und vervollständigen Sie jede hinzugefügte Zeile.</target>
+      </trans-unit>
+      <trans-unit id="456ca2846ea59efeae4f565f9fbdf6ee" resname="Checkout readiness">
+        <source>Checkout readiness</source>
+        <target state="needs-review-translation">Profilstatus für Bestellungen</target>
+      </trans-unit>
+      <trans-unit id="352ccfc04594dadaa1b47d4af5da3e3c" resname="Checkout settings are saved as a draft. Enable VAT exemption and save when the shop is ready.">
+        <source>Checkout settings are saved as a draft. Enable VAT exemption and save when the shop is ready.</source>
+        <target state="needs-review-translation">Bestellformulareinstellungen werden als Entwurf gespeichert. Aktivieren Sie die Mehrwertsteuerbefreiung und sparen Sie, wenn der Shop fertig ist.</target>
+      </trans-unit>
+      <trans-unit id="cc0b5263ccb1cec8330f0c046d4bb366" resname="Checkout settings saved as a draft. VAT exemption is disabled. Review the checkout status before enabling it.">
+        <source>Checkout settings saved as a draft. VAT exemption is disabled. Review the checkout status before enabling it.</source>
+        <target state="needs-review-translation">Bestellformulareinstellungen als Entwurf gespeichert. Die Mehrwertsteuerbefreiung ist deaktiviert. Überprüfen Sie den Status der Mehrwertsteuer-Neuberechnung, bevor Sie sie aktivieren.</target>
+      </trans-unit>
+      <trans-unit id="fd0c25c32c1b032a7a5d4928e6cefbc3" resname="Checkout settings saved.">
+        <source>Checkout settings saved.</source>
+        <target state="needs-review-translation">Bestellformulareinstellungen gespeichert.</target>
+      </trans-unit>
+      <trans-unit id="a5a73eaaf0fa9d65f59e5285e4be19cd" resname="Checkout status">
+        <source>Checkout status</source>
+        <target state="needs-review-translation">Status der Mehrwertsteuer-Neuberechnung</target>
+      </trans-unit>
+      <trans-unit id="76afd44f69b5102ab8b36d4605ece3c0" resname="Choose a currency configured in PrestaShop for this shop. The field stores the currency used for the tax profile. Customers continue to pay in the checkout currency.">
+        <source>Choose a currency configured in PrestaShop for this shop. The field stores the currency used for the tax profile. Customers continue to pay in the checkout currency.</source>
+        <target state="needs-review-translation">Wählen Sie eine in PrestaShop konfigurierte Währung für diesen Shop. Das Feld speichert die für das Steuerprofil verwendete Währung. Kunden zahlen weiterhin in der Währung des Bestellformulars.</target>
+      </trans-unit>
+      <trans-unit id="5cd962788810f1e59548494b9351f575" resname="Choose at least one compatible payment method.">
+        <source>Choose at least one compatible payment method.</source>
+        <target state="needs-review-translation">Wählen Sie mindestens eine kompatible Zahlungsmethode.</target>
+      </trans-unit>
+      <trans-unit id="fb0c8669f3346431cb493080e2f6b535" resname="Choose delivery and payment">
+        <source>Choose delivery and payment</source>
+        <target state="needs-review-translation">Wählen Sie Lieferung und Zahlung</target>
+      </trans-unit>
+      <trans-unit id="383bd61c438fc4c94c08ae5f8cfa1e84" resname="Choose one or more compatible methods for orders with VAT exemption. Other orders use the normal PrestaShop payment settings.">
+        <source>Choose one or more compatible methods for orders with VAT exemption. Other orders use the normal PrestaShop payment settings.</source>
+        <target state="needs-review-translation">Wählen Sie eine oder mehrere kompatible Methoden für Bestellungen mit Mehrwertsteuerbefreiung. Für andere Bestellungen werden die normalen PrestaShop-Zahlungseinstellungen verwendet.</target>
+      </trans-unit>
+      <trans-unit id="57342f3517d0c930008fba8b4b1a355b" resname="Choose where the business is registered. A new profile starts with the shop contact country. The country of the warehouse is selected separately.">
+        <source>Choose where the business is registered. A new profile starts with the shop contact country. The country of the warehouse is selected separately.</source>
+        <target state="needs-review-translation">Wählen Sie aus, wo das Unternehmen registriert ist. Ein neues Profil beginnt mit dem Shop-Kontaktland. Das Land des Lagers wird separat ausgewählt.</target>
+      </trans-unit>
+      <trans-unit id="a6ae0cb29869b1592a90b295fbc964f2" resname="Complete a seller profile here first. Profiles marked Ready for checkout appear in the seller dropdown.">
+        <source>Complete a seller profile here first. Profiles marked Ready for checkout appear in the seller dropdown.</source>
+        <target state="needs-review-translation">Füllen Sie hier zunächst ein Verkäuferprofil aus. Profile, die als „Für Bestellungen bereit“ gekennzeichnet sind, werden im Dropdown-Menü des Verkäufers angezeigt.</target>
+      </trans-unit>
+      <trans-unit id="c9f16bae5371e08b36e2df46943597ef" resname="Configure the standard bank transfer module for this shop.">
+        <source>Configure the standard bank transfer module for this shop.</source>
+        <target state="needs-review-translation">Konfigurieren Sie das Standard-Überweisungsmodul für diesen Shop.</target>
+      </trans-unit>
+      <trans-unit id="d4a2f5da0fdab6d88990a1175b7e4885" resname="Confirm the dispatch conditions before enabling the VAT exemption.">
+        <source>Confirm the dispatch conditions before enabling the VAT exemption.</source>
+        <target state="needs-review-translation">Bestätigen Sie die Versandbedingungen, bevor Sie die Mehrwertsteuerbefreiung aktivieren.</target>
+      </trans-unit>
+      <trans-unit id="f13bbe1b97c5448a9d2ed6e9159fb98d" resname="Country of establishment">
+        <source>Country of establishment</source>
+        <target state="needs-review-translation">Land der Niederlassung</target>
+      </trans-unit>
+      <trans-unit id="834e1c0b12383e7ef91ef0f691728c13" resname="Country or region">
+        <source>Country or region</source>
+        <target state="needs-review-translation">Land oder Region</target>
+      </trans-unit>
+      <trans-unit id="703fcb0886c6ebf92fdd6d8267262b3d" resname="Create a seller profile">
+        <source>Create a seller profile</source>
+        <target state="needs-review-translation">Erstellen Sie ein Verkäuferprofil</target>
+      </trans-unit>
+      <trans-unit id="68af74b08d0a6bef3a7cab83b43007a8" resname="Current module version">
+        <source>Current module version</source>
+        <target state="needs-review-translation">Aktuelle Modulversion</target>
+      </trans-unit>
+      <trans-unit id="401e77f42f9111f98ba00cf5b2a6308f" resname="Delete draft profile?">
+        <source>Delete draft profile?</source>
+        <target state="needs-review-translation">Profilentwurf löschen?</target>
+      </trans-unit>
+      <trans-unit id="549189964b15565b5ca163022bcb7404" resname="Delete profile">
+        <source>Delete profile</source>
+        <target state="needs-review-translation">Profil löschen</target>
+      </trans-unit>
+      <trans-unit id="13d8473516c69dd257c5e65acd711a0d" resname="Describe where the goods leave from">
+        <source>Describe where the goods leave from</source>
+        <target state="needs-review-translation">Beschreiben Sie, wo die Waren abgehen</target>
+      </trans-unit>
+      <trans-unit id="87e1ae832dc2a32596b2470c165293e5" resname="Dispatch VAT number %s · Customer VAT number %s">
+        <source>Dispatch VAT number %s · Customer VAT number %s</source>
+        <target state="needs-review-translation">USt-IdNr. am Versandort %s · USt-IdNr. des Kunden %s</target>
+      </trans-unit>
+      <trans-unit id="f3f8a0ed92ebcbb70c6a321e9bc793be" resname="Dispatch warehouse postcode">
+        <source>Dispatch warehouse postcode</source>
+        <target state="needs-review-translation">Postleitzahl des Versandlagers</target>
+      </trans-unit>
+      <trans-unit id="36c51f7c3c26185dfbb182ba401f4a48" resname="Dispatch warehouses">
+        <source>Dispatch warehouses</source>
+        <target state="needs-review-translation">Versandlager</target>
+      </trans-unit>
+      <trans-unit id="b65e86c225f7462226513c7a25998945" resname="Draft profile deleted.">
+        <source>Draft profile deleted.</source>
+        <target state="needs-review-translation">Profilentwurf gelöscht.</target>
+      </trans-unit>
+      <trans-unit id="43013f4c9f33ed4080008a8f17cf77c7" resname="Draft profile not found in this shop.">
+        <source>Draft profile not found in this shop.</source>
+        <target state="needs-review-translation">Entwurfsprofil in diesem Shop nicht gefunden.</target>
+      </trans-unit>
+      <trans-unit id="163ecc4dee4ef091dbcb41075e6e3c1b" resname="Draft profiles">
+        <source>Draft profiles</source>
+        <target state="needs-review-translation">Entwurfsprofile</target>
+      </trans-unit>
+      <trans-unit id="65ee0ed529d5a5ef89e8ccb5b1ef65d4" resname="Draft tax profile saved.">
+        <source>Draft tax profile saved.</source>
+        <target state="needs-review-translation">Entwurf des Steuerprofils gespeichert.</target>
+      </trans-unit>
+      <trans-unit id="08d6a6dd8f0d663f44fe9d4d6b62ecd4" resname="Edit dispatch VAT number">
+        <source>Edit dispatch VAT number</source>
+        <target state="needs-review-translation">Versand-Mehrwertsteuernummer bearbeiten</target>
+      </trans-unit>
+      <trans-unit id="dfd87bd34b4599aaaef6d0f2c8b6e3d7" resname="Edit profile">
+        <source>Edit profile</source>
+        <target state="needs-review-translation">Profil bearbeiten</target>
+      </trans-unit>
+      <trans-unit id="91543439885def10baeb812f205c12db" resname="Edit warehouse">
+        <source>Edit warehouse</source>
+        <target state="needs-review-translation">Lager bearbeiten</target>
+      </trans-unit>
+      <trans-unit id="af156af271ab1aa69af14971e779b9df" resname="Edit warehouses">
+        <source>Edit warehouses</source>
+        <target state="needs-review-translation">Lager bearbeiten</target>
+      </trans-unit>
+      <trans-unit id="6dfac87d90304a3f5c9129a3ced10635" resname="Enable EU business checkout for this shop">
+        <source>Enable EU business checkout for this shop</source>
+        <target state="needs-review-translation">Ermöglichen Sie für diesen Shop die Bestellungen für Unternehmen in der EU</target>
+      </trans-unit>
+      <trans-unit id="507bc98e5083a089e26ffa3f8ed3dcf5" resname="Enable the payment method for this shop in PrestaShop. The module lists a reason next to each unavailable method. Standard bank transfer is a useful first test. To use a card gateway or cash on delivery, choose a compatible integration and test the amount through to the order and invoice.">
+        <source>Enable the payment method for this shop in PrestaShop. The module lists a reason next to each unavailable method. Standard bank transfer is a useful first test. To use a card gateway or cash on delivery, choose a compatible integration and test the amount through to the order and invoice.</source>
+        <target state="needs-review-translation">Aktivieren Sie die Zahlungsmethode für diesen Shop in PrestaShop. Das Modul listet neben jeder nicht verfügbaren Methode einen Grund auf. Die Standardüberweisung per Banküberweisung ist ein sinnvoller erster Test. Um ein Karten-Gateway oder Nachnahme zu nutzen, wählen Sie eine kompatible Integration und testen Sie den Betrag bis zur Bestellung und Rechnung.</target>
+      </trans-unit>
+      <trans-unit id="1862a8acbcdf0fbd27ce4368aa2e0057" resname="Enter a separate number here if the seller has a different VAT number for the warehouse territory. Save and verify to check the number in VIES.">
+        <source>Enter a separate number here if the seller has a different VAT number for the warehouse territory. Save and verify to check the number in VIES.</source>
+        <target state="needs-review-translation">Geben Sie hier eine separate Nummer ein, wenn der Verkäufer eine andere Umsatzsteuer-Identifikationsnummer für das Lagergebiet hat. Speichern und bestätigen Sie, um die Nummer in VIES zu überprüfen.</target>
+      </trans-unit>
+      <trans-unit id="567d617f84ab29bdcfe1e9ad89a91004" resname="Enter a VAT number before checking it.">
+        <source>Enter a VAT number before checking it.</source>
+        <target state="needs-review-translation">Geben Sie vor der Überprüfung eine Umsatzsteuer-Identifikationsnummer ein.</target>
+      </trans-unit>
+      <trans-unit id="06fd064cf24b009bc730c32e1cc354e3" resname="Enter a VAT number in the format used by the selected country.">
+        <source>Enter a VAT number in the format used by the selected country.</source>
+        <target state="needs-review-translation">Geben Sie eine Umsatzsteuer-Identifikationsnummer in dem vom ausgewählten Land verwendeten Format ein.</target>
+      </trans-unit>
+      <trans-unit id="244f1b44414119e04d31c87776cfdb5e" resname="Enter seller name">
+        <source>Enter seller name</source>
+        <target state="needs-review-translation">Geben Sie den Namen des Verkäufers ein</target>
+      </trans-unit>
+      <trans-unit id="5892382a53e8f379d5c3a2144c37db33" resname="Enter the number issued to the seller in the country of establishment. Save and verify VAT number can check EU and Northern Ireland (XI) numbers in VIES and Norwegian VAT numbers in the Norwegian register. Use the official registry links for manual domestic checks.">
+        <source>Enter the number issued to the seller in the country of establishment. Save and verify VAT number can check EU and Northern Ireland (XI) numbers in VIES and Norwegian VAT numbers in the Norwegian register. Use the official registry links for manual domestic checks.</source>
+        <target state="needs-review-translation">Geben Sie die Nummer ein, die der Verkäufer im Niederlassungsland erhalten hat. Wenn Sie die Umsatzsteuer-Identifikationsnummer speichern und überprüfen, können Sie EU- und Nordirland-Nummern (XI) im MIAS sowie norwegische Umsatzsteuer-Nummern im norwegischen Register überprüfen. Nutzen Sie die offiziellen Registrierungslinks für manuelle Inlandsschecks.</target>
+      </trans-unit>
+      <trans-unit id="cfca94509be6af3a8b11b2f50db908a0" resname="Enter the official name of the seller.">
+        <source>Enter the official name of the seller.</source>
+        <target state="needs-review-translation">Geben Sie den offiziellen Namen des Verkäufers ein.</target>
+      </trans-unit>
+      <trans-unit id="4570ae86cf2225dc8865fe2d2271e814" resname="Enter the postcode of the dispatch warehouse.">
+        <source>Enter the postcode of the dispatch warehouse.</source>
+        <target state="needs-review-translation">Geben Sie die Postleitzahl des Versandlagers ein.</target>
+      </trans-unit>
+      <trans-unit id="ad0b52d080d756ab87d60646ab5e38e3" resname="Enter the seller VAT number and use Save and verify VAT number.">
+        <source>Enter the seller VAT number and use Save and verify VAT number.</source>
+        <target state="needs-review-translation">Geben Sie die Umsatzsteuer-Identifikationsnummer des Verkäufers ein und klicken Sie auf „Umsatzsteuer-Identifikationsnummer speichern und überprüfen“.</target>
+      </trans-unit>
+      <trans-unit id="0856fba20babd7b7551ba200f1807867" resname="Enter the VAT number for the warehouse territory and verify it in VIES.">
+        <source>Enter the VAT number for the warehouse territory and verify it in VIES.</source>
+        <target state="needs-review-translation">Geben Sie die Umsatzsteuer-Identifikationsnummer für das Lagergebiet ein und überprüfen Sie sie im MIAS.</target>
+      </trans-unit>
+      <trans-unit id="8a2b2db7a27f5983d2529e59d17b90fe" resname="Enter VAT number">
+        <source>Enter VAT number</source>
+        <target state="needs-review-translation">Geben Sie die Umsatzsteuer-Identifikationsnummer ein</target>
+      </trans-unit>
+      <trans-unit id="9f94670e302168bfb258bd8d8dee352e" resname="Establishments">
+        <source>Establishments</source>
+        <target state="needs-review-translation">Einrichtungen</target>
+      </trans-unit>
+      <trans-unit id="99b59219f19595ab01a8c7151a157567" resname="EU business checkout">
+        <source>EU business checkout</source>
+        <target state="needs-review-translation">Bestellungen für Unternehmen in der EU</target>
+      </trans-unit>
+      <trans-unit id="494675ce2e27ce9372baede6180f64e1" resname="EU One Stop Shop (OSS)">
+        <source>EU One Stop Shop (OSS)</source>
+        <target state="needs-review-translation">EU-One-Stop-Shop (OSS)</target>
+      </trans-unit>
+      <trans-unit id="437bf62e36d48dc79517709596bcfe0e" resname="EU small business scheme (EX)">
+        <source>EU small business scheme (EX)</source>
+        <target state="needs-review-translation">EU-Kleinunternehmerregelung (EX)</target>
+      </trans-unit>
+      <trans-unit id="c2145295809af044c5083d03667056e7" resname="For eCard VÚB 1.7.8, use the compatible build of your licensed module. Choose order creation before payment, Hash Version 2 and Auth. Turn off debugging and map the waiting and paid states. Run a card test with the bank test gateway before accepting live payments.">
+        <source>For eCard VÚB 1.7.8, use the compatible build of your licensed module. Choose order creation before payment, Hash Version 2 and Auth. Turn off debugging and map the waiting and paid states. Run a card test with the bank test gateway before accepting live payments.</source>
+        <target state="needs-review-translation">Verwenden Sie für eCard VÚB 1.7.8 den kompatiblen Build Ihres lizenzierten Moduls. Wählen Sie Auftragserstellung vor Zahlung, Hash Version 2 und Auth. Deaktivieren Sie das Debuggen und ordnen Sie die Status „Wartestatus“ und „Bezahlt“ zu. Führen Sie einen Kartentest mit dem Test-Gateway der Bank durch, bevor Sie Live-Zahlungen akzeptieren.</target>
+      </trans-unit>
+      <trans-unit id="2d9f1cf6ce8dac40311097e838ab4cc5" resname="For EU business checkout, add the one location that actually ships orders. Enter its name, country or region, and postcode.">
+        <source>For EU business checkout, add the one location that actually ships orders. Enter its name, country or region, and postcode.</source>
+        <target state="needs-review-translation">Geben Sie bei Bestellungen für Unternehmen in der EU den Standort an, der die Bestellungen tatsächlich versendet. Geben Sie den Namen, das Land oder die Region und die Postleitzahl ein.</target>
+      </trans-unit>
+      <trans-unit id="024844bdfcecb1cc21ce84b32f90937a" resname="For ordinary physical goods shipped from one warehouse in the EU VAT area or Northern Ireland. Checkout recalculates after confirmation of an approved carrier.">
+        <source>For ordinary physical goods shipped from one warehouse in the EU VAT area or Northern Ireland. Checkout recalculates after confirmation of an approved carrier.</source>
+        <target state="needs-review-translation">Für gewöhnliche physische Waren, die von einem Lager im EU-Mehrwertsteuergebiet oder in Nordirland versandt werden. Das Bestellformular wird nach Bestätigung durch einen zugelassenen Spediteur neu berechnet.</target>
+      </trans-unit>
+      <trans-unit id="1d1840de10b4c570a590a590a07b508c" resname="For PrestaShop installation, do not use GitHub automatic &quot;Source code ZIP&quot;. Use only the installation ZIP file from the release assets.">
+        <source>For PrestaShop installation, do not use GitHub automatic "Source code ZIP". Use only the installation ZIP file from the release assets.</source>
+        <target state="needs-review-translation">Verwenden Sie zur Installation in PrestaShop nicht das automatisch erzeugte GitHub-Archiv „Source code ZIP“, sondern nur die Installations-ZIP-Datei aus den Release-Anhängen.</target>
+      </trans-unit>
+      <trans-unit id="189797bb7c7c6b6ffecb05ab1583781a" resname="Get Joobox support">
+        <source>Get Joobox support</source>
+        <target state="needs-review-translation">Joobox-Support erhalten</target>
+      </trans-unit>
+      <trans-unit id="d7324ee53636e346409ca80c084ede70" resname="Great Britain">
+        <source>Great Britain</source>
+        <target state="needs-review-translation">Großbritannien</target>
+      </trans-unit>
+      <trans-unit id="4ef472687dc414e6a0b5b378250e7d37" resname="I confirm the seller is VAT registered where the goods are dispatched, the selected carrier delivers from this warehouse within the supported VAT territories, and the shop keeps transport evidence and files the required declarations.">
+        <source>I confirm the seller is VAT registered where the goods are dispatched, the selected carrier delivers from this warehouse within the supported VAT territories, and the shop keeps transport evidence and files the required declarations.</source>
+        <target state="needs-review-translation">Ich bestätige, dass der Verkäufer dort, wo die Waren versandt werden, für die Mehrwertsteuer registriert ist, dass der ausgewählte Spediteur von diesem Lager innerhalb der unterstützten Mehrwertsteuergebiete liefert und dass der Shop Transportnachweise führt und die erforderlichen Erklärungen abgibt.</target>
+      </trans-unit>
+      <trans-unit id="5d7275aef3b766079e3d40945b2e6728" resname="If the seller VAT number is for the same territory as the warehouse, enter it in VAT verification. If the warehouse uses a separate registration, enter that number in the warehouse section. Use Save and verify VAT number and return to Settings. The profile becomes selectable when Checkout readiness shows Ready for checkout.">
+        <source>If the seller VAT number is for the same territory as the warehouse, enter it in VAT verification. If the warehouse uses a separate registration, enter that number in the warehouse section. Use Save and verify VAT number and return to Settings. The profile becomes selectable when Checkout readiness shows Ready for checkout.</source>
+        <target state="needs-review-translation">Wenn die Umsatzsteuer-Identifikationsnummer des Verkäufers für dasselbe Gebiet wie das Lager gilt, geben Sie sie in der Umsatzsteuerüberprüfung ein. Wenn das Lager eine separate Registrierung verwendet, geben Sie diese Nummer im Abschnitt „Lager“ ein. Verwenden Sie „Umsatzsteuer-Identifikationsnummer speichern und überprüfen“ und kehren Sie zu den Einstellungen zurück. Das Profil wird auswählbar, wenn der Profilstatus für Bestellungen „Bereit für Bestellformular“ anzeigt.</target>
+      </trans-unit>
+      <trans-unit id="40dc6771a4cd6c9f785b0a18d98d7387" resname="Import One Stop Shop (IOSS)">
+        <source>Import One Stop Shop (IOSS)</source>
+        <target state="needs-review-translation">One-Stop-Shop (IOSS) importieren</target>
+      </trans-unit>
+      <trans-unit id="f2470697b5104cce249a83f188971940" resname="In EU business checkout, enable the option for the shop and select the ready seller profile. Choose the active PrestaShop carrier that sends parcels from this warehouse to the destination. Select at least one available payment method, confirm the dispatch conditions and click Save checkout settings. Check the message next to Checkout status.">
+        <source>In EU business checkout, enable the option for the shop and select the ready seller profile. Choose the active PrestaShop carrier that sends parcels from this warehouse to the destination. Select at least one available payment method, confirm the dispatch conditions and click Save checkout settings. Check the message next to Checkout status.</source>
+        <target state="needs-review-translation">Bei Bestellungen für Unternehmen in der EU aktivieren Sie die Option für den Shop und wählen das fertige Verkäuferprofil aus. Wählen Sie den aktiven PrestaShop-Spediteur, der Pakete von diesem Lager an den Bestimmungsort sendet. Wählen Sie mindestens eine verfügbare Zahlungsart aus, bestätigen Sie die Versandbedingungen und klicken Sie auf Bestellformulareinstellungen speichern. Überprüfen Sie die Meldung neben dem Status der Mehrwertsteuer-Neuberechnung.</target>
+      </trans-unit>
+      <trans-unit id="f82dd466ba09872da7ebfd6447a5a916" resname="In multishop, first select the shop you are configuring. In Settings, choose Add profile. Enter the official business name, choose the country of establishment and select the reporting currency. The shop time zone is shown automatically.">
+        <source>In multishop, first select the shop you are configuring. In Settings, choose Add profile. Enter the official business name, choose the country of establishment and select the reporting currency. The shop time zone is shown automatically.</source>
+        <target state="needs-review-translation">Wählen Sie im Multishop zunächst den Shop aus, den Sie konfigurieren möchten. Wählen Sie in den Einstellungen die Option Profil hinzufügen. Geben Sie den offiziellen Firmennamen ein, wählen Sie das Land der Niederlassung und die Berichtswährung aus. Die Zeitzone des Shops wird automatisch angezeigt.</target>
+      </trans-unit>
+      <trans-unit id="6257b482b61d87ad237d58127dd06e29" resname="In Orders, use the VAT review column to find VAT-exempt orders. Open the order, verify the company details and delivery, and mark the review complete.">
+        <source>In Orders, use the VAT review column to find VAT-exempt orders. Open the order, verify the company details and delivery, and mark the review complete.</source>
+        <target state="needs-review-translation">Verwenden Sie unter „Bestellungen“ die Spalte „Mehrwertsteuerprüfung“, um Bestellungen ohne Mehrwertsteuer zu finden. Öffnen Sie die Bestellung, überprüfen Sie die Firmendetails und die Lieferung und markieren Sie die Überprüfung als abgeschlossen.</target>
+      </trans-unit>
+      <trans-unit id="2de41019d7be912426ac7ab7b4031251" resname="Install the cash-on-delivery module with VAT Manager support.">
+        <source>Install the cash-on-delivery module with VAT Manager support.</source>
+        <target state="needs-review-translation">Installieren Sie das Nachnahmemodul mit VAT Manager-Unterstützung.</target>
+      </trans-unit>
+      <trans-unit id="b3111a3bf3bb14e96b0167feda103c03" resname="Install the GP webpay module with VAT Manager support.">
+        <source>Install the GP webpay module with VAT Manager support.</source>
+        <target state="needs-review-translation">Installieren Sie das GP-Webpay-Modul mit VAT Manager-Unterstützung.</target>
+      </trans-unit>
+      <trans-unit id="dc6c3d831f483df00867d0c8f28f05ed" resname="Invalid or expired settings request.">
+        <source>Invalid or expired settings request.</source>
+        <target state="needs-review-translation">Ungültige oder abgelaufene Einstellungsanfrage.</target>
+      </trans-unit>
+      <trans-unit id="f7266ba0eb429463c24906863d97f74d" resname="Joobox support for this module">
+        <source>Joobox support for this module</source>
+        <target state="needs-review-translation">Joobox-Support für dieses Modul</target>
+      </trans-unit>
+      <trans-unit id="31c92412fc28795e21461e39949b5f22" resname="JOObox VAT Manager – International Tax Compliance">
+        <source>JOObox VAT Manager – International Tax Compliance</source>
+        <target state="needs-review-translation">JOObox VAT Manager – Internationale Steuerkonformität</target>
+      </trans-unit>
+      <trans-unit id="712bd563f4ec14a3e9f63cd426a8f515" resname="Last checked">
+        <source>Last checked</source>
+        <target state="needs-review-translation">Zuletzt geprüft</target>
+      </trans-unit>
+      <trans-unit id="90725f7a92bc20cc7d26c20261af79da" resname="Latest version on GitHub">
+        <source>Latest version on GitHub</source>
+        <target state="needs-review-translation">Neueste Version auf GitHub</target>
+      </trans-unit>
+      <trans-unit id="0be82c07536598950a624f3067c0e648" resname="Legal name">
+        <source>Legal name</source>
+        <target state="needs-review-translation">Offizieller Name</target>
+      </trans-unit>
+      <trans-unit id="c3c3720080d9497b9df37fcd78994144" resname="Location name">
+        <source>Location name</source>
+        <target state="needs-review-translation">Standortname</target>
+      </trans-unit>
+      <trans-unit id="bcd17076203b3cd37e25ef2e09625e52" resname="Manage international tax profiles and configure VAT treatment for eligible cross-border business deliveries.">
+        <source>Manage international tax profiles and configure VAT treatment for eligible cross-border business deliveries.</source>
+        <target state="needs-review-translation">Verwalten Sie internationale Steuerprofile und konfigurieren Sie die Mehrwertsteuerbehandlung für berechtigte grenzüberschreitende Geschäftslieferungen.</target>
+      </trans-unit>
+      <trans-unit id="b8b460926221fddc28bf9ab30e83db2d" resname="Manitoba retail sales tax (RST)">
+        <source>Manitoba retail sales tax (RST)</source>
+        <target state="needs-review-translation">Manitoba-Einzelhandelsumsatzsteuer (RST)</target>
+      </trans-unit>
+      <trans-unit id="e1ba155a9f2e8c3be94020eef32a0301" resname="Manual">
+        <source>Manual</source>
+        <target state="needs-review-translation">Handbuch</target>
+      </trans-unit>
+      <trans-unit id="db552ca8ba6e9b24c7711db232ed1398" resname="Mark VAT review complete">
+        <source>Mark VAT review complete</source>
+        <target state="needs-review-translation">Umsatzsteuerprüfung abschließen</target>
+      </trans-unit>
+      <trans-unit id="3a880b0509da1890e85d2fca69d1d987" resname="Module sections">
+        <source>Module sections</source>
+        <target state="needs-review-translation">Modulabschnitte</target>
+      </trans-unit>
+      <trans-unit id="2dbd2bb893af0e3d16b085324e275d81" resname="New Brunswick">
+        <source>New Brunswick</source>
+        <target state="needs-review-translation">New Brunswick</target>
+      </trans-unit>
+      <trans-unit id="daa7c9df2fe7748fad7a9769778fca17" resname="Newfoundland and Labrador">
+        <source>Newfoundland and Labrador</source>
+        <target state="needs-review-translation">Neufundland und Labrador</target>
+      </trans-unit>
+      <trans-unit id="8afd987ac1a07e472d60f8383c894c5c" resname="No active standard PrestaShop carrier is available for this shop.">
+        <source>No active standard PrestaShop carrier is available for this shop.</source>
+        <target state="needs-review-translation">Für diesen Shop ist kein aktiver Standard-PrestaShop-Anbieter verfügbar.</target>
+      </trans-unit>
+      <trans-unit id="0db85f762c7a04b26b5497984986719b" resname="No compatible payment method is available. Enable and configure a compatible payment module for this shop.">
+        <source>No compatible payment method is available. Enable and configure a compatible payment module for this shop.</source>
+        <target state="needs-review-translation">Es ist keine kompatible Zahlungsmethode verfügbar. Aktivieren und konfigurieren Sie ein kompatibles Zahlungsmodul für diesen Shop.</target>
+      </trans-unit>
+      <trans-unit id="e3ac5a39682f9b3a09f6063f714ffc48" resname="No payment method is available">
+        <source>No payment method is available</source>
+        <target state="needs-review-translation">Es ist keine Zahlungsmethode verfügbar</target>
+      </trans-unit>
+      <trans-unit id="cb3b7adb50c35018ea0f8a898bddb15f" resname="No profiles ready for checkout">
+        <source>No profiles ready for checkout</source>
+        <target state="needs-review-translation">Kein Profil ist für Bestellungen bereit</target>
+      </trans-unit>
+      <trans-unit id="65009177afae0c55193667772e2f8f4a" resname="No public release is available yet, or the repository is not publicly accessible.">
+        <source>No public release is available yet, or the repository is not publicly accessible.</source>
+        <target state="needs-review-translation">Es ist noch kein öffentliches Release verfügbar, oder das Repository ist nicht öffentlich zugänglich.</target>
+      </trans-unit>
+      <trans-unit id="03bcf8bd882f234996eb7701701e1d89" resname="No seller profile is ready for EU business checkout.">
+        <source>No seller profile is ready for EU business checkout.</source>
+        <target state="needs-review-translation">Für Unternehmen in der EU ist kein Verkäuferprofil zur Bestellung bereit.</target>
+      </trans-unit>
+      <trans-unit id="48a97757b79e27034f824854ee0f4f46" resname="Northern Ireland">
+        <source>Northern Ireland</source>
+        <target state="needs-review-translation">Nordirland</target>
+      </trans-unit>
+      <trans-unit id="414009ec3174504cf700861d25b6e64c" resname="Northern Ireland VAT (XI)">
+        <source>Northern Ireland VAT (XI)</source>
+        <target state="needs-review-translation">Nordirland-Mehrwertsteuer (XI)</target>
+      </trans-unit>
+      <trans-unit id="53d3611ed3d44d0aab402559fe84576f" resname="Northwest Territories">
+        <source>Northwest Territories</source>
+        <target state="needs-review-translation">Nordwest-Territorien</target>
+      </trans-unit>
+      <trans-unit id="62a083fddd377c2f047836f7ffb36ba4" resname="Norway e-commerce VAT scheme (VOEC)">
+        <source>Norway e-commerce VAT scheme (VOEC)</source>
+        <target state="needs-review-translation">Norwegens E-Commerce-Mehrwertsteuersystem (VOEC)</target>
+      </trans-unit>
+      <trans-unit id="f0732d9fba1d8513909fd76e231e85f9" resname="Norway VAT (MVA)">
+        <source>Norway VAT (MVA)</source>
+        <target state="needs-review-translation">Norwegen Mehrwertsteuer (MVA)</target>
+      </trans-unit>
+      <trans-unit id="f18c0fc1ba22e04976fd2727ec9a0304" resname="Norwegian VAT register confirmed the number">
+        <source>Norwegian VAT register confirmed the number</source>
+        <target state="needs-review-translation">Das norwegische Mehrwertsteuerregister bestätigte die Nummer</target>
+      </trans-unit>
+      <trans-unit id="f367441789e8e2ca41761615d9f5b804" resname="Nova Scotia">
+        <source>Nova Scotia</source>
+        <target state="needs-review-translation">Neuschottland</target>
+      </trans-unit>
+      <trans-unit id="6aa30082cd1be6d00f5bf9fb22a3eda9" resname="Nunavut">
+        <source>Nunavut</source>
+        <target state="needs-review-translation">Nunavut</target>
+      </trans-unit>
+      <trans-unit id="4a0ade8fc063e6e461708e6a8f2f8f43" resname="Ontario">
+        <source>Ontario</source>
+        <target state="needs-review-translation">Ontario</target>
+      </trans-unit>
+      <trans-unit id="5f66bf51ed3526386cfe8418b04e3869" resname="Open Dispatch warehouses and fill in the visible warehouse row. Enter a recognizable name, choose the country or region, and enter the postcode. For example, a Slovak business shipping from Zlaté Moravce could enter Main warehouse, Slovakia, 953 01. Use one warehouse per checkout profile.">
+        <source>Open Dispatch warehouses and fill in the visible warehouse row. Enter a recognizable name, choose the country or region, and enter the postcode. For example, a Slovak business shipping from Zlaté Moravce could enter Main warehouse, Slovakia, 953 01. Use one warehouse per checkout profile.</source>
+        <target state="needs-review-translation">Öffnen Sie Versandlager und füllen Sie die sichtbare Lagerzeile aus. Geben Sie einen erkennbaren Namen ein, wählen Sie das Land oder die Region aus und geben Sie die Postleitzahl ein. Beispielsweise könnte ein slowakischer Geschäftsversand von Zlaté Moravce das Hauptlager, Slowakei, 953 01 eingeben. Verwenden Sie ein Lager pro Bestellformularprofil.</target>
+      </trans-unit>
+      <trans-unit id="4e1ac206a67a6a32b0e8c63a2a0f3af2" resname="Open the Canada GST/HST Registry">
+        <source>Open the Canada GST/HST Registry</source>
+        <target state="needs-review-translation">Öffnen Sie das kanadische GST/HST-Register</target>
+      </trans-unit>
+      <trans-unit id="fe92c8ab28117d8ee41f1afe58227a70" resname="Payment compatibility and updates">
+        <source>Payment compatibility and updates</source>
+        <target state="needs-review-translation">Zahlungskompatibilität und Updates</target>
+      </trans-unit>
+      <trans-unit id="da8db6c64421d2ab29848c52c27cdd8a" resname="Payment methods for EU business checkout">
+        <source>Payment methods for EU business checkout</source>
+        <target state="needs-review-translation">Zahlungsarten für Bestellungen für Unternehmen in der EU</target>
+      </trans-unit>
+      <trans-unit id="43c741e1e62a2b84641d8e7709d14faf" resname="Place a test order using an ordinary physical product. Enter a company and its valid VAT number in the billing address. Choose delivery to the same VAT territory as the billing address, outside the warehouse VAT territory. Confirm the configured carrier. On the payment step, check the recalculated total and the available payment options.">
+        <source>Place a test order using an ordinary physical product. Enter a company and its valid VAT number in the billing address. Choose delivery to the same VAT territory as the billing address, outside the warehouse VAT territory. Confirm the configured carrier. On the payment step, check the recalculated total and the available payment options.</source>
+        <target state="needs-review-translation">Geben Sie eine Testbestellung mit einem gewöhnlichen physischen Produkt auf. Geben Sie in der Rechnungsadresse ein Unternehmen und dessen gültige Umsatzsteuer-Identifikationsnummer ein. Wählen Sie die Lieferung in dasselbe Mehrwertsteuergebiet wie die Rechnungsadresse, außerhalb des Mehrwertsteuergebiets des Lagers. Bestätigen Sie den konfigurierten Netzbetreiber. Überprüfen Sie im Zahlungsschritt den neu berechneten Gesamtbetrag und die verfügbaren Zahlungsoptionen.</target>
+      </trans-unit>
+      <trans-unit id="f249d5123f7cc62260919900dc752dac" resname="PrestaShop Checkout requires an integration for its PayPal order and payment confirmation flow.">
+        <source>PrestaShop Checkout requires an integration for its PayPal order and payment confirmation flow.</source>
+        <target state="needs-review-translation">PrestaShop Checkout benötigt eine Integration für seinen PayPal-Bestell- und Zahlungsbestätigungsablauf.</target>
+      </trans-unit>
+      <trans-unit id="536505947700320d4737c3edcdb0435c" resname="PrestaShop taxes are disabled for this shop.">
+        <source>PrestaShop taxes are disabled for this shop.</source>
+        <target state="needs-review-translation">PrestaShop-Steuern sind für diesen Shop deaktiviert.</target>
+      </trans-unit>
+      <trans-unit id="222794ef73b2ee5d46396a8f2e2d7880" resname="Prince Edward Island">
+        <source>Prince Edward Island</source>
+        <target state="needs-review-translation">Prinz-Edward-Insel</target>
+      </trans-unit>
+      <trans-unit id="6bfe7932518492fad8a9eb18d14417c5" resname="Profile fields">
+        <source>Profile fields</source>
+        <target state="needs-review-translation">Profilfelder</target>
+      </trans-unit>
+      <trans-unit id="09830269f2cc6fc41d67c985752dfda2" resname="Proportional shipping tax is enabled. This checkout requires the standard shipping tax calculation.">
+        <source>Proportional shipping tax is enabled. This checkout requires the standard shipping tax calculation.</source>
+        <target state="needs-review-translation">Die proportionale Versandsteuer ist aktiviert. Für dieses Bestellformular ist die Standardberechnung der Versandsteuer erforderlich.</target>
+      </trans-unit>
+      <trans-unit id="3f7ce04f99c1beab986014346cfbd043" resname="Québec">
+        <source>Québec</source>
+        <target state="needs-review-translation">Quebec</target>
+      </trans-unit>
+      <trans-unit id="3174428094ecae34cfab690bb86e09e5" resname="Québec QST (general)">
+        <source>Québec QST (general)</source>
+        <target state="needs-review-translation">Québec QST (allgemein)</target>
+      </trans-unit>
+      <trans-unit id="539cdf2cc97def6bb8395dc821952e74" resname="Québec QST (specified)">
+        <source>Québec QST (specified)</source>
+        <target state="needs-review-translation">Québec QST (angegeben)</target>
+      </trans-unit>
+      <trans-unit id="e612bb364eac90a336be85598eabca47" resname="Ready for checkout">
+        <source>Ready for checkout</source>
+        <target state="needs-review-translation">Für Bestellungen bereit</target>
+      </trans-unit>
+      <trans-unit id="baedf8b6002bd6aa65b795e1e6bf03be" resname="Record any additional tax schemes your business uses, such as OSS. Choose the scheme, territory and start date. Leave the end date empty for an ongoing registration. These records are optional for this checkout setup.">
+        <source>Record any additional tax schemes your business uses, such as OSS. Choose the scheme, territory and start date. Leave the end date empty for an ongoing registration. These records are optional for this checkout setup.</source>
+        <target state="needs-review-translation">Erfassen Sie alle zusätzlichen Steuersysteme, die Ihr Unternehmen nutzt, wie z. B. OSS. Wählen Sie das Schema, das Gebiet und das Startdatum. Für eine laufende Registrierung lassen Sie das Enddatum leer. Diese Datensätze sind für die Einrichtung dieses Bestellformulars optional.</target>
+      </trans-unit>
+      <trans-unit id="2526552a287f37c3900a00f2b4feff0e" resname="Record other business premises here if useful for your records. Use Dispatch warehouses for the place that actually sends the order.">
+        <source>Record other business premises here if useful for your records. Use Dispatch warehouses for the place that actually sends the order.</source>
+        <target state="needs-review-translation">Tragen Sie hier weitere Geschäftsräume ein, wenn dies für Ihre Unterlagen nützlich ist. Verwenden Sie Versandlager für den Ort, an dem die Bestellung tatsächlich versendet wird.</target>
+      </trans-unit>
+      <trans-unit id="d3a6f8ee49cb5d5925709903eef076ed" resname="Registration type">
+        <source>Registration type</source>
+        <target state="needs-review-translation">Registrierungstyp</target>
+      </trans-unit>
+      <trans-unit id="f22cc12954f8a6326b87efac5ab3bbd4" resname="Remove row">
+        <source>Remove row</source>
+        <target state="needs-review-translation">Zeile entfernen</target>
+      </trans-unit>
+      <trans-unit id="efbba0f1decfd457f94d94086d8a9115" resname="Reporting currency">
+        <source>Reporting currency</source>
+        <target state="needs-review-translation">Berichtswährung</target>
+      </trans-unit>
+      <trans-unit id="aa8605e9667001ff5707ff41a4f45f8c" resname="Review recorded on %s UTC">
+        <source>Review recorded on %s UTC</source>
+        <target state="needs-review-translation">Bewertung aufgezeichnet am %s UTC</target>
+      </trans-unit>
+      <trans-unit id="7b9ee7b7159c61cdc16d6892c795904d" resname="Review VAT-exempt orders">
+        <source>Review VAT-exempt orders</source>
+        <target state="needs-review-translation">Überprüfen Sie Bestellungen ohne Mehrwertsteuer</target>
+      </trans-unit>
+      <trans-unit id="be4cc7ba93f66a3c61221f4f9f3141e2" resname="Save and verify VAT number">
+        <source>Save and verify VAT number</source>
+        <target state="needs-review-translation">USt-IdNr. speichern und prüfen</target>
+      </trans-unit>
+      <trans-unit id="1c0657e80b8e519a1a2a7e444b6a8b97" resname="Save checkout settings">
+        <source>Save checkout settings</source>
+        <target state="needs-review-translation">Bestellformulareinstellungen speichern</target>
+      </trans-unit>
+      <trans-unit id="2dd9af2cd8616c96440c67a56394ed25" resname="Save draft profile">
+        <source>Save draft profile</source>
+        <target state="needs-review-translation">Profilentwurf speichern</target>
+      </trans-unit>
+      <trans-unit id="51c4832d03f533767372eca9a05490b7" resname="Save the checkout settings again to apply the updated profile. If the VAT check has reached 30 days, reopen the profile and use Save and verify VAT number before saving the checkout settings.">
+        <source>Save the checkout settings again to apply the updated profile. If the VAT check has reached 30 days, reopen the profile and use Save and verify VAT number before saving the checkout settings.</source>
+        <target state="needs-review-translation">Speichern Sie die Bestellformulareinstellungen erneut, um das aktualisierte Profil anzuwenden. Wenn die Mehrwertsteuerprüfung 30 Tage erreicht hat, öffnen Sie das Profil erneut und verwenden Sie „Mehrwertsteuernummer speichern und überprüfen“, bevor Sie die Einstellungen des Bestellformulars speichern.</target>
+      </trans-unit>
+      <trans-unit id="4c2276da6704de365a9ca04ef8846ed5" resname="Save the new details to update the VAT verification status.">
+        <source>Save the new details to update the VAT verification status.</source>
+        <target state="needs-review-translation">Speichern Sie die neuen Details, um den Status der Umsatzsteuerüberprüfung zu aktualisieren.</target>
+      </trans-unit>
+      <trans-unit id="67ee714aac1e3b73a55a3fc4dabfc011" resname="Saved value">
+        <source>Saved value</source>
+        <target state="needs-review-translation">Gespeicherter Wert</target>
+      </trans-unit>
+      <trans-unit id="32e3cf3b34e18edcadbf0a2000f7d451" resname="See what is missing in seller profiles">
+        <source>See what is missing in seller profiles</source>
+        <target state="needs-review-translation">Sehen Sie, was in den Verkäuferprofilen fehlt</target>
+      </trans-unit>
+      <trans-unit id="a58f0a5c8ca56309af25346c508d66de" resname="Select a carrier">
+        <source>Select a carrier</source>
+        <target state="needs-review-translation">Wählen Sie einen Spediteur aus</target>
+      </trans-unit>
+      <trans-unit id="c63b5541500def634feb19f79cd62411" resname="Select a carrier for deliveries to EU businesses.">
+        <source>Select a carrier for deliveries to EU businesses.</source>
+        <target state="needs-review-translation">Wählen Sie einen Spediteur für Lieferungen an EU-Unternehmen.</target>
+      </trans-unit>
+      <trans-unit id="5fe7ca009ef1c0aa5c0d782a8be37e0e" resname="Select a country">
+        <source>Select a country</source>
+        <target state="needs-review-translation">Wählen Sie ein Land aus</target>
+      </trans-unit>
+      <trans-unit id="4051db8644bb034a6cb847bd1b25407b" resname="Select a country or region">
+        <source>Select a country or region</source>
+        <target state="needs-review-translation">Wählen Sie ein Land oder eine Region aus</target>
+      </trans-unit>
+      <trans-unit id="7d9ccccf4e5cc7d7949f26f0a2f5f341" resname="Select a currency">
+        <source>Select a currency</source>
+        <target state="needs-review-translation">Wählen Sie eine Währung aus</target>
+      </trans-unit>
+      <trans-unit id="00e73403af287736c535a137458fd69f" resname="Select a profile with one warehouse for this checkout, or edit this profile to keep one warehouse.">
+        <source>Select a profile with one warehouse for this checkout, or edit this profile to keep one warehouse.</source>
+        <target state="needs-review-translation">Wählen Sie für dieses Bestellformular ein Profil mit einem Lager aus oder bearbeiten Sie dieses Profil, um ein Lager beizubehalten.</target>
+      </trans-unit>
+      <trans-unit id="ccaebe1f68f53359527f3fb1de440117" resname="Select a ready seller profile">
+        <source>Select a ready seller profile</source>
+        <target state="needs-review-translation">Wählen Sie ein fertiges Verkäuferprofil aus</target>
+      </trans-unit>
+      <trans-unit id="b07fbf04c5a3bc51045bf21d98aec780" resname="Select a seller profile before enabling the VAT exemption.">
+        <source>Select a seller profile before enabling the VAT exemption.</source>
+        <target state="needs-review-translation">Wählen Sie ein Verkäuferprofil aus, bevor Sie die Mehrwertsteuerbefreiung aktivieren.</target>
+      </trans-unit>
+      <trans-unit id="18b491fcd8b0efb5de47be83764ece16" resname="Select a shop you are authorized to configure.">
+        <source>Select a shop you are authorized to configure.</source>
+        <target state="needs-review-translation">Wählen Sie einen Shop aus, zu dessen Konfiguration Sie berechtigt sind.</target>
+      </trans-unit>
+      <trans-unit id="6cb57689f4bb0029f26938bdcd44c99f" resname="Select a type">
+        <source>Select a type</source>
+        <target state="needs-review-translation">Wählen Sie einen Typ aus</target>
+      </trans-unit>
+      <trans-unit id="c55002a3f3c0c5aa85d2a288cb2f553c" resname="Select the type, location and start date. Leave the end date empty for an ongoing registration.">
+        <source>Select the type, location and start date. Leave the end date empty for an ongoing registration.</source>
+        <target state="needs-review-translation">Wählen Sie Art, Ort und Startdatum aus. Für eine laufende Registrierung lassen Sie das Enddatum leer.</target>
+      </trans-unit>
+      <trans-unit id="170af0bbcb25d5f43d7a74f61c2d264c" resname="Seller profile">
+        <source>Seller profile</source>
+        <target state="needs-review-translation">Verkäuferprofil</target>
+      </trans-unit>
+      <trans-unit id="9530bca748cc67c3fadd2fd4bbb1f82b" resname="Set up EU business checkout">
+        <source>Set up EU business checkout</source>
+        <target state="needs-review-translation">Richten Sie die Bestellungen für Unternehmen in der EU ein</target>
+      </trans-unit>
+      <trans-unit id="f4f70727dc34561dfde1a3c529b6205c" resname="Settings">
+        <source>Settings</source>
+        <target state="needs-review-translation">Einstellungen</target>
+      </trans-unit>
+      <trans-unit id="f6fc1fc629526d770a9560e7454765f7" resname="Shop time zone">
+        <source>Shop time zone</source>
+        <target state="needs-review-translation">Zeitzone des Shops</target>
+      </trans-unit>
+      <trans-unit id="16de73642e680f7aec0bd49c1f859ea7" resname="Start with a seller profile. The profile identifies the business and the warehouse that actually sends the parcel. The checkout uses both when deciding whether it can recalculate VAT.">
+        <source>Start with a seller profile. The profile identifies the business and the warehouse that actually sends the parcel. The checkout uses both when deciding whether it can recalculate VAT.</source>
+        <target state="needs-review-translation">Beginnen Sie mit einem Verkäuferprofil. Das Profil identifiziert das Unternehmen und das Lager, das das Paket tatsächlich versendet. Beides berücksichtigt das Bestellformular bei der Entscheidung, ob die Mehrwertsteuer neu berechnet werden kann.</target>
+      </trans-unit>
+      <trans-unit id="d31d388569f133d589053cc009047725" resname="Tax registrations">
+        <source>Tax registrations</source>
+        <target state="needs-review-translation">Steueranmeldungen</target>
+      </trans-unit>
+      <trans-unit id="3200bc83253841291cdc4d70f77391d7" resname="Test from the storefront">
+        <source>Test from the storefront</source>
+        <target state="needs-review-translation">Testen Sie vor Ort</target>
+      </trans-unit>
+      <trans-unit id="0e69539eb56db56b91fd63c1b16f1bdc" resname="The draft profile changed. Reload the list and try again.">
+        <source>The draft profile changed. Reload the list and try again.</source>
+        <target state="needs-review-translation">Das Entwurfsprofil wurde geändert. Laden Sie die Liste neu und versuchen Sie es erneut.</target>
+      </trans-unit>
+      <trans-unit id="cdcae7d6f1a3a202c8427fa5c53220be" resname="The installed NestPay module requires a VAT Manager integration.">
+        <source>The installed NestPay module requires a VAT Manager integration.</source>
+        <target state="needs-review-translation">Das installierte NestPay-Modul erfordert eine VAT Manager-Integration.</target>
+      </trans-unit>
+      <trans-unit id="f341abfccf43902984b3cdfa9ce48b47" resname="The latest version has not been checked yet.">
+        <source>The latest version has not been checked yet.</source>
+        <target state="needs-review-translation">Die neueste Version wurde noch nicht überprüft.</target>
+      </trans-unit>
+      <trans-unit id="9b1c30237ba8488da852ca305c708f59" resname="The module is up to date.">
+        <source>The module is up to date.</source>
+        <target state="needs-review-translation">Das Modul ist aktuell.</target>
+      </trans-unit>
+      <trans-unit id="18829a6d82a9c134f2228774f7cd817d" resname="The module uses the time zone configured in PrestaShop Localization.">
+        <source>The module uses the time zone configured in PrestaShop Localization.</source>
+        <target state="needs-review-translation">Das Modul verwendet die in der PrestaShop-Lokalisierung konfigurierte Zeitzone.</target>
+      </trans-unit>
+      <trans-unit id="af1084d5b85064320bde6bfb0d6de432" resname="The Norwegian register did not confirm VAT registration">
+        <source>The Norwegian register did not confirm VAT registration</source>
+        <target state="needs-review-translation">Das norwegische Register hat die Mehrwertsteuerregistrierung nicht bestätigt</target>
+      </trans-unit>
+      <trans-unit id="d2231a33e1ea08b668dc41a449657622" resname="The official PrestaShop cheque and cash-on-delivery modules can also be selected with supported versions. The shop must allow the method for this customer and order, and its order state must remain unpaid until you receive payment.">
+        <source>The official PrestaShop cheque and cash-on-delivery modules can also be selected with supported versions. The shop must allow the method for this customer and order, and its order state must remain unpaid until you receive payment.</source>
+        <target state="needs-review-translation">Bei unterstützten Versionen sind auch die offiziellen Scheck- und Nachnahmemodule von PrestaShop wählbar. Der Shop muss die Methode für diesen Kunden und diese Bestellung zulassen und der Bestellstatus muss unbezahlt bleiben, bis Sie die Zahlung erhalten.</target>
+      </trans-unit>
+      <trans-unit id="116795ed2556cc923ff60328291c6c7e" resname="The profile is missing the warehouse from which orders are shipped.">
+        <source>The profile is missing the warehouse from which orders are shipped.</source>
+        <target state="needs-review-translation">Im Profil fehlt das Lager, aus dem Bestellungen versendet werden.</target>
+      </trans-unit>
+      <trans-unit id="1bd9c664cc62438cdec8d5ebc267785c" resname="The register could not be reached or returned no usable result">
+        <source>The register could not be reached or returned no usable result</source>
+        <target state="needs-review-translation">Das Register konnte nicht erreicht werden oder lieferte kein verwertbares Ergebnis</target>
+      </trans-unit>
+      <trans-unit id="10729241c3968dbdd0271371529cbb68" resname="The release has no installation ZIP and SHA-256 assets.">
+        <source>The release has no installation ZIP and SHA-256 assets.</source>
+        <target state="needs-review-translation">Die Version enthält keine Installations-ZIP- und SHA-256-Assets.</target>
+      </trans-unit>
+      <trans-unit id="8d252c5c3dff958bf5b3a007fd7ce42e" resname="The saved carrier is unavailable. Select an active PrestaShop carrier and save again.">
+        <source>The saved carrier is unavailable. Select an active PrestaShop carrier and save again.</source>
+        <target state="needs-review-translation">Der gespeicherte Mobilfunkanbieter ist nicht verfügbar. Wählen Sie einen aktiven PrestaShop-Anbieter aus und speichern Sie erneut.</target>
+      </trans-unit>
+      <trans-unit id="9a4f52c48cd7d53a4a9bec217229e1e8" resname="The saved seller profile is missing. Select a ready profile and save the checkout settings.">
+        <source>The saved seller profile is missing. Select a ready profile and save the checkout settings.</source>
+        <target state="needs-review-translation">Das gespeicherte Verkäuferprofil fehlt. Wählen Sie ein fertiges Profil aus und speichern Sie die Bestellformulareinstellungen.</target>
+      </trans-unit>
+      <trans-unit id="ee133d2dbb7cb1e4f9640fa55d295d8b" resname="The saved seller profile is ready and has changed. Save the checkout settings to apply the updated profile.">
+        <source>The saved seller profile is ready and has changed. Save the checkout settings to apply the updated profile.</source>
+        <target state="needs-review-translation">Das gespeicherte Verkäuferprofil ist fertig und wurde geändert. Speichern Sie die Bestellformulareinstellungen, um das aktualisierte Profil anzuwenden.</target>
+      </trans-unit>
+      <trans-unit id="fcc247e9b21c3f72d7ff96d7ab673912" resname="The saved seller profile needs attention. Correct it in the profile table or select another ready profile, then save.">
+        <source>The saved seller profile needs attention. Correct it in the profile table or select another ready profile, then save.</source>
+        <target state="needs-review-translation">Das gespeicherte Verkäuferprofil muss überprüft werden. Korrigieren Sie es in der Profiltabelle oder wählen Sie ein anderes fertiges Profil aus und speichern Sie es.</target>
+      </trans-unit>
+      <trans-unit id="b70f33ad08ef3c3cc375c07eb733480a" resname="The selected carrier is unavailable. Choose an active standard PrestaShop carrier.">
+        <source>The selected carrier is unavailable. Choose an active standard PrestaShop carrier.</source>
+        <target state="needs-review-translation">Der ausgewählte Mobilfunkanbieter ist nicht verfügbar. Wählen Sie einen aktiven Standard-PrestaShop-Anbieter.</target>
+      </trans-unit>
+      <trans-unit id="fe37cdccab1878e21f9fcaf48d77e71b" resname="The selected seller profile needs attention. Follow the instruction in the profile table and save the checkout settings again.">
+        <source>The selected seller profile needs attention. Follow the instruction in the profile table and save the checkout settings again.</source>
+        <target state="needs-review-translation">Das ausgewählte Verkäuferprofil erfordert Aufmerksamkeit. Folgen Sie den Anweisungen in der Profiltabelle und speichern Sie die Bestellformulareinstellungen erneut.</target>
+      </trans-unit>
+      <trans-unit id="728dcecda3b17d3c3c6fe53f8be0d02b" resname="The seller dropdown is empty">
+        <source>The seller dropdown is empty</source>
+        <target state="needs-review-translation">Das Verkäufer-Dropdown ist leer</target>
+      </trans-unit>
+      <trans-unit id="5f123c2fb08e3ce9155efbd74fc7aae6" resname="The total still includes VAT">
+        <source>The total still includes VAT</source>
+        <target state="needs-review-translation">Im Gesamtbetrag ist noch die Mehrwertsteuer enthalten</target>
+      </trans-unit>
+      <trans-unit id="96cce2fbe504ce548d87f888b42264e8" resname="The VAT review could not be saved. Reload the order and try again.">
+        <source>The VAT review could not be saved. Reload the order and try again.</source>
+        <target state="needs-review-translation">Die Mehrwertsteuerüberprüfung konnte nicht gespeichert werden. Laden Sie die Bestellung erneut und versuchen Sie es erneut.</target>
+      </trans-unit>
+      <trans-unit id="3dc2530f5817757ef66b3b10e6b46e81" resname="The VIES check is more than 30 days old. Verify the VAT number again.">
+        <source>The VIES check is more than 30 days old. Verify the VAT number again.</source>
+        <target state="needs-review-translation">Der VIES-Check ist mehr als 30 Tage alt. Überprüfen Sie die Umsatzsteuer-Identifikationsnummer erneut.</target>
+      </trans-unit>
+      <trans-unit id="0ae936e45549aa6d4805d81953bdfcd8" resname="The warehouse is where the parcel physically leaves for the buyer. Choose its country or region and enter its postcode. In Northern Ireland use the Northern Ireland region, a BT postcode and an XI VAT number. Where the warehouse has a different registration from the seller profile, fill in VAT number for the dispatch warehouse.">
+        <source>The warehouse is where the parcel physically leaves for the buyer. Choose its country or region and enter its postcode. In Northern Ireland use the Northern Ireland region, a BT postcode and an XI VAT number. Where the warehouse has a different registration from the seller profile, fill in VAT number for the dispatch warehouse.</source>
+        <target state="needs-review-translation">Das Lager ist der Ort, an dem das Paket physisch zum Käufer geht. Wählen Sie das Land oder die Region aus und geben Sie die Postleitzahl ein. Verwenden Sie in Nordirland die Region Nordirland, eine BT-Postleitzahl und eine XI-Umsatzsteuernummer. Wenn das Lager eine andere Registrierung als das Verkäuferprofil hat, geben Sie die Umsatzsteuer-Identifikationsnummer für das Versandlager ein.</target>
+      </trans-unit>
+      <trans-unit id="2b84a829ed43f68db821f252bf700578" resname="There are no draft profiles for this shop.">
+        <source>There are no draft profiles for this shop.</source>
+        <target state="needs-review-translation">Für diesen Shop sind keine Entwurfsprofile vorhanden.</target>
+      </trans-unit>
+      <trans-unit id="cec9fe2e8385351c48ae1d772a83e406" resname="This free GitHub module is provided without individual technical support. Installation, configuration, production testing, updates and troubleshooting are available to customers of Joobox PrestaShop Cloud or another paid service expressly agreed with JOO INTERNET MEDIA LTD.">
+        <source>This free GitHub module is provided without individual technical support. Installation, configuration, production testing, updates and troubleshooting are available to customers of Joobox PrestaShop Cloud or another paid service expressly agreed with JOO INTERNET MEDIA LTD.</source>
+        <target state="needs-review-translation">Dieses kostenlose GitHub-Modul wird ohne individuellen technischen Support bereitgestellt. Installation, Konfiguration, Tests im Produktivbetrieb, Updates und Fehlerbehebung stehen Kunden von Joobox PrestaShop Cloud oder eines anderen ausdrücklich mit JOO INTERNET MEDIA LTD vereinbarten kostenpflichtigen Dienstes zur Verfügung.</target>
+      </trans-unit>
+      <trans-unit id="10a5f746bac9ffba740dfcff24c86d77" resname="This payment module does not provide a compatible VAT checkout integration.">
+        <source>This payment module does not provide a compatible VAT checkout integration.</source>
+        <target state="needs-review-translation">Dieses Zahlungsmodul bietet keine kompatible Mehrwertsteuer-Bestellformularintegration.</target>
+      </trans-unit>
+      <trans-unit id="cd5a4e670d6e65659d1fb1bae69688cf" resname="This PrestaShop or PHP version is outside the module target range.">
+        <source>This PrestaShop or PHP version is outside the module target range.</source>
+        <target state="needs-review-translation">Diese PrestaShop- oder PHP-Version liegt außerhalb des Modulzielbereichs.</target>
+      </trans-unit>
+      <trans-unit id="23fc12a85fa2ebe7bbc52f0642fb7d27" resname="This will permanently remove the draft profile from this shop.">
+        <source>This will permanently remove the draft profile from this shop.</source>
+        <target state="needs-review-translation">Dadurch wird der Profilentwurf dauerhaft aus diesem Shop entfernt.</target>
+      </trans-unit>
+      <trans-unit id="cd2da4738b1b4138a0b1a3f414816d18" resname="To verify a dispatch VAT number, enter one eligible warehouse with its postcode and use the VAT number issued for that territory.">
+        <source>To verify a dispatch VAT number, enter one eligible warehouse with its postcode and use the VAT number issued for that territory.</source>
+        <target state="needs-review-translation">Um eine Umsatzsteuer-Identifikationsnummer für den Versand zu überprüfen, geben Sie ein geeignetes Lager mit seiner Postleitzahl ein und verwenden Sie die für dieses Gebiet ausgestellte Umsatzsteuer-Identifikationsnummer.</target>
+      </trans-unit>
+      <trans-unit id="3c2e6e89a99440041841a2d64518f19d" resname="Total (VAT exempt)">
+        <source>Total (VAT exempt)</source>
+        <target state="needs-review-translation">Gesamt (Mehrwertsteuerfrei)</target>
+      </trans-unit>
+      <trans-unit id="cf654974efca562548f8e4bbd16d4dc3" resname="UK VAT registration">
+        <source>UK VAT registration</source>
+        <target state="needs-review-translation">MwSt.-Registrierung im Vereinigten Königreich</target>
+      </trans-unit>
+      <trans-unit id="e3746da3a9eefd0dbc429382b36767cf" resname="Unable to access the draft profiles. Reload and try again.">
+        <source>Unable to access the draft profiles. Reload and try again.</source>
+        <target state="needs-review-translation">Auf die Entwurfsprofile kann nicht zugegriffen werden. Laden Sie es neu und versuchen Sie es erneut.</target>
+      </trans-unit>
+      <trans-unit id="251d1bf591103fc94608a46f00dd964d" resname="Unable to save the checkout settings. Try again.">
+        <source>Unable to save the checkout settings. Try again.</source>
+        <target state="needs-review-translation">Die Bestellformulareinstellungen können nicht gespeichert werden. Versuchen Sie es erneut.</target>
+      </trans-unit>
+      <trans-unit id="ddc725eae7cbd49e09089df5f6cd7f50" resname="Unable to verify the latest version from GitHub. Check releases manually.">
+        <source>Unable to verify the latest version from GitHub. Check releases manually.</source>
+        <target state="needs-review-translation">Die neueste Version auf GitHub konnte nicht geprüft werden. Prüfen Sie die Releases manuell.</target>
+      </trans-unit>
+      <trans-unit id="b12248e0f317a39022579b94dd46ce7f" resname="Unnamed profile">
+        <source>Unnamed profile</source>
+        <target state="needs-review-translation">Unbenanntes Profil</target>
+      </trans-unit>
+      <trans-unit id="e2b8575e1fd2467e8d1ee9749a57513c" resname="Update check">
+        <source>Update check</source>
+        <target state="needs-review-translation">Aktualisierungsprüfung</target>
+      </trans-unit>
+      <trans-unit id="f5359d1dd07def542aa9b0577fb27068" resname="Update status">
+        <source>Update status</source>
+        <target state="needs-review-translation">Aktualisierungsstatus</target>
+      </trans-unit>
+      <trans-unit id="3a182c9afbfbce31b7e3d51ab9ef7d06" resname="Use a supported version of the PrestaShop payment module and configure its unpaid order status.">
+        <source>Use a supported version of the PrestaShop payment module and configure its unpaid order status.</source>
+        <target state="needs-review-translation">Verwenden Sie eine unterstützte Version des PrestaShop-Zahlungsmoduls und konfigurieren Sie den unbezahlten Bestellstatus.</target>
+      </trans-unit>
+      <trans-unit id="2629141de12fdad9fc37081ba67e6ae6" resname="Use Save and verify VAT number to obtain a VIES result for the warehouse territory.">
+        <source>Use Save and verify VAT number to obtain a VIES result for the warehouse territory.</source>
+        <target state="needs-review-translation">Verwenden Sie „Umsatzsteuernummer speichern und überprüfen“, um ein MIAS-Ergebnis für das Lagergebiet zu erhalten.</target>
+      </trans-unit>
+      <trans-unit id="cfe3556b7d6f3f09ee339d1e203d51bb" resname="Use the compatible eCard VÚB 1.7.8 build. It requires the order-before-payment mode, Hash Version 2, Auth, valid order states and debugging off.">
+        <source>Use the compatible eCard VÚB 1.7.8 build. It requires the order-before-payment mode, Hash Version 2, Auth, valid order states and debugging off.</source>
+        <target state="needs-review-translation">Verwenden Sie den kompatiblen eCard-Build VÚB 1.7.8. Es erfordert den Modus „Bestellung vor der Zahlung“, Hash-Version 2, Authentifizierung, gültige Bestellstatus und deaktiviertes Debugging.</target>
+      </trans-unit>
+      <trans-unit id="ef138a53efce18375dfc93452db98b51" resname="Use the number issued in the selected country. Save and verify sends it to the relevant official register where automatic verification is available.">
+        <source>Use the number issued in the selected country. Save and verify sends it to the relevant official register where automatic verification is available.</source>
+        <target state="needs-review-translation">Verwenden Sie die im ausgewählten Land ausgestellte Nummer. Durch Speichern und Verifizieren wird es an das entsprechende amtliche Register gesendet, wo eine automatische Verifizierung verfügbar ist.</target>
+      </trans-unit>
+      <trans-unit id="3046e8bb489b76bfb2db61a50a5b5bc9" resname="Use the registered business name that identifies the seller on legal and tax records.">
+        <source>Use the registered business name that identifies the seller on legal and tax records.</source>
+        <target state="needs-review-translation">Verwenden Sie den registrierten Firmennamen, der den Verkäufer in rechtlichen und steuerlichen Unterlagen identifiziert.</target>
+      </trans-unit>
+      <trans-unit id="eb902cf204f3e4dfffeb56d92a9b5c26" resname="Valid from">
+        <source>Valid from</source>
+        <target state="needs-review-translation">Gültig ab</target>
+      </trans-unit>
+      <trans-unit id="edfb9301e37e67b3b16da2783aaa78d5" resname="Valid until (optional)">
+        <source>Valid until (optional)</source>
+        <target state="needs-review-translation">Gültig bis (optional)</target>
+      </trans-unit>
+      <trans-unit id="a8799e9ae54a587350af56155cc6dd98" resname="VAT exempt · Review required">
+        <source>VAT exempt · Review required</source>
+        <target state="needs-review-translation">Umsatzsteuerfrei · Prüfung ausstehend</target>
+      </trans-unit>
+      <trans-unit id="8d4e003d7f7a49daab6420f2a7a40565" resname="VAT exempt · Reviewed">
+        <source>VAT exempt · Reviewed</source>
+        <target state="needs-review-translation">Umsatzsteuerfrei · Geprüft</target>
+      </trans-unit>
+      <trans-unit id="713da9f821a60f239c7de23c115ba238" resname="VAT exemption is disabled for this shop. Select the seller and carrier, confirm the dispatch conditions and save.">
+        <source>VAT exemption is disabled for this shop. Select the seller and carrier, confirm the dispatch conditions and save.</source>
+        <target state="needs-review-translation">Für diesen Shop ist die Mehrwertsteuerbefreiung deaktiviert. Wählen Sie den Verkäufer und den Spediteur aus, bestätigen Sie die Versandbedingungen und speichern Sie.</target>
+      </trans-unit>
+      <trans-unit id="7a318ee0950d6f18b81a06961a806df1" resname="VAT exemption is enabled. In checkout, confirm the addresses and the configured carrier to recalculate the total.">
+        <source>VAT exemption is enabled. In checkout, confirm the addresses and the configured carrier to recalculate the total.</source>
+        <target state="needs-review-translation">Die Mehrwertsteuerbefreiung ist aktiviert. Bestätigen Sie im Bestellformular die Adressen und den konfigurierten Spediteur, um den Gesamtbetrag neu zu berechnen.</target>
+      </trans-unit>
+      <trans-unit id="7cb32e708d6b961d476baced73d362bb" resname="VAT number">
+        <source>VAT number</source>
+        <target state="needs-review-translation">Umsatzsteuer-Identifikationsnummer</target>
+      </trans-unit>
+      <trans-unit id="9d61fad240f9d3c87f0e87cb54ac7753" resname="VAT number for the dispatch warehouse (optional)">
+        <source>VAT number for the dispatch warehouse (optional)</source>
+        <target state="needs-review-translation">Umsatzsteuer-Identifikationsnummer für das Versandlager (optional)</target>
+      </trans-unit>
+      <trans-unit id="aece559014b09928bdbbf7e5a3f6e6c2" resname="VAT number missing">
+        <source>VAT number missing</source>
+        <target state="needs-review-translation">Umsatzsteuer-Identifikationsnummer fehlt</target>
+      </trans-unit>
+      <trans-unit id="7174337b944e08b03b53488fe065880e" resname="VAT registration">
+        <source>VAT registration</source>
+        <target state="needs-review-translation">MwSt.-Registrierung</target>
+      </trans-unit>
+      <trans-unit id="05fe3b719a49e40b9a799c7190a29498" resname="VAT review">
+        <source>VAT review</source>
+        <target state="needs-review-translation">Überprüfung der Mehrwertsteuer</target>
+      </trans-unit>
+      <trans-unit id="83cff57c0f09dfdc649605f6119b675e" resname="VAT territory %s → %s">
+        <source>VAT territory %s → %s</source>
+        <target state="needs-review-translation">Mehrwertsteuergebiet %s → %s</target>
+      </trans-unit>
+      <trans-unit id="0d92f53ade11536f217be5c9621ede7c" resname="VAT verification">
+        <source>VAT verification</source>
+        <target state="needs-review-translation">Mehrwertsteuerprüfung</target>
+      </trans-unit>
+      <trans-unit id="09434bc19af9e9d41eff3980c1b87f3a" resname="Verify VAT number">
+        <source>Verify VAT number</source>
+        <target state="needs-review-translation">Überprüfen Sie die Umsatzsteuer-Identifikationsnummer</target>
+      </trans-unit>
+      <trans-unit id="26b556b0e2b75076f0b31b363833d178" resname="VIES confirmed the number for EU cross-border VAT">
+        <source>VIES confirmed the number for EU cross-border VAT</source>
+        <target state="needs-review-translation">MIAS bestätigte die Nummer für die grenzüberschreitende EU-Mehrwertsteuer</target>
+      </trans-unit>
+      <trans-unit id="39eaa719507510fd8ff73a9336ae1755" resname="VIES did not confirm the number for EU cross-border VAT">
+        <source>VIES did not confirm the number for EU cross-border VAT</source>
+        <target state="needs-review-translation">MIAS hat die Nummer für die grenzüberschreitende EU-Mehrwertsteuer nicht bestätigt</target>
+      </trans-unit>
+      <trans-unit id="abd8b9ee8c07d92152fc53c6eeac4b52" resname="VIES did not confirm this VAT number. Check it and verify again.">
+        <source>VIES did not confirm this VAT number. Check it and verify again.</source>
+        <target state="needs-review-translation">MIAS hat diese Umsatzsteuer-Identifikationsnummer nicht bestätigt. Überprüfen Sie es und verifizieren Sie es erneut.</target>
+      </trans-unit>
+      <trans-unit id="ab64bced351b21d9cc83a4d289d37ce2" resname="VIES did not return a result. Verify the VAT number again when the service is available.">
+        <source>VIES did not return a result. Verify the VAT number again when the service is available.</source>
+        <target state="needs-review-translation">VIES hat kein Ergebnis zurückgegeben. Überprüfen Sie die Umsatzsteuer-Identifikationsnummer erneut, wenn der Dienst verfügbar ist.</target>
+      </trans-unit>
+      <trans-unit id="c3a683c512e16c36fe33d76001ad19e4" resname="Warehouse name">
+        <source>Warehouse name</source>
+        <target state="needs-review-translation">Lagername</target>
+      </trans-unit>
+      <trans-unit id="f55b609e108112480cdb3424e88ee3f0" resname="When checkout needs attention">
+        <source>When checkout needs attention</source>
+        <target state="needs-review-translation">Wenn das Bestellformular Aufmerksamkeit erfordert</target>
+      </trans-unit>
+      <trans-unit id="6310f8e1d84bcafe0262f372d92fae68" resname="Yukon">
+        <source>Yukon</source>
+        <target state="needs-review-translation">Yukon</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

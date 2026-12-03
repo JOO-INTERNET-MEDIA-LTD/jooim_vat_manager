@@ -1,0 +1,10 @@
+/docs/
+/dist/
+/.local/
+/vendor/
+/AGENTS.md
+.DS_Store
+.env*
+*.pem
+*.key
+__pycache__/

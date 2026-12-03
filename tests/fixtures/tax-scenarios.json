@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "cases": [
+    {
+      "id": "eu-origin-threshold",
+      "context": {
+        "shopId": 1,
+        "entity": "fixture-shop",
+        "origin": "SK",
+        "destination": "CZ",
+        "province": "",
+        "date": "2026-11-30",
+        "category": "fixture-physical-goods",
+        "currency": "EUR",
+        "amountMinor": 10000,
+        "taxIncluded": false,
+        "buyerType": "B2C",
+        "mode": "ORIGIN_THRESHOLD",
+        "facts": {
+          "sellerRegistrationRefs": {
+            "fixture-registration": "fixture-reference"
+          },
+          "originThresholdEligible": true,
+          "currentEurTurnoverIncludingSaleMinor": 1000000,
+          "previousEurTurnoverMinor": 400000
+        }
+      },
+      "rules": [
+        {
+          "origin": "SK",
+          "destination": "CZ",
+          "province": "",
+          "category": "fixture-physical-goods",
+          "currency": "EUR",
+          "buyerType": "B2C",
+          "id": "fixture-rule",
+          "treatment": "ORIGIN_THRESHOLD",
+          "bucket": "fixture-bucket",
+          "kind": "TAXED",
+          "from": "2025-01-01",
+          "until": null,
+          "legalBasis": "https://vat-one-stop-shop.ec.europa.eu/one-stop-shop_en",
+          "invoiceDisclosure": "Synthetic sample",
+          "registrationScheme": "fixture-registration",
+          "components": [
+            {
+              "type": "VAT",
+              "ppm": 230000,
+              "base": "NET",
+              "authority": "fixture-authority",
+              "legalBasis": "https://vat-one-stop-shop.ec.europa.eu/one-stop-shop_en"
+            }
+          ]
+        }
+      ],
+      "approvalReference": "synthetic-scenario-only"
+    },
+    {
+      "id": "gb-low-value-b2c",
+      "context": {
+        "shopId": 1,
+        "entity": "fixture-shop",
+        "origin": "SK",
+        "destination": "GB",
+        "province": "",
+        "date": "2026-11-30",
+        "category": "fixture-physical-goods",
+        "currency": "GBP",
+        "amountMinor": 10000,
+        "taxIncluded": false,
+        "buyerType": "B2C",
+        "mode": "ORDINARY",
+        "facts": {
+          "sellerRegistrationRefs": {
+            "fixture-registration": "fixture-reference"
+          },
+          "consignmentIntrinsicGbpMinor": 10000,
+          "lowValueGoodsEligible": true,
+          "importContextConfirmed": true
+        }
+      },
+      "rules": [
+        {
+          "origin": "SK",
+          "destination": "GB",
+          "province": "",
+          "category": "fixture-physical-goods",
+          "currency": "GBP",
+          "buyerType": "B2C",
+          "id": "fixture-rule",
+          "treatment": "LOW_VALUE_SUPPLY",
+          "bucket": "fixture-bucket",
+          "kind": "TAXED",
+          "from": "2025-01-01",
+          "until": null,
+          "legalBasis": "https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk",
+          "invoiceDisclosure": "Synthetic sample",
+          "registrationScheme": "fixture-registration",
+          "components": [
+            {
+              "type": "VAT",
+              "ppm": 200000,
+              "base": "NET",
+              "authority": "fixture-authority",
+              "legalBasis": "https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk"
+            }
+          ]
+        }
+      ],
+      "approvalReference": "synthetic-scenario-only"
+    },
+    {
+      "id": "ni-eligible-import-oss",
+      "context": {
+        "shopId": 1,
+        "entity": "fixture-shop",
+        "origin": "CA",
+        "destination": "GB-NIR",
+        "province": "",
+        "date": "2026-11-30",
+        "category": "fixture-physical-goods",
+        "currency": "GBP",
+        "amountMinor": 10000,
+        "taxIncluded": false,
+        "buyerType": "B2C",
+        "mode": "IOSS",
+        "facts": {
+          "sellerRegistrationRefs": {
+            "fixture-registration": "fixture-reference"
+          },
+          "consignmentIntrinsicGbpMinor": 10000,
+          "lowValueGoodsEligible": true,
+          "importContextConfirmed": true
+        }
+      },
+      "rules": [
+        {
+          "origin": "CA",
+          "destination": "GB-NIR",
+          "province": "",
+          "category": "fixture-physical-goods",
+          "currency": "GBP",
+          "buyerType": "B2C",
+          "id": "fixture-rule",
+          "treatment": "NI_IOSS",
+          "bucket": "fixture-bucket",
+          "kind": "TAXED",
+          "from": "2025-01-01",
+          "until": null,
+          "legalBasis": "https://www.gov.uk/guidance/check-if-you-can-register-for-the-vat-import-one-stop-shop-scheme",
+          "invoiceDisclosure": "Synthetic sample",
+          "registrationScheme": "fixture-registration",
+          "components": [
+            {
+              "type": "VAT",
+              "ppm": 200000,
+              "base": "NET",
+              "authority": "fixture-authority",
+              "legalBasis": "https://www.gov.uk/guidance/check-if-you-can-register-for-the-vat-import-one-stop-shop-scheme"
+            }
+          ]
+        }
+      ],
+      "approvalReference": "synthetic-scenario-only"
+    },
+    {
+      "id": "ca-quebec-gst-qst",
+      "context": {
+        "shopId": 1,
+        "entity": "fixture-shop",
+        "origin": "CA",
+        "destination": "CA",
+        "province": "QC",
+        "date": "2026-11-30",
+        "category": "fixture-physical-goods",
+        "currency": "CAD",
+        "amountMinor": 10000,
+        "taxIncluded": false,
+        "buyerType": "B2C",
+        "mode": "ORDINARY",
+        "facts": {
+          "sellerRegistrationRefs": {
+            "fixture-registration": "fixture-reference"
+          }
+        }
+      },
+      "rules": [
+        {
+          "origin": "CA",
+          "destination": "CA",
+          "province": "QC",
+          "category": "fixture-physical-goods",
+          "currency": "CAD",
+          "buyerType": "B2C",
+          "id": "fixture-rule",
+          "treatment": "DOMESTIC",
+          "bucket": "fixture-bucket",
+          "kind": "TAXED",
+          "from": "2025-01-01",
+          "until": null,
+          "legalBasis": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate.html",
+          "invoiceDisclosure": "Synthetic sample",
+          "registrationScheme": "fixture-registration",
+          "components": [
+            {
+              "type": "GST",
+              "ppm": 50000,
+              "base": "NET",
+              "authority": "fixture-authority",
+              "legalBasis": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate.html"
+            },
+            {
+              "type": "QST",
+              "ppm": 99750,
+              "base": "NET",
+              "authority": "fixture-authority",
+              "legalBasis": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate.html"
+            }
+          ]
+        }
+      ],
+      "approvalReference": "synthetic-scenario-only"
+    },
+    {
+      "id": "no-voec-per-item",
+      "context": {
+        "shopId": 1,
+        "entity": "fixture-shop",
+        "origin": "SK",
+        "destination": "NO",
+        "province": "",
+        "date": "2026-11-30",
+        "category": "fixture-physical-goods",
+        "currency": "NOK",
+        "amountMinor": 10000,
+        "taxIncluded": false,
+        "buyerType": "B2C",
+        "mode": "VOEC",
+        "facts": {
+          "sellerRegistrationRefs": {
+            "fixture-registration": "fixture-reference"
+          },
+          "highestItemIntrinsicNokMinor": 299999,
+          "lowValueGoodsEligible": true,
+          "voecCarrierConfirmed": true,
+          "shipmentItemsEligible": true
+        }
+      },
+      "rules": [
+        {
+          "origin": "SK",
+          "destination": "NO",
+          "province": "",
+          "category": "fixture-physical-goods",
+          "currency": "NOK",
+          "buyerType": "B2C",
+          "id": "fixture-rule",
+          "treatment": "VOEC",
+          "bucket": "fixture-bucket",
+          "kind": "TAXED",
+          "from": "2025-01-01",
+          "until": null,
+          "legalBasis": "https://www.skatteetaten.no/en/business-and-organisation/vat-and-duties/vat/foreign/e-commerce-voec/sending-goods-under-the-voec-scheme/",
+          "invoiceDisclosure": "Synthetic sample",
+          "registrationScheme": "fixture-registration",
+          "components": [
+            {
+              "type": "MVA",
+              "ppm": 250000,
+              "base": "NET",
+              "authority": "fixture-authority",
+              "legalBasis": "https://www.skatteetaten.no/en/business-and-organisation/vat-and-duties/vat/foreign/e-commerce-voec/sending-goods-under-the-voec-scheme/"
+            }
+          ]
+        }
+      ],
+      "approvalReference": "synthetic-scenario-only"
+    }
+  ]
+}
