@@ -1,4 +1,4 @@
-# JOObox VAT Manager – International Tax Compliance
+# JOObox VAT Manager for PrestaShop
 
 **Community preview · 1.00.00**
 
@@ -9,6 +9,15 @@ Authorized Back Office employees can manage multiple seller and location profile
 The development tax engine selects dated, shop-bound rules for the EU, Great Britain, Northern Ireland, Canada's provinces and territories, and Norway. These calculations are exercised with synthetic fixtures outside checkout. The checkout scope below uses the official VIES registry and merchant-selected compatible payment methods. Other jurisdiction policies remain available for development fixtures.
 
 See [Tax coverage and community testing](TAX_COVERAGE.md) for the jurisdiction matrix, offline scenario checker and GitHub issue instructions.
+
+## User guides by language
+
+Select a guide for installation, VIES VAT number verification, eligible B2B orders, and reviewing orders in Back Office.
+
+[English](README.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Español](README.es.md)
+[Eesti](README.et.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [Gaeilge](README.ga.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Íslenska](README.is.md)
+[Italiano](README.it.md) · [Lëtzebuergesch](README.lb.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Malti](README.mt.md) · [Norsk bokmål](README.nb.md) · [Nederlands](README.nl.md)
+[Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md) · [Українська](README.uk.md)
 
 ## Local verification
 
