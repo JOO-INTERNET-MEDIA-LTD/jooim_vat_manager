@@ -2,7 +2,7 @@
 
 **Community preview · 1.00.00**
 
-Targets PrestaShop 8.x from 8.0.0 and PrestaShop 9.x. The module requires 64-bit PHP 8.1 or later. Use a PHP version supported by your PrestaShop release. The EU business checkout is an opt-in staging candidate.
+Targets PrestaShop 8.x from 8.0.0 and PrestaShop 9.x. The module requires 64-bit PHP 8.1 or later. Use a PHP version supported by your PrestaShop release. The EU business checkout is an opt-in community preview. [PrestaShop 8 requirements](https://devdocs.prestashop-project.org/8/basics/installation/system-requirements/) · [PrestaShop 9 requirements](https://devdocs.prestashop-project.org/9/basics/installation/system-requirements/)
 
 Authorized Back Office employees can manage multiple seller and location profiles for each shop. EU business checkout is disabled by default. When enabled with an eligible cart, PrestaShop calculates the checkout, order and invoice without VAT.
 
@@ -37,9 +37,13 @@ python3 tools/build-candidate.py
 
 The platform tests use doubles and in-memory SQLite. They cover the module lifecycle contract, Back Office validation and shop-scoped storage. The checkout pilot also has a separate local integration check with synthetic buyer and seller verification data. Use the same theme, delivery rules and payment configuration as the intended shop during staging acceptance.
 
-## Installation for isolated testing
+## Installation and updates
 
-Use the candidate ZIP and verify its SHA256 before uploading it in PrestaShop Module Manager. If replacing an earlier candidate with the same version, open the settings for the intended shop and save the enabled EU checkout settings again to register the checkout hook. In multishop, select an individual shop before managing its profiles. Use synthetic profile data in staging and keep credentials out of profiles. The draft tables are retained on uninstall.
+1. Download the installation ZIP and matching `.zip.sha256` file from **Assets** in the [GitHub release](https://github.com/JOO-INTERNET-MEDIA-LTD/jooim_vat_manager/releases). Put both files in the same directory and verify the checksum with `shasum -a 256 -c jooim_vat_manager-v1.00.00.zip.sha256` on macOS, or `sha256sum -c` with the same file on Linux.
+2. Upload the installation ZIP in **Module Manager**. In multishop, switch to an individual shop before configuring checkout or managing profiles. Changes apply only to the selected shop.
+3. When replacing an earlier candidate with the same version, open **Settings** in each configured shop to register the order review hooks. Save enabled EU checkout settings again in each participating shop. Retest the configured carrier and each enabled payment method.
+
+Use a staging copy and synthetic customer data for tests. Use the named installation ZIP from **Assets** for Module Manager. Before updating or removing the module, back up its profile and audit tables with the shop's orders. These tables are retained on uninstall.
 
 ## Back Office
 
@@ -47,7 +51,7 @@ The settings screen follows the JOObox portfolio layout. **Settings** lists the 
 
 The profile can store a VAT number. **Save and verify VAT number** checks the number in VIES for the EU and Northern Ireland (XI), or in the Norwegian Business Register. The profile keeps the result and time of the check. For Slovakia, follow the link to the Financial Administration's register for domestic VAT payer status. The editor also links to the official UK and Canadian services for manual checks. Verification results are displayed in Back Office.
 
-The update check shows the installed version, latest public GitHub release, last check and status. **Check now** refreshes the result. A private repository must be opened on GitHub with an authorized account. Install only the release asset ZIP and verify its SHA256.
+The update check shows the installed version, latest public GitHub release, last check and status. **Check now** requests a refresh once the cached result is five minutes old. The module expects the installation ZIP and its matching `.zip.sha256` file in the release assets. Update installation is manual.
 
 An older development build with one profile per shop is migrated in place when an authorized employee first opens Settings. Existing profiles, revisions and audit records are retained.
 
@@ -65,6 +69,30 @@ Install the required PrestaShop language packs before selecting the language in 
 4. Check the total and confirm payment. The module revalidates the signed quote, cart, tax decision and amount before the payment module creates the order. For GP webpay the linked native order is also checked before the charge request is sent. The order retains a linked audit decision and the invoice shows the applicable legal basis and the VAT numbers used for the transaction. Test each enabled method in staging and compare checkout, order, invoice and gateway totals.
 
 Changing the route, choosing local pickup or losing a valid VIES result removes the automatic exemption. The checkout falls back to the shop’s tax rules. The first implementation covers a single parcel, ordinary physical goods and the classic multistep PrestaShop checkout. Cart-level scopes with eco-tax, gift wrapping, packs, virtual items, external carriers or complex tax and payment integrations remain outside this pilot. Keep evidence of dispatch and delivery and submit the required declarations. Direct shipments from Great Britain, Canada or Norway and deliveries outside the supported VAT territories follow the shop’s configured tax rules. Export, import and cross-border reporting decisions for those routes require a separate workflow. See [tax coverage](TAX_COVERAGE.md).
+
+### Troubleshoot checkout
+
+| Symptom | What to check |
+| --- | --- |
+| The seller profile is missing from the selector | Open **Checkout readiness** in the profile table. Check the legal name, exactly one eligible dispatch warehouse with its postcode, and a VIES-confirmed VAT number for its territory. A check from a domestic registry alone does not qualify the profile for checkout. |
+| VAT verification is pending, unconfirmed or unavailable | Use **Save and verify VAT number** for an automatic check. For an unconfirmed result, check the number and its issuing territory, including whether it is enabled for EU transactions. For an unavailable result, retry when the service recovers. [European Commission VIES guidance](https://europa.eu/youreurope/business/finance-and-tax/vat/check-vat-number-vies/index_en.htm) |
+| The enable checkbox clears after saving | Read **Checkout status**. A complete configuration can be saved as a draft if shop taxation is disabled, legacy VAT-number handling is enabled, the shipping and wrapping tax mode uses the cart's average tax rate, or another enabled module supplies the tax manager. Resolve the reported condition, explicitly enable the feature and save again. |
+| A payment option is missing | Check the reason next to the method in **Settings**, and verify the method's PrestaShop restrictions for the shop, customer, carrier and currency. Select at least one compatible method for the exempt checkout. Other methods remain available for ordinary checkouts according to the shop's payment settings. |
+| The cart or catalogue still shows VAT | The calculation runs in classic checkout after an eligible carrier is confirmed. A login or a VAT number alone does not change catalogue prices. Billing and delivery may have different street addresses, but their VAT territories must match and differ from the warehouse territory. If the route is ineligible or VIES does not confirm the buyer, the shop tax rules apply. |
+| Checkout asks for payment confirmation again | Review the displayed amount and confirm again. Changes to items, addresses, shipping or payment can invalidate the existing quote. A quote is valid for up to ten minutes, or until the buyer verification expires if that comes first. |
+| Checkout stops after a seller profile edit | Reopen the profile and renew VIES verification if required. Save checkout settings again to apply the new profile revision. |
+| The VAT review column or action is missing | Open **Settings** in the affected shop after replacing an earlier candidate. Check the employee's access to the shop and order view or edit permissions. The review action requires an order with a linked exemption audit. |
+
+### Staging acceptance and rollback
+
+| Test order | Expected result |
+| --- | --- |
+| Verified company on an eligible route with the configured carrier | The total recalculates at the payment step. Compare the amount in checkout, the order, the PDF invoice, and the payment provider for every enabled method. Confirm that the VAT review action records the review. |
+| Domestic delivery, mismatched VAT territories, an invalid number or unavailable VIES | The shop's standard tax calculation applies. |
+| Change the address, carrier, cart or payment after the payment step appears | Review the updated total. Confirm that an earlier quote cannot create an order at the previous amount. |
+| Second shop or ordinary retail checkout | Check that the selected profile, carrier and payment methods apply only to the configured shop and that ordinary purchases keep the shop's regular tax and payment settings. |
+
+To pause automated exemptions, clear **Enable EU business checkout in this shop** and save **Checkout settings**. Repeat for each affected shop. Keep existing orders, invoices and audit data together. If a card payment is already in progress, reconcile it in the provider and PrestaShop before deciding what action to take.
 
 ### Review exempt orders
 

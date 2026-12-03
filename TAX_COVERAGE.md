@@ -29,7 +29,7 @@ The fixture rates and registration references are synthetic. `READY_FOR_RECONCIL
 
 ## Report an issue
 
-Open an issue using **Tax scenario or checkout discrepancy**. Include a short synthetic reproduction, the exact module, PrestaShop and PHP versions, and a link to the official guidance supporting the expected outcome. For checkout reports, include the native payment module and whether totals differ between the cart, payment, order and invoice. Replace actual names, addresses, identifiers and logs with synthetic examples before posting. [Open a GitHub issue](https://github.com/JOO-INTERNET-MEDIA-LTD/jooim_vat_manager/issues/new/choose)
+Open a GitHub issue describing the tax scenario or checkout discrepancy. Include a short synthetic reproduction, the exact module, PrestaShop and PHP versions, and a link to the official guidance supporting the expected outcome. For checkout reports, include the native payment module and whether totals differ between the cart, payment, order and invoice. Replace actual names, addresses, identifiers and logs with synthetic examples before posting. [Open a GitHub issue](https://github.com/JOO-INTERNET-MEDIA-LTD/jooim_vat_manager/issues/new/choose)
 
 ## Official sources
 
