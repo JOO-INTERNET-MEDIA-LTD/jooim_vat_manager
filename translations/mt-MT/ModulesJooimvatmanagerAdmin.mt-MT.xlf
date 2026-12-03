@@ -1,0 +1,923 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="ModulesJooimvatmanagerAdmin" datatype="plaintext" source-language="en-US" target-language="mt-MT">
+    <body>
+      <trans-unit id="389b04eaaf5e120861e4d31cf2ae06b6" resname="(VAT exempt)">
+        <source>(VAT exempt)</source>
+        <target state="needs-review-translation">(eżenti mill-VAT)</target>
+      </trans-unit>
+      <trans-unit id="105639f6b7c568ce5ecf630b6d196109" resname="A new module version is available.">
+        <source>A new module version is available.</source>
+        <target state="needs-review-translation">Hemm verżjoni ġdida tal-modulu disponibbli.</target>
+      </trans-unit>
+      <trans-unit id="2583a9189056d67aea24dafb10e999ad" resname="A ready profile was edited">
+        <source>A ready profile was edited</source>
+        <target state="needs-review-translation">Profil lest ġie editjat</target>
+      </trans-unit>
+      <trans-unit id="e3228bac80f6a13f362fb5b3f4ac53b5" resname="A selected payment method is unavailable for VAT-exempt checkout. Check the installed payment modules and save the selection again.">
+        <source>A selected payment method is unavailable for VAT-exempt checkout. Check the installed payment modules and save the selection again.</source>
+        <target state="needs-review-translation">Metodu ta' ħlas magħżul mhuwiex disponibbli għall-proċess ta' ordni b'eżenzjoni mill-VAT. Iċċekkja l-moduli tal-ħlas installati u erġa 'salva l-għażla.</target>
+      </trans-unit>
+      <trans-unit id="3d6623b8d5249788a0d797d4bbc5e5a1" resname="Action required">
+        <source>Action required</source>
+        <target state="needs-review-translation">Azzjoni meħtieġa</target>
+      </trans-unit>
+      <trans-unit id="06df33001c1d7187fdd81ea1f5b277aa" resname="Actions">
+        <source>Actions</source>
+        <target state="needs-review-translation">Azzjonijiet</target>
+      </trans-unit>
+      <trans-unit id="7d39baa3ac22e88e68968ec22be322b2" resname="Add business premises if you have any. Enter their name and select their location.">
+        <source>Add business premises if you have any. Enter their name and select their location.</source>
+        <target state="needs-review-translation">Żid bini tan-negozju jekk għandek xi. Daħħal isimhom u agħżel il-post tagħhom.</target>
+      </trans-unit>
+      <trans-unit id="91ed15d1184fe72b82238bdc28c54c1c" resname="Add establishment">
+        <source>Add establishment</source>
+        <target state="needs-review-translation">Żid stabbiliment</target>
+      </trans-unit>
+      <trans-unit id="600e95f3ce0908869001d0ef9817d7d3" resname="Add profile">
+        <source>Add profile</source>
+        <target state="needs-review-translation">Żid il-profil</target>
+      </trans-unit>
+      <trans-unit id="dd1c686c1a042e91f27ba41b0084f20d" resname="Add registration">
+        <source>Add registration</source>
+        <target state="needs-review-translation">Żid ir-reġistrazzjoni</target>
+      </trans-unit>
+      <trans-unit id="406342a954042314e24526d80caddeb6" resname="Add warehouse">
+        <source>Add warehouse</source>
+        <target state="needs-review-translation">Żid maħżen</target>
+      </trans-unit>
+      <trans-unit id="d7a5be172f77453b4400144c8b66df1a" resname="Alberta">
+        <source>Alberta</source>
+        <target state="needs-review-translation">Alberta</target>
+      </trans-unit>
+      <trans-unit id="5ebf6336c582466109260325caedf541" resname="Another VAT calculation feature is active. Check the native VAT settings and tax modules.">
+        <source>Another VAT calculation feature is active. Check the native VAT settings and tax modules.</source>
+        <target state="needs-review-translation">Karatteristika oħra tal-kalkolu tal-VAT hija attiva. Iċċekkja s-settings indiġeni tal-VAT u l-moduli tat-taxxa.</target>
+      </trans-unit>
+      <trans-unit id="dffe7247636560407ae4284d726160c0" resname="Awaiting verification">
+        <source>Awaiting verification</source>
+        <target state="needs-review-translation">Tistenna verifika</target>
+      </trans-unit>
+      <trans-unit id="2e06cfb271922146eaebed909ea2e886" resname="Back to profiles">
+        <source>Back to profiles</source>
+        <target state="needs-review-translation">Lura għall-profili</target>
+      </trans-unit>
+      <trans-unit id="8ce94baacc570c97dae055b23ea897fa" resname="British Columbia">
+        <source>British Columbia</source>
+        <target state="needs-review-translation">Kolumbja Brittanika</target>
+      </trans-unit>
+      <trans-unit id="fc625d730209f3832275ce7cfa2ee44a" resname="Canada GST/HST">
+        <source>Canada GST/HST</source>
+        <target state="needs-review-translation">GST/HST tal-Kanada</target>
+      </trans-unit>
+      <trans-unit id="225740c608d245fcec0b43b24b0eca12" resname="Canada provincial sales tax (PST)">
+        <source>Canada provincial sales tax (PST)</source>
+        <target state="needs-review-translation">Taxxa tal-bejgħ provinċjali tal-Kanada (PST)</target>
+      </trans-unit>
+      <trans-unit id="ea4788705e6873b424c65e91c2846b19" resname="Cancel">
+        <source>Cancel</source>
+        <target state="needs-review-translation">Ikkanċella</target>
+      </trans-unit>
+      <trans-unit id="bcd17520737ad032118f213c91006a00" resname="Carrier for deliveries to EU businesses">
+        <source>Carrier for deliveries to EU businesses</source>
+        <target state="needs-review-translation">Trasportatur għall-kunsinni lin-negozji tal-UE</target>
+      </trans-unit>
+      <trans-unit id="4278a771c88808e90cfee6dcfd53468e" resname="Cash on delivery is available with the JOObox module on qualifying shipments. Its amount limits use the recalculated cart, and the final total includes the disclosed fee after any eligible discounts. Cash at a local pickup point follows the normal shop rules.">
+        <source>Cash on delivery is available with the JOObox module on qualifying shipments. Its amount limits use the recalculated cart, and the final total includes the disclosed fee after any eligible discounts. Cash at a local pickup point follows the normal shop rules.</source>
+        <target state="needs-review-translation">Cash on delivery huwa disponibbli bil-modulu JOObox dwar vjeġġi li jikkwalifikaw. Il-limiti tal-ammont tagħha jużaw il-karrettun ikkalkulat mill-ġdid, u t-total finali jinkludi t-tariffa żvelata wara kwalunkwe roħs eliġibbli. Il-flus kontanti f'punt lokali tal-ġbir isegwu r-regoli normali tal-ħanut.</target>
+      </trans-unit>
+      <trans-unit id="6ae3db221a2f6ed11458b771252f33a8" resname="Check a Québec QST number with Revenu Québec">
+        <source>Check a Québec QST number with Revenu Québec</source>
+        <target state="needs-review-translation">Iċċekkja numru QST ta' Québec ma' Revenu Québec</target>
+      </trans-unit>
+      <trans-unit id="aca58cba77651db28d87b8cd09e01f42" resname="Check a UK VAT number on GOV.UK">
+        <source>Check a UK VAT number on GOV.UK</source>
+        <target state="needs-review-translation">Iċċekkja numru tal-VAT tar-Renju Unit fuq GOV.UK</target>
+      </trans-unit>
+      <trans-unit id="33d3aa2d7188e6dc22c9a7bedb907fec" resname="Check domestic VAT payer status in the Slovak Financial Administration register">
+        <source>Check domestic VAT payer status in the Slovak Financial Administration register</source>
+        <target state="needs-review-translation">Iċċekkja l-istatus ta' min iħallas il-VAT domestiku fir-reġistru tal-Amministrazzjoni Finanzjarja Slovakka</target>
+      </trans-unit>
+      <trans-unit id="158054c5b494c91a157c611e0f4c1d56" resname="Check in the national tax register">
+        <source>Check in the national tax register</source>
+        <target state="needs-review-translation">Iċċekkja fir-reġistru tat-taxxa nazzjonali</target>
+      </trans-unit>
+      <trans-unit id="2c872e677f8b5831f20a66c65e7f8966" resname="Check now">
+        <source>Check now</source>
+        <target state="needs-review-translation">Iċċekkja issa</target>
+      </trans-unit>
+      <trans-unit id="990a1af2f7929fd9c80d90312f03ca9c" resname="Check now refreshes the GitHub release status. If the repository is private, open GitHub Releases while signed in. Verify the SHA256 file against the installation ZIP before uploading it in Module Manager.">
+        <source>Check now refreshes the GitHub release status. If the repository is private, open GitHub Releases while signed in. Verify the SHA256 file against the installation ZIP before uploading it in Module Manager.</source>
+        <target state="needs-review-translation">Iċċekkja issa jġedded l-istatus tar-rilaxx tal-GitHub. Jekk ir-repożitorju huwa privat, iftaħ GitHub Releases waqt li tkun iffirmat. Ivverifika l-fajl SHA256 kontra l-istallazzjoni ZIP qabel ittellah fil-Module Manager.</target>
+      </trans-unit>
+      <trans-unit id="b8ec0cd33fe38e02409c78b122fb4c48" resname="Check the billing company and VAT number, the delivery territory, and the selected carrier. Checkout recalculates after confirmation of an eligible carrier. Domestic deliveries, deliveries outside the supported VAT territories and an unsuccessful VIES check use the shop tax rules.">
+        <source>Check the billing company and VAT number, the delivery territory, and the selected carrier. Checkout recalculates after confirmation of an eligible carrier. Domestic deliveries, deliveries outside the supported VAT territories and an unsuccessful VIES check use the shop tax rules.</source>
+        <target state="needs-review-translation">Iċċekkja l-kumpanija tal-kontijiet u n-numru tal-VAT, it-territorju tal-kunsinna, u t-trasportatur magħżul. formola tal-ordni tikkalkula mill-ġdid wara konferma ta 'trasportatur eliġibbli. Kunsinni domestiċi, kunsinni barra mit-territorji tal-VAT appoġġjati u ċekk VIES li ma rnexxiex jużaw ir-regoli tat-taxxa tal-ħanut.</target>
+      </trans-unit>
+      <trans-unit id="9533b758f288ab4431777db3fde3466e" resname="Check the Checkout readiness column in the profile table. Use the action in that row to add the warehouse, correct its location or verify the VAT number. A profile can have a valid VAT number and still require a warehouse.">
+        <source>Check the Checkout readiness column in the profile table. Use the action in that row to add the warehouse, correct its location or verify the VAT number. A profile can have a valid VAT number and still require a warehouse.</source>
+        <target state="needs-review-translation">Iċċekkja l-istatus tal-profil għall-kolonna tal-ordnijiet fit-tabella tal-profil. Uża l-azzjoni f'dik ir-ringiela biex iżżid il-maħżen, tikkoreġi l-post tiegħu jew tivverifika n-numru tal-VAT. Profil jista' jkollu numru tal-VAT validu u xorta jeħtieġ maħżen.</target>
+      </trans-unit>
+      <trans-unit id="d567c8d56c3cf923ca6425209d80c99e" resname="Check the customer company, VAT number and delivery details before dispatch.">
+        <source>Check the customer company, VAT number and delivery details before dispatch.</source>
+        <target state="needs-review-translation">Iċċekkja l-kumpanija tal-klijent, in-numru tal-VAT u d-dettalji tal-kunsinna qabel id-dispaċċ.</target>
+      </trans-unit>
+      <trans-unit id="5540f4b82133cee8fc9102eeb841e55a" resname="Check the dispatch country and postcode. This checkout requires a warehouse in a supported VAT territory.">
+        <source>Check the dispatch country and postcode. This checkout requires a warehouse in a supported VAT territory.</source>
+        <target state="needs-review-translation">Iċċekkja l-pajjiż tad-dispaċċ u l-kodiċi postali. Din il-formola tal-ordni teħtieġ maħżen f'territorju tal-VAT appoġġjat.</target>
+      </trans-unit>
+      <trans-unit id="1d36d85d98654bfc16ae84415e485a10" resname="Check the selections and complete each row you added.">
+        <source>Check the selections and complete each row you added.</source>
+        <target state="needs-review-translation">Iċċekkja l-għażliet u imla kull ringiela li żidt.</target>
+      </trans-unit>
+      <trans-unit id="456ca2846ea59efeae4f565f9fbdf6ee" resname="Checkout readiness">
+        <source>Checkout readiness</source>
+        <target state="needs-review-translation">Tħejjija tal-profil għall-ordnijiet</target>
+      </trans-unit>
+      <trans-unit id="352ccfc04594dadaa1b47d4af5da3e3c" resname="Checkout settings are saved as a draft. Enable VAT exemption and save when the shop is ready.">
+        <source>Checkout settings are saved as a draft. Enable VAT exemption and save when the shop is ready.</source>
+        <target state="needs-review-translation">is-settings tal-formola tal-ordni huma ssejvjati bħala abbozz. Ippermetti l-eżenzjoni mill-VAT u tiffranka meta l-ħanut ikun lest.</target>
+      </trans-unit>
+      <trans-unit id="cc0b5263ccb1cec8330f0c046d4bb366" resname="Checkout settings saved as a draft. VAT exemption is disabled. Review the checkout status before enabling it.">
+        <source>Checkout settings saved as a draft. VAT exemption is disabled. Review the checkout status before enabling it.</source>
+        <target state="needs-review-translation">settings tal-formola tal-ordni salvati bħala abbozz. L-eżenzjoni tal-VAT hija diżattivata. Irrevedi l-istatus tal-kalkolu mill-ġdid tal-VAT qabel ma tagħmilha possibbli.</target>
+      </trans-unit>
+      <trans-unit id="fd0c25c32c1b032a7a5d4928e6cefbc3" resname="Checkout settings saved.">
+        <source>Checkout settings saved.</source>
+        <target state="needs-review-translation">issettjar tal-formola tal-ordni salvati.</target>
+      </trans-unit>
+      <trans-unit id="a5a73eaaf0fa9d65f59e5285e4be19cd" resname="Checkout status">
+        <source>Checkout status</source>
+        <target state="needs-review-translation">l-istatus tal-kalkolu mill-ġdid tal-VAT</target>
+      </trans-unit>
+      <trans-unit id="76afd44f69b5102ab8b36d4605ece3c0" resname="Choose a currency configured in PrestaShop for this shop. The field stores the currency used for the tax profile. Customers continue to pay in the checkout currency.">
+        <source>Choose a currency configured in PrestaShop for this shop. The field stores the currency used for the tax profile. Customers continue to pay in the checkout currency.</source>
+        <target state="needs-review-translation">Agħżel munita kkonfigurata fil-PrestaShop għal dan il-ħanut. Il-field jaħżen il-munita użata għall-profil tat-taxxa. Il-klijenti jkomplu jħallsu fil-munita tal-formola tal-ordni.</target>
+      </trans-unit>
+      <trans-unit id="5cd962788810f1e59548494b9351f575" resname="Choose at least one compatible payment method.">
+        <source>Choose at least one compatible payment method.</source>
+        <target state="needs-review-translation">Agħżel mill-inqas metodu wieħed ta' ħlas kompatibbli.</target>
+      </trans-unit>
+      <trans-unit id="fb0c8669f3346431cb493080e2f6b535" resname="Choose delivery and payment">
+        <source>Choose delivery and payment</source>
+        <target state="needs-review-translation">Agħżel il-kunsinna u l-ħlas</target>
+      </trans-unit>
+      <trans-unit id="383bd61c438fc4c94c08ae5f8cfa1e84" resname="Choose one or more compatible methods for orders with VAT exemption. Other orders use the normal PrestaShop payment settings.">
+        <source>Choose one or more compatible methods for orders with VAT exemption. Other orders use the normal PrestaShop payment settings.</source>
+        <target state="needs-review-translation">Agħżel metodu wieħed jew aktar kompatibbli għal ordnijiet b'eżenzjoni mill-VAT. Ordnijiet oħra jużaw is-settings normali tal-ħlas PrestaShop.</target>
+      </trans-unit>
+      <trans-unit id="57342f3517d0c930008fba8b4b1a355b" resname="Choose where the business is registered. A new profile starts with the shop contact country. The country of the warehouse is selected separately.">
+        <source>Choose where the business is registered. A new profile starts with the shop contact country. The country of the warehouse is selected separately.</source>
+        <target state="needs-review-translation">Agħżel fejn in-negozju huwa rreġistrat. Profil ġdid jibda bil-pajjiż ta' kuntatt mal-ħanut. Il-pajjiż tal-maħżen jintgħażel separatament.</target>
+      </trans-unit>
+      <trans-unit id="a6ae0cb29869b1592a90b295fbc964f2" resname="Complete a seller profile here first. Profiles marked Ready for checkout appear in the seller dropdown.">
+        <source>Complete a seller profile here first. Profiles marked Ready for checkout appear in the seller dropdown.</source>
+        <target state="needs-review-translation">Imla l-ewwel profil tal-bejjiegħ hawn. Il-profili mmarkati Lesti għall-formola tal-ordni jidhru fil-dropdown tal-bejjiegħ.</target>
+      </trans-unit>
+      <trans-unit id="c9f16bae5371e08b36e2df46943597ef" resname="Configure the standard bank transfer module for this shop.">
+        <source>Configure the standard bank transfer module for this shop.</source>
+        <target state="needs-review-translation">Ikkonfigura l-modulu standard tat-trasferiment bankarju għal dan il-ħanut.</target>
+      </trans-unit>
+      <trans-unit id="d4a2f5da0fdab6d88990a1175b7e4885" resname="Confirm the dispatch conditions before enabling the VAT exemption.">
+        <source>Confirm the dispatch conditions before enabling the VAT exemption.</source>
+        <target state="needs-review-translation">Ikkonferma l-kundizzjonijiet tad-dispaċċ qabel ma tippermetti l-eżenzjoni tal-VAT.</target>
+      </trans-unit>
+      <trans-unit id="f13bbe1b97c5448a9d2ed6e9159fb98d" resname="Country of establishment">
+        <source>Country of establishment</source>
+        <target state="needs-review-translation">Pajjiż ta' stabbiliment</target>
+      </trans-unit>
+      <trans-unit id="834e1c0b12383e7ef91ef0f691728c13" resname="Country or region">
+        <source>Country or region</source>
+        <target state="needs-review-translation">Pajjiż jew reġjun</target>
+      </trans-unit>
+      <trans-unit id="703fcb0886c6ebf92fdd6d8267262b3d" resname="Create a seller profile">
+        <source>Create a seller profile</source>
+        <target state="needs-review-translation">Oħloq profil tal-bejjiegħ</target>
+      </trans-unit>
+      <trans-unit id="68af74b08d0a6bef3a7cab83b43007a8" resname="Current module version">
+        <source>Current module version</source>
+        <target state="needs-review-translation">Verżjoni attwali tal-modulu</target>
+      </trans-unit>
+      <trans-unit id="401e77f42f9111f98ba00cf5b2a6308f" resname="Delete draft profile?">
+        <source>Delete draft profile?</source>
+        <target state="needs-review-translation">Tħassar l-abbozz tal-profil?</target>
+      </trans-unit>
+      <trans-unit id="549189964b15565b5ca163022bcb7404" resname="Delete profile">
+        <source>Delete profile</source>
+        <target state="needs-review-translation">Ħassar il-profil</target>
+      </trans-unit>
+      <trans-unit id="13d8473516c69dd257c5e65acd711a0d" resname="Describe where the goods leave from">
+        <source>Describe where the goods leave from</source>
+        <target state="needs-review-translation">Iddeskrivi minn fejn jitilqu l-oġġetti</target>
+      </trans-unit>
+      <trans-unit id="87e1ae832dc2a32596b2470c165293e5" resname="Dispatch VAT number %s · Customer VAT number %s">
+        <source>Dispatch VAT number %s · Customer VAT number %s</source>
+        <target state="needs-review-translation">Ibgħat in-numru tal-VAT %s · Numru tal-VAT tal-Klijent %s</target>
+      </trans-unit>
+      <trans-unit id="f3f8a0ed92ebcbb70c6a321e9bc793be" resname="Dispatch warehouse postcode">
+        <source>Dispatch warehouse postcode</source>
+        <target state="needs-review-translation">Kodiċi postali tal-maħżen tat-tbaħħir</target>
+      </trans-unit>
+      <trans-unit id="36c51f7c3c26185dfbb182ba401f4a48" resname="Dispatch warehouses">
+        <source>Dispatch warehouses</source>
+        <target state="needs-review-translation">Imħażen tad-dispaċċ</target>
+      </trans-unit>
+      <trans-unit id="b65e86c225f7462226513c7a25998945" resname="Draft profile deleted.">
+        <source>Draft profile deleted.</source>
+        <target state="needs-review-translation">Abbozz tal-profil imħassar.</target>
+      </trans-unit>
+      <trans-unit id="43013f4c9f33ed4080008a8f17cf77c7" resname="Draft profile not found in this shop.">
+        <source>Draft profile not found in this shop.</source>
+        <target state="needs-review-translation">Abbozz tal-profil ma nstabx f'dan il-ħanut.</target>
+      </trans-unit>
+      <trans-unit id="163ecc4dee4ef091dbcb41075e6e3c1b" resname="Draft profiles">
+        <source>Draft profiles</source>
+        <target state="needs-review-translation">Abbozz ta' profili</target>
+      </trans-unit>
+      <trans-unit id="65ee0ed529d5a5ef89e8ccb5b1ef65d4" resname="Draft tax profile saved.">
+        <source>Draft tax profile saved.</source>
+        <target state="needs-review-translation">Abbozz tal-profil tat-taxxa salvat.</target>
+      </trans-unit>
+      <trans-unit id="08d6a6dd8f0d663f44fe9d4d6b62ecd4" resname="Edit dispatch VAT number">
+        <source>Edit dispatch VAT number</source>
+        <target state="needs-review-translation">Editja n-numru tal-VAT tad-dispaċċ</target>
+      </trans-unit>
+      <trans-unit id="dfd87bd34b4599aaaef6d0f2c8b6e3d7" resname="Edit profile">
+        <source>Edit profile</source>
+        <target state="needs-review-translation">Editja l-profil</target>
+      </trans-unit>
+      <trans-unit id="91543439885def10baeb812f205c12db" resname="Edit warehouse">
+        <source>Edit warehouse</source>
+        <target state="needs-review-translation">Editja maħżen</target>
+      </trans-unit>
+      <trans-unit id="af156af271ab1aa69af14971e779b9df" resname="Edit warehouses">
+        <source>Edit warehouses</source>
+        <target state="needs-review-translation">Editja l-imħażen</target>
+      </trans-unit>
+      <trans-unit id="6dfac87d90304a3f5c9129a3ced10635" resname="Enable EU business checkout for this shop">
+        <source>Enable EU business checkout for this shop</source>
+        <target state="needs-review-translation">Ippermetti l-Ordnijiet għan-negozji fl-UE għal dan il-ħanut</target>
+      </trans-unit>
+      <trans-unit id="507bc98e5083a089e26ffa3f8ed3dcf5" resname="Enable the payment method for this shop in PrestaShop. The module lists a reason next to each unavailable method. Standard bank transfer is a useful first test. To use a card gateway or cash on delivery, choose a compatible integration and test the amount through to the order and invoice.">
+        <source>Enable the payment method for this shop in PrestaShop. The module lists a reason next to each unavailable method. Standard bank transfer is a useful first test. To use a card gateway or cash on delivery, choose a compatible integration and test the amount through to the order and invoice.</source>
+        <target state="needs-review-translation">Ippermetti l-metodu ta' ħlas għal dan il-ħanut fil-PrestaShop. Il-modulu jelenka raġuni ħdejn kull metodu mhux disponibbli. Trasferiment bankarju standard huwa l-ewwel test utli. Biex tuża card gateway jew flus mal-kunsinna, agħżel integrazzjoni kompatibbli u ttestja l-ammont sal-ordni u l-fattura.</target>
+      </trans-unit>
+      <trans-unit id="1862a8acbcdf0fbd27ce4368aa2e0057" resname="Enter a separate number here if the seller has a different VAT number for the warehouse territory. Save and verify to check the number in VIES.">
+        <source>Enter a separate number here if the seller has a different VAT number for the warehouse territory. Save and verify to check the number in VIES.</source>
+        <target state="needs-review-translation">Daħħal numru separat hawn jekk il-bejjiegħ ikollu numru tal-VAT differenti għat-territorju tal-maħżen. Issejvja u vverifika biex tiċċekkja n-numru fil-VIES.</target>
+      </trans-unit>
+      <trans-unit id="567d617f84ab29bdcfe1e9ad89a91004" resname="Enter a VAT number before checking it.">
+        <source>Enter a VAT number before checking it.</source>
+        <target state="needs-review-translation">Daħħal numru tal-VAT qabel tiċċekkjah.</target>
+      </trans-unit>
+      <trans-unit id="06fd064cf24b009bc730c32e1cc354e3" resname="Enter a VAT number in the format used by the selected country.">
+        <source>Enter a VAT number in the format used by the selected country.</source>
+        <target state="needs-review-translation">Daħħal numru tal-VAT fil-format użat mill-pajjiż magħżul.</target>
+      </trans-unit>
+      <trans-unit id="244f1b44414119e04d31c87776cfdb5e" resname="Enter seller name">
+        <source>Enter seller name</source>
+        <target state="needs-review-translation">Daħħal l-isem tal-bejjiegħ</target>
+      </trans-unit>
+      <trans-unit id="5892382a53e8f379d5c3a2144c37db33" resname="Enter the number issued to the seller in the country of establishment. Save and verify VAT number can check EU and Northern Ireland (XI) numbers in VIES and Norwegian VAT numbers in the Norwegian register. Use the official registry links for manual domestic checks.">
+        <source>Enter the number issued to the seller in the country of establishment. Save and verify VAT number can check EU and Northern Ireland (XI) numbers in VIES and Norwegian VAT numbers in the Norwegian register. Use the official registry links for manual domestic checks.</source>
+        <target state="needs-review-translation">Daħħal in-numru maħruġ lill-bejjiegħ fil-pajjiż tal-istabbiliment. Issejvja u tivverifika n-numru tal-VAT tista' tiċċekkja n-numri tal-UE u tal-Irlanda ta' Fuq (XI) fil-VIES u n-numri tal-VAT Norveġiżi fir-reġistru Norveġiż. Uża l-links tar-reġistru uffiċjali għal kontrolli domestiċi manwali.</target>
+      </trans-unit>
+      <trans-unit id="cfca94509be6af3a8b11b2f50db908a0" resname="Enter the official name of the seller.">
+        <source>Enter the official name of the seller.</source>
+        <target state="needs-review-translation">Daħħal l-isem uffiċjali tal-bejjiegħ.</target>
+      </trans-unit>
+      <trans-unit id="4570ae86cf2225dc8865fe2d2271e814" resname="Enter the postcode of the dispatch warehouse.">
+        <source>Enter the postcode of the dispatch warehouse.</source>
+        <target state="needs-review-translation">Daħħal il-kodiċi postali tal-maħżen tat-tbaħħir.</target>
+      </trans-unit>
+      <trans-unit id="ad0b52d080d756ab87d60646ab5e38e3" resname="Enter the seller VAT number and use Save and verify VAT number.">
+        <source>Enter the seller VAT number and use Save and verify VAT number.</source>
+        <target state="needs-review-translation">Daħħal in-numru tal-VAT tal-bejjiegħ u uża Save u vverifika n-numru tal-VAT.</target>
+      </trans-unit>
+      <trans-unit id="0856fba20babd7b7551ba200f1807867" resname="Enter the VAT number for the warehouse territory and verify it in VIES.">
+        <source>Enter the VAT number for the warehouse territory and verify it in VIES.</source>
+        <target state="needs-review-translation">Daħħal in-numru tal-VAT għat-territorju tal-maħżen u vverifikah fil-VIES.</target>
+      </trans-unit>
+      <trans-unit id="8a2b2db7a27f5983d2529e59d17b90fe" resname="Enter VAT number">
+        <source>Enter VAT number</source>
+        <target state="needs-review-translation">Daħħal in-numru tal-VAT</target>
+      </trans-unit>
+      <trans-unit id="9f94670e302168bfb258bd8d8dee352e" resname="Establishments">
+        <source>Establishments</source>
+        <target state="needs-review-translation">Stabbilimenti</target>
+      </trans-unit>
+      <trans-unit id="99b59219f19595ab01a8c7151a157567" resname="EU business checkout">
+        <source>EU business checkout</source>
+        <target state="needs-review-translation">Ordnijiet għan-negozji fl-UE</target>
+      </trans-unit>
+      <trans-unit id="494675ce2e27ce9372baede6180f64e1" resname="EU One Stop Shop (OSS)">
+        <source>EU One Stop Shop (OSS)</source>
+        <target state="needs-review-translation">EU One Stop Shop (OSS)</target>
+      </trans-unit>
+      <trans-unit id="437bf62e36d48dc79517709596bcfe0e" resname="EU small business scheme (EX)">
+        <source>EU small business scheme (EX)</source>
+        <target state="needs-review-translation">Skema ta' negozji żgħar tal-UE (EX)</target>
+      </trans-unit>
+      <trans-unit id="c2145295809af044c5083d03667056e7" resname="For eCard VÚB 1.7.8, use the compatible build of your licensed module. Choose order creation before payment, Hash Version 2 and Auth. Turn off debugging and map the waiting and paid states. Run a card test with the bank test gateway before accepting live payments.">
+        <source>For eCard VÚB 1.7.8, use the compatible build of your licensed module. Choose order creation before payment, Hash Version 2 and Auth. Turn off debugging and map the waiting and paid states. Run a card test with the bank test gateway before accepting live payments.</source>
+        <target state="needs-review-translation">Għall-eCard VÚB 1.7.8, uża l-build kompatibbli tal-modulu liċenzjat tiegħek. Agħżel il-ħolqien tal-ordni qabel il-ħlas, Hash Version 2 u Auth. Itfi d-debugging u mmappja l-istati ta' stennija u mħallsa. Mexxi test tal-kards mal-gateway tat-test bankarju qabel ma taċċetta ħlasijiet ħajjin.</target>
+      </trans-unit>
+      <trans-unit id="2d9f1cf6ce8dac40311097e838ab4cc5" resname="For EU business checkout, add the one location that actually ships orders. Enter its name, country or region, and postcode.">
+        <source>For EU business checkout, add the one location that actually ships orders. Enter its name, country or region, and postcode.</source>
+        <target state="needs-review-translation">Għall-Ordnijiet għan-negozji fl-UE, żid il-post wieħed li fil-fatt jibgħat l-ordnijiet. Daħħal isimha, pajjiż jew reġjun, u l-kodiċi postali.</target>
+      </trans-unit>
+      <trans-unit id="024844bdfcecb1cc21ce84b32f90937a" resname="For ordinary physical goods shipped from one warehouse in the EU VAT area or Northern Ireland. Checkout recalculates after confirmation of an approved carrier.">
+        <source>For ordinary physical goods shipped from one warehouse in the EU VAT area or Northern Ireland. Checkout recalculates after confirmation of an approved carrier.</source>
+        <target state="needs-review-translation">Għal oġġetti fiżiċi ordinarji mibgħuta minn maħżen wieħed fiż-żona tal-VAT tal-UE jew l-Irlanda ta’ Fuq. formola tal-ordni tikkalkula mill-ġdid wara konferma ta 'trasportatur approvat.</target>
+      </trans-unit>
+      <trans-unit id="1d1840de10b4c570a590a590a07b508c" resname="For PrestaShop installation, do not use GitHub automatic &quot;Source code ZIP&quot;. Use only the installation ZIP file from the release assets.">
+        <source>For PrestaShop installation, do not use GitHub automatic "Source code ZIP". Use only the installation ZIP file from the release assets.</source>
+        <target state="needs-review-translation">Għall-installazzjoni fi PrestaShop, tużax l-arkivju awtomatiku «Source code ZIP» ta’ GitHub. Uża biss il-fajl ZIP tal-installazzjoni mehmuż mar-rilaxx.</target>
+      </trans-unit>
+      <trans-unit id="189797bb7c7c6b6ffecb05ab1583781a" resname="Get Joobox support">
+        <source>Get Joobox support</source>
+        <target state="needs-review-translation">Ikseb appoġġ minn Joobox</target>
+      </trans-unit>
+      <trans-unit id="d7324ee53636e346409ca80c084ede70" resname="Great Britain">
+        <source>Great Britain</source>
+        <target state="needs-review-translation">Gran Brittanja</target>
+      </trans-unit>
+      <trans-unit id="4ef472687dc414e6a0b5b378250e7d37" resname="I confirm the seller is VAT registered where the goods are dispatched, the selected carrier delivers from this warehouse within the supported VAT territories, and the shop keeps transport evidence and files the required declarations.">
+        <source>I confirm the seller is VAT registered where the goods are dispatched, the selected carrier delivers from this warehouse within the supported VAT territories, and the shop keeps transport evidence and files the required declarations.</source>
+        <target state="needs-review-translation">Nikkonferma li l-bejjiegħ huwa reġistrat bil-VAT fejn il-merkanzija tintbagħat, it-trasportatur magħżul iwassal minn dan il-maħżen fit-territorji tal-VAT appoġġjati, u l-ħanut iżomm evidenza tat-trasport u jippreżenta d-dikjarazzjonijiet meħtieġa.</target>
+      </trans-unit>
+      <trans-unit id="5d7275aef3b766079e3d40945b2e6728" resname="If the seller VAT number is for the same territory as the warehouse, enter it in VAT verification. If the warehouse uses a separate registration, enter that number in the warehouse section. Use Save and verify VAT number and return to Settings. The profile becomes selectable when Checkout readiness shows Ready for checkout.">
+        <source>If the seller VAT number is for the same territory as the warehouse, enter it in VAT verification. If the warehouse uses a separate registration, enter that number in the warehouse section. Use Save and verify VAT number and return to Settings. The profile becomes selectable when Checkout readiness shows Ready for checkout.</source>
+        <target state="needs-review-translation">Jekk in-numru tal-VAT tal-bejjiegħ huwa għall-istess territorju bħall-maħżen, daħħalh fil-verifika tal-VAT. Jekk il-maħżen juża reġistrazzjoni separata, daħħal dak in-numru fit-taqsima tal-maħżen. Uża Save u vverifika n-numru tal-VAT u rritorna fis-Settings. Il-profil isir jintgħażel meta l-istatus tal-profil għall-ordnijiet juri Lest għall-ordnijiet.</target>
+      </trans-unit>
+      <trans-unit id="40dc6771a4cd6c9f785b0a18d98d7387" resname="Import One Stop Shop (IOSS)">
+        <source>Import One Stop Shop (IOSS)</source>
+        <target state="needs-review-translation">Import One Stop Shop (IOSS)</target>
+      </trans-unit>
+      <trans-unit id="f2470697b5104cce249a83f188971940" resname="In EU business checkout, enable the option for the shop and select the ready seller profile. Choose the active PrestaShop carrier that sends parcels from this warehouse to the destination. Select at least one available payment method, confirm the dispatch conditions and click Save checkout settings. Check the message next to Checkout status.">
+        <source>In EU business checkout, enable the option for the shop and select the ready seller profile. Choose the active PrestaShop carrier that sends parcels from this warehouse to the destination. Select at least one available payment method, confirm the dispatch conditions and click Save checkout settings. Check the message next to Checkout status.</source>
+        <target state="needs-review-translation">Meta tordna għal kumpaniji fl-UE, abilita l-għażla għall-ħanut u agħżel il-profil tal-bejjiegħ lest. Agħżel it-trasportatur PrestaShop attiv li jibgħat pakketti minn dan il-maħżen sad-destinazzjoni. Agħżel mill-inqas metodu ta' ħlas wieħed disponibbli, ikkonferma l-kundizzjonijiet tad-dispaċċ u kklikkja Save order form settings. Iċċekkja l-messaġġ ħdejn l-istatus tal-kalkolu mill-ġdid tal-VAT.</target>
+      </trans-unit>
+      <trans-unit id="f82dd466ba09872da7ebfd6447a5a916" resname="In multishop, first select the shop you are configuring. In Settings, choose Add profile. Enter the official business name, choose the country of establishment and select the reporting currency. The shop time zone is shown automatically.">
+        <source>In multishop, first select the shop you are configuring. In Settings, choose Add profile. Enter the official business name, choose the country of establishment and select the reporting currency. The shop time zone is shown automatically.</source>
+        <target state="needs-review-translation">F'multishop, l-ewwel agħżel il-ħanut li qed tikkonfigura. Fis-Settings, agħżel Żid profil. Daħħal l-isem tan-negozju uffiċjali, agħżel il-pajjiż tal-istabbiliment u agħżel il-munita tar-rappurtar. Iż-żona tal-ħin tal-ħanut tidher awtomatikament.</target>
+      </trans-unit>
+      <trans-unit id="6257b482b61d87ad237d58127dd06e29" resname="In Orders, use the VAT review column to find VAT-exempt orders. Open the order, verify the company details and delivery, and mark the review complete.">
+        <source>In Orders, use the VAT review column to find VAT-exempt orders. Open the order, verify the company details and delivery, and mark the review complete.</source>
+        <target state="needs-review-translation">F'Ordnijiet, uża l-kolonna tar-reviżjoni tal-VAT biex issib ordnijiet eżenti mill-VAT. Iftaħ l-ordni, ivverifika d-dettalji tal-kumpanija u l-kunsinna, u mmarka r-reviżjoni kompluta.</target>
+      </trans-unit>
+      <trans-unit id="2de41019d7be912426ac7ab7b4031251" resname="Install the cash-on-delivery module with VAT Manager support.">
+        <source>Install the cash-on-delivery module with VAT Manager support.</source>
+        <target state="needs-review-translation">Installa l-modulu cash-on-delivery bl-appoġġ tal-VAT Manager.</target>
+      </trans-unit>
+      <trans-unit id="b3111a3bf3bb14e96b0167feda103c03" resname="Install the GP webpay module with VAT Manager support.">
+        <source>Install the GP webpay module with VAT Manager support.</source>
+        <target state="needs-review-translation">Installa l-modulu GP webpay bl-appoġġ tal-VAT Manager.</target>
+      </trans-unit>
+      <trans-unit id="dc6c3d831f483df00867d0c8f28f05ed" resname="Invalid or expired settings request.">
+        <source>Invalid or expired settings request.</source>
+        <target state="needs-review-translation">Talba għal settings mhux valida jew skaduta.</target>
+      </trans-unit>
+      <trans-unit id="f7266ba0eb429463c24906863d97f74d" resname="Joobox support for this module">
+        <source>Joobox support for this module</source>
+        <target state="needs-review-translation">Appoġġ Joobox għal dan il-modulu</target>
+      </trans-unit>
+      <trans-unit id="31c92412fc28795e21461e39949b5f22" resname="JOObox VAT Manager – International Tax Compliance">
+        <source>JOObox VAT Manager – International Tax Compliance</source>
+        <target state="needs-review-translation">JOObox VAT Manager – Konformità Internazzjonali tat-Taxxa</target>
+      </trans-unit>
+      <trans-unit id="712bd563f4ec14a3e9f63cd426a8f515" resname="Last checked">
+        <source>Last checked</source>
+        <target state="needs-review-translation">L-aħħar verifika</target>
+      </trans-unit>
+      <trans-unit id="90725f7a92bc20cc7d26c20261af79da" resname="Latest version on GitHub">
+        <source>Latest version on GitHub</source>
+        <target state="needs-review-translation">L-aħħar verżjoni fuq GitHub</target>
+      </trans-unit>
+      <trans-unit id="0be82c07536598950a624f3067c0e648" resname="Legal name">
+        <source>Legal name</source>
+        <target state="needs-review-translation">Isem legali</target>
+      </trans-unit>
+      <trans-unit id="c3c3720080d9497b9df37fcd78994144" resname="Location name">
+        <source>Location name</source>
+        <target state="needs-review-translation">Isem tal-post</target>
+      </trans-unit>
+      <trans-unit id="bcd17076203b3cd37e25ef2e09625e52" resname="Manage international tax profiles and configure VAT treatment for eligible cross-border business deliveries.">
+        <source>Manage international tax profiles and configure VAT treatment for eligible cross-border business deliveries.</source>
+        <target state="needs-review-translation">Immaniġġja l-profili tat-taxxa internazzjonali u kkonfigura t-trattament tal-VAT għal kunsinni kummerċjali transkonfinali eliġibbli.</target>
+      </trans-unit>
+      <trans-unit id="b8b460926221fddc28bf9ab30e83db2d" resname="Manitoba retail sales tax (RST)">
+        <source>Manitoba retail sales tax (RST)</source>
+        <target state="needs-review-translation">Taxxa tal-bejgħ bl-imnut ta' Manitoba (RST)</target>
+      </trans-unit>
+      <trans-unit id="e1ba155a9f2e8c3be94020eef32a0301" resname="Manual">
+        <source>Manual</source>
+        <target state="needs-review-translation">Manwal</target>
+      </trans-unit>
+      <trans-unit id="db552ca8ba6e9b24c7711db232ed1398" resname="Mark VAT review complete">
+        <source>Mark VAT review complete</source>
+        <target state="needs-review-translation">Immarka l-verifika tal-VAT bħala kompluta</target>
+      </trans-unit>
+      <trans-unit id="3a880b0509da1890e85d2fca69d1d987" resname="Module sections">
+        <source>Module sections</source>
+        <target state="needs-review-translation">Sezzjonijiet tal-moduli</target>
+      </trans-unit>
+      <trans-unit id="2dbd2bb893af0e3d16b085324e275d81" resname="New Brunswick">
+        <source>New Brunswick</source>
+        <target state="needs-review-translation">New Brunswick</target>
+      </trans-unit>
+      <trans-unit id="daa7c9df2fe7748fad7a9769778fca17" resname="Newfoundland and Labrador">
+        <source>Newfoundland and Labrador</source>
+        <target state="needs-review-translation">Newfoundland u Labrador</target>
+      </trans-unit>
+      <trans-unit id="8afd987ac1a07e472d60f8383c894c5c" resname="No active standard PrestaShop carrier is available for this shop.">
+        <source>No active standard PrestaShop carrier is available for this shop.</source>
+        <target state="needs-review-translation">L-ebda trasportatur PrestaShop standard attiv mhu disponibbli għal dan il-ħanut.</target>
+      </trans-unit>
+      <trans-unit id="0db85f762c7a04b26b5497984986719b" resname="No compatible payment method is available. Enable and configure a compatible payment module for this shop.">
+        <source>No compatible payment method is available. Enable and configure a compatible payment module for this shop.</source>
+        <target state="needs-review-translation">L-ebda metodu ta 'ħlas kompatibbli ma huwa disponibbli. Ippermetti u kkonfigura modulu ta' ħlas kompatibbli għal dan il-ħanut.</target>
+      </trans-unit>
+      <trans-unit id="e3ac5a39682f9b3a09f6063f714ffc48" resname="No payment method is available">
+        <source>No payment method is available</source>
+        <target state="needs-review-translation">L-ebda metodu ta' ħlas mhu disponibbli</target>
+      </trans-unit>
+      <trans-unit id="cb3b7adb50c35018ea0f8a898bddb15f" resname="No profiles ready for checkout">
+        <source>No profiles ready for checkout</source>
+        <target state="needs-review-translation">L-ebda profil mhu lest għall-ordnijiet</target>
+      </trans-unit>
+      <trans-unit id="65009177afae0c55193667772e2f8f4a" resname="No public release is available yet, or the repository is not publicly accessible.">
+        <source>No public release is available yet, or the repository is not publicly accessible.</source>
+        <target state="needs-review-translation">Għad m’hemm l-ebda rilaxx pubbliku disponibbli, jew ir-repożitorju mhuwiex aċċessibbli pubblikament.</target>
+      </trans-unit>
+      <trans-unit id="03bcf8bd882f234996eb7701701e1d89" resname="No seller profile is ready for EU business checkout.">
+        <source>No seller profile is ready for EU business checkout.</source>
+        <target state="needs-review-translation">L-ebda profil tal-bejjiegħ mhu lest biex jordna għal kumpaniji fl-UE.</target>
+      </trans-unit>
+      <trans-unit id="48a97757b79e27034f824854ee0f4f46" resname="Northern Ireland">
+        <source>Northern Ireland</source>
+        <target state="needs-review-translation">l-Irlanda ta’ Fuq</target>
+      </trans-unit>
+      <trans-unit id="414009ec3174504cf700861d25b6e64c" resname="Northern Ireland VAT (XI)">
+        <source>Northern Ireland VAT (XI)</source>
+        <target state="needs-review-translation">VAT ta' l-Irlanda ta' Fuq (XI)</target>
+      </trans-unit>
+      <trans-unit id="53d3611ed3d44d0aab402559fe84576f" resname="Northwest Territories">
+        <source>Northwest Territories</source>
+        <target state="needs-review-translation">Territorji tal-Majjistral</target>
+      </trans-unit>
+      <trans-unit id="62a083fddd377c2f047836f7ffb36ba4" resname="Norway e-commerce VAT scheme (VOEC)">
+        <source>Norway e-commerce VAT scheme (VOEC)</source>
+        <target state="needs-review-translation">Skema tal-VAT tal-kummerċ elettroniku tan-Norveġja (VOEC)</target>
+      </trans-unit>
+      <trans-unit id="f0732d9fba1d8513909fd76e231e85f9" resname="Norway VAT (MVA)">
+        <source>Norway VAT (MVA)</source>
+        <target state="needs-review-translation">VAT tan-Norveġja (MVA)</target>
+      </trans-unit>
+      <trans-unit id="f18c0fc1ba22e04976fd2727ec9a0304" resname="Norwegian VAT register confirmed the number">
+        <source>Norwegian VAT register confirmed the number</source>
+        <target state="needs-review-translation">Ir-reġistru tal-VAT Norveġiż ikkonferma n-numru</target>
+      </trans-unit>
+      <trans-unit id="f367441789e8e2ca41761615d9f5b804" resname="Nova Scotia">
+        <source>Nova Scotia</source>
+        <target state="needs-review-translation">Nova Scotia</target>
+      </trans-unit>
+      <trans-unit id="6aa30082cd1be6d00f5bf9fb22a3eda9" resname="Nunavut">
+        <source>Nunavut</source>
+        <target state="needs-review-translation">Nunavut</target>
+      </trans-unit>
+      <trans-unit id="4a0ade8fc063e6e461708e6a8f2f8f43" resname="Ontario">
+        <source>Ontario</source>
+        <target state="needs-review-translation">Ontario</target>
+      </trans-unit>
+      <trans-unit id="5f66bf51ed3526386cfe8418b04e3869" resname="Open Dispatch warehouses and fill in the visible warehouse row. Enter a recognizable name, choose the country or region, and enter the postcode. For example, a Slovak business shipping from Zlaté Moravce could enter Main warehouse, Slovakia, 953 01. Use one warehouse per checkout profile.">
+        <source>Open Dispatch warehouses and fill in the visible warehouse row. Enter a recognizable name, choose the country or region, and enter the postcode. For example, a Slovak business shipping from Zlaté Moravce could enter Main warehouse, Slovakia, 953 01. Use one warehouse per checkout profile.</source>
+        <target state="needs-review-translation">Iftaħ l-imħażen tad-Dispaċċ u imla r-ringiela tal-maħżen viżibbli. Daħħal isem rikonoxxibbli, agħżel il-pajjiż jew ir-reġjun, u daħħal il-kodiċi postali. Pereżempju, negozju Slovakk tat-tbaħħir minn Zlaté Moravce jista' jidħol fil-Maħżen Prinċipali, is-Slovakkja, 953 01. Uża maħżen wieħed għal kull profil tal-formola tal-ordni.</target>
+      </trans-unit>
+      <trans-unit id="4e1ac206a67a6a32b0e8c63a2a0f3af2" resname="Open the Canada GST/HST Registry">
+        <source>Open the Canada GST/HST Registry</source>
+        <target state="needs-review-translation">Iftaħ ir-Reġistru tal-Kanada GST/HST</target>
+      </trans-unit>
+      <trans-unit id="fe92c8ab28117d8ee41f1afe58227a70" resname="Payment compatibility and updates">
+        <source>Payment compatibility and updates</source>
+        <target state="needs-review-translation">Kompatibilità tal-ħlas u aġġornamenti</target>
+      </trans-unit>
+      <trans-unit id="da8db6c64421d2ab29848c52c27cdd8a" resname="Payment methods for EU business checkout">
+        <source>Payment methods for EU business checkout</source>
+        <target state="needs-review-translation">Metodi ta' ħlas għall-Ordnijiet għan-negozji fl-UE</target>
+      </trans-unit>
+      <trans-unit id="43c741e1e62a2b84641d8e7709d14faf" resname="Place a test order using an ordinary physical product. Enter a company and its valid VAT number in the billing address. Choose delivery to the same VAT territory as the billing address, outside the warehouse VAT territory. Confirm the configured carrier. On the payment step, check the recalculated total and the available payment options.">
+        <source>Place a test order using an ordinary physical product. Enter a company and its valid VAT number in the billing address. Choose delivery to the same VAT territory as the billing address, outside the warehouse VAT territory. Confirm the configured carrier. On the payment step, check the recalculated total and the available payment options.</source>
+        <target state="needs-review-translation">Poġġi ordni tat-test billi tuża prodott fiżiku ordinarju. Daħħal kumpanija u n-numru tal-VAT validu tagħha fl-indirizz tal-kontijiet. Agħżel il-kunsinna fl-istess territorju tal-VAT bħall-indirizz tal-kontijiet, barra mit-territorju tal-VAT tal-maħżen. Ikkonferma t-trasportatur konfigurat. Fuq il-pass tal-ħlas, iċċekkja t-total ikkalkulat mill-ġdid u l-għażliet ta 'ħlas disponibbli.</target>
+      </trans-unit>
+      <trans-unit id="f249d5123f7cc62260919900dc752dac" resname="PrestaShop Checkout requires an integration for its PayPal order and payment confirmation flow.">
+        <source>PrestaShop Checkout requires an integration for its PayPal order and payment confirmation flow.</source>
+        <target state="needs-review-translation">PrestaShop Checkout teħtieġ integrazzjoni għall-ordni PayPal tagħha u l-fluss tal-konferma tal-ħlas.</target>
+      </trans-unit>
+      <trans-unit id="536505947700320d4737c3edcdb0435c" resname="PrestaShop taxes are disabled for this shop.">
+        <source>PrestaShop taxes are disabled for this shop.</source>
+        <target state="needs-review-translation">It-taxxi PrestaShop huma diżattivati ​​għal dan il-ħanut.</target>
+      </trans-unit>
+      <trans-unit id="222794ef73b2ee5d46396a8f2e2d7880" resname="Prince Edward Island">
+        <source>Prince Edward Island</source>
+        <target state="needs-review-translation">Prince Edward Island</target>
+      </trans-unit>
+      <trans-unit id="6bfe7932518492fad8a9eb18d14417c5" resname="Profile fields">
+        <source>Profile fields</source>
+        <target state="needs-review-translation">Oqsma tal-profil</target>
+      </trans-unit>
+      <trans-unit id="09830269f2cc6fc41d67c985752dfda2" resname="Proportional shipping tax is enabled. This checkout requires the standard shipping tax calculation.">
+        <source>Proportional shipping tax is enabled. This checkout requires the standard shipping tax calculation.</source>
+        <target state="needs-review-translation">It-taxxa tat-tbaħħir proporzjonali hija attivata. Din il-formola tal-ordni teħtieġ il-kalkolu tat-taxxa standard tat-tbaħħir.</target>
+      </trans-unit>
+      <trans-unit id="3f7ce04f99c1beab986014346cfbd043" resname="Québec">
+        <source>Québec</source>
+        <target state="needs-review-translation">Québec</target>
+      </trans-unit>
+      <trans-unit id="3174428094ecae34cfab690bb86e09e5" resname="Québec QST (general)">
+        <source>Québec QST (general)</source>
+        <target state="needs-review-translation">Québec QST (ġenerali)</target>
+      </trans-unit>
+      <trans-unit id="539cdf2cc97def6bb8395dc821952e74" resname="Québec QST (specified)">
+        <source>Québec QST (specified)</source>
+        <target state="needs-review-translation">Quebec QST (speċifikat)</target>
+      </trans-unit>
+      <trans-unit id="e612bb364eac90a336be85598eabca47" resname="Ready for checkout">
+        <source>Ready for checkout</source>
+        <target state="needs-review-translation">Lest għall-ordnijiet</target>
+      </trans-unit>
+      <trans-unit id="baedf8b6002bd6aa65b795e1e6bf03be" resname="Record any additional tax schemes your business uses, such as OSS. Choose the scheme, territory and start date. Leave the end date empty for an ongoing registration. These records are optional for this checkout setup.">
+        <source>Record any additional tax schemes your business uses, such as OSS. Choose the scheme, territory and start date. Leave the end date empty for an ongoing registration. These records are optional for this checkout setup.</source>
+        <target state="needs-review-translation">Irreġistra kwalunkwe skemi ta’ taxxa addizzjonali li juża n-negozju tiegħek, bħall-OSS. Agħżel l-iskema, it-territorju u d-data tal-bidu. Ħalli d-data tat-tmiem vojta għal reġistrazzjoni li tkun għaddejja. Dawn ir-rekords huma fakultattivi għal din is-setup tal-formola tal-ordni.</target>
+      </trans-unit>
+      <trans-unit id="2526552a287f37c3900a00f2b4feff0e" resname="Record other business premises here if useful for your records. Use Dispatch warehouses for the place that actually sends the order.">
+        <source>Record other business premises here if useful for your records. Use Dispatch warehouses for the place that actually sends the order.</source>
+        <target state="needs-review-translation">Irreġistra bini kummerċjali ieħor hawn jekk utli għar-rekords tiegħek. Uża l-Imħażen tad-dispaċċ għall-post li fil-fatt jibgħat l-ordni.</target>
+      </trans-unit>
+      <trans-unit id="d3a6f8ee49cb5d5925709903eef076ed" resname="Registration type">
+        <source>Registration type</source>
+        <target state="needs-review-translation">Tip ta' reġistrazzjoni</target>
+      </trans-unit>
+      <trans-unit id="f22cc12954f8a6326b87efac5ab3bbd4" resname="Remove row">
+        <source>Remove row</source>
+        <target state="needs-review-translation">Neħħi ringiela</target>
+      </trans-unit>
+      <trans-unit id="efbba0f1decfd457f94d94086d8a9115" resname="Reporting currency">
+        <source>Reporting currency</source>
+        <target state="needs-review-translation">Munita tar-rappurtar</target>
+      </trans-unit>
+      <trans-unit id="aa8605e9667001ff5707ff41a4f45f8c" resname="Review recorded on %s UTC">
+        <source>Review recorded on %s UTC</source>
+        <target state="needs-review-translation">Reviżjoni rreġistrata fuq %s UTC</target>
+      </trans-unit>
+      <trans-unit id="7b9ee7b7159c61cdc16d6892c795904d" resname="Review VAT-exempt orders">
+        <source>Review VAT-exempt orders</source>
+        <target state="needs-review-translation">Irrevedi ordnijiet eżenti mill-VAT</target>
+      </trans-unit>
+      <trans-unit id="be4cc7ba93f66a3c61221f4f9f3141e2" resname="Save and verify VAT number">
+        <source>Save and verify VAT number</source>
+        <target state="needs-review-translation">Issejvja u vverifika n-numru tal-VAT</target>
+      </trans-unit>
+      <trans-unit id="1c0657e80b8e519a1a2a7e444b6a8b97" resname="Save checkout settings">
+        <source>Save checkout settings</source>
+        <target state="needs-review-translation">Issejvja s-settings tal-formola tal-ordni</target>
+      </trans-unit>
+      <trans-unit id="2dd9af2cd8616c96440c67a56394ed25" resname="Save draft profile">
+        <source>Save draft profile</source>
+        <target state="needs-review-translation">Issejvja l-abbozz tal-profil</target>
+      </trans-unit>
+      <trans-unit id="51c4832d03f533767372eca9a05490b7" resname="Save the checkout settings again to apply the updated profile. If the VAT check has reached 30 days, reopen the profile and use Save and verify VAT number before saving the checkout settings.">
+        <source>Save the checkout settings again to apply the updated profile. If the VAT check has reached 30 days, reopen the profile and use Save and verify VAT number before saving the checkout settings.</source>
+        <target state="needs-review-translation">Erġa' ssejvja s-settings tal-formola tal-ordni biex tapplika l-profil aġġornat. Jekk il-kontroll tal-VAT ikun laħaq it-30 jum, iftaħ mill-ġdid il-profil u uża Save u vverifika n-numru tal-VAT qabel issalva s-settings tal-formola tal-ordni.</target>
+      </trans-unit>
+      <trans-unit id="4c2276da6704de365a9ca04ef8846ed5" resname="Save the new details to update the VAT verification status.">
+        <source>Save the new details to update the VAT verification status.</source>
+        <target state="needs-review-translation">Issejvja d-dettalji l-ġodda biex taġġorna l-istatus tal-verifika tal-VAT.</target>
+      </trans-unit>
+      <trans-unit id="67ee714aac1e3b73a55a3fc4dabfc011" resname="Saved value">
+        <source>Saved value</source>
+        <target state="needs-review-translation">Valur ffrankat</target>
+      </trans-unit>
+      <trans-unit id="32e3cf3b34e18edcadbf0a2000f7d451" resname="See what is missing in seller profiles">
+        <source>See what is missing in seller profiles</source>
+        <target state="needs-review-translation">Ara x'inhu nieqes fil-profili tal-bejjiegħa</target>
+      </trans-unit>
+      <trans-unit id="a58f0a5c8ca56309af25346c508d66de" resname="Select a carrier">
+        <source>Select a carrier</source>
+        <target state="needs-review-translation">Agħżel trasportatur</target>
+      </trans-unit>
+      <trans-unit id="c63b5541500def634feb19f79cd62411" resname="Select a carrier for deliveries to EU businesses.">
+        <source>Select a carrier for deliveries to EU businesses.</source>
+        <target state="needs-review-translation">Agħżel trasportatur għall-kunsinni lin-negozji tal-UE.</target>
+      </trans-unit>
+      <trans-unit id="5fe7ca009ef1c0aa5c0d782a8be37e0e" resname="Select a country">
+        <source>Select a country</source>
+        <target state="needs-review-translation">Agħżel pajjiż</target>
+      </trans-unit>
+      <trans-unit id="4051db8644bb034a6cb847bd1b25407b" resname="Select a country or region">
+        <source>Select a country or region</source>
+        <target state="needs-review-translation">Agħżel pajjiż jew reġjun</target>
+      </trans-unit>
+      <trans-unit id="7d9ccccf4e5cc7d7949f26f0a2f5f341" resname="Select a currency">
+        <source>Select a currency</source>
+        <target state="needs-review-translation">Agħżel munita</target>
+      </trans-unit>
+      <trans-unit id="00e73403af287736c535a137458fd69f" resname="Select a profile with one warehouse for this checkout, or edit this profile to keep one warehouse.">
+        <source>Select a profile with one warehouse for this checkout, or edit this profile to keep one warehouse.</source>
+        <target state="needs-review-translation">Agħżel profil b'maħżen wieħed għal din il-formola tal-ordni, jew editja dan il-profil biex iżżomm maħżen wieħed.</target>
+      </trans-unit>
+      <trans-unit id="ccaebe1f68f53359527f3fb1de440117" resname="Select a ready seller profile">
+        <source>Select a ready seller profile</source>
+        <target state="needs-review-translation">Agħżel profil tal-bejjiegħ lest</target>
+      </trans-unit>
+      <trans-unit id="b07fbf04c5a3bc51045bf21d98aec780" resname="Select a seller profile before enabling the VAT exemption.">
+        <source>Select a seller profile before enabling the VAT exemption.</source>
+        <target state="needs-review-translation">Agħżel profil tal-bejjiegħ qabel ma tippermetti l-eżenzjoni tal-VAT.</target>
+      </trans-unit>
+      <trans-unit id="18b491fcd8b0efb5de47be83764ece16" resname="Select a shop you are authorized to configure.">
+        <source>Select a shop you are authorized to configure.</source>
+        <target state="needs-review-translation">Agħżel ħanut li int awtorizzat li tikkonfigura.</target>
+      </trans-unit>
+      <trans-unit id="6cb57689f4bb0029f26938bdcd44c99f" resname="Select a type">
+        <source>Select a type</source>
+        <target state="needs-review-translation">Agħżel tip</target>
+      </trans-unit>
+      <trans-unit id="c55002a3f3c0c5aa85d2a288cb2f553c" resname="Select the type, location and start date. Leave the end date empty for an ongoing registration.">
+        <source>Select the type, location and start date. Leave the end date empty for an ongoing registration.</source>
+        <target state="needs-review-translation">Agħżel it-tip, il-post u d-data tal-bidu. Ħalli d-data tat-tmiem vojta għal reġistrazzjoni li tkun għaddejja.</target>
+      </trans-unit>
+      <trans-unit id="170af0bbcb25d5f43d7a74f61c2d264c" resname="Seller profile">
+        <source>Seller profile</source>
+        <target state="needs-review-translation">Profil tal-bejjiegħ</target>
+      </trans-unit>
+      <trans-unit id="9530bca748cc67c3fadd2fd4bbb1f82b" resname="Set up EU business checkout">
+        <source>Set up EU business checkout</source>
+        <target state="needs-review-translation">Twaqqaf Ordnijiet għan-negozji fl-UE</target>
+      </trans-unit>
+      <trans-unit id="f4f70727dc34561dfde1a3c529b6205c" resname="Settings">
+        <source>Settings</source>
+        <target state="needs-review-translation">Issettjar</target>
+      </trans-unit>
+      <trans-unit id="f6fc1fc629526d770a9560e7454765f7" resname="Shop time zone">
+        <source>Shop time zone</source>
+        <target state="needs-review-translation">Żona tal-ħin tal-ħanut</target>
+      </trans-unit>
+      <trans-unit id="16de73642e680f7aec0bd49c1f859ea7" resname="Start with a seller profile. The profile identifies the business and the warehouse that actually sends the parcel. The checkout uses both when deciding whether it can recalculate VAT.">
+        <source>Start with a seller profile. The profile identifies the business and the warehouse that actually sends the parcel. The checkout uses both when deciding whether it can recalculate VAT.</source>
+        <target state="needs-review-translation">Ibda bi profil tal-bejjiegħ. Il-profil jidentifika n-negozju u l-maħżen li fil-fatt jibgħat il-pakkett. Il-formola tal-ordni tuża t-tnejn meta tiddeċiedi jekk tistax tikkalkula mill-ġdid il-VAT.</target>
+      </trans-unit>
+      <trans-unit id="d31d388569f133d589053cc009047725" resname="Tax registrations">
+        <source>Tax registrations</source>
+        <target state="needs-review-translation">Reġistrazzjonijiet ta' taxxa</target>
+      </trans-unit>
+      <trans-unit id="3200bc83253841291cdc4d70f77391d7" resname="Test from the storefront">
+        <source>Test from the storefront</source>
+        <target state="needs-review-translation">Test mill-maħżen</target>
+      </trans-unit>
+      <trans-unit id="0e69539eb56db56b91fd63c1b16f1bdc" resname="The draft profile changed. Reload the list and try again.">
+        <source>The draft profile changed. Reload the list and try again.</source>
+        <target state="needs-review-translation">L-abbozz tal-profil inbidel. Erġa' tagħbija l-lista u erġa' pprova.</target>
+      </trans-unit>
+      <trans-unit id="cdcae7d6f1a3a202c8427fa5c53220be" resname="The installed NestPay module requires a VAT Manager integration.">
+        <source>The installed NestPay module requires a VAT Manager integration.</source>
+        <target state="needs-review-translation">Il-modulu NestPay installat jeħtieġ integrazzjoni ta' VAT Manager.</target>
+      </trans-unit>
+      <trans-unit id="f341abfccf43902984b3cdfa9ce48b47" resname="The latest version has not been checked yet.">
+        <source>The latest version has not been checked yet.</source>
+        <target state="needs-review-translation">L-aħħar verżjoni għadha ma ġietx iċċekkjata.</target>
+      </trans-unit>
+      <trans-unit id="9b1c30237ba8488da852ca305c708f59" resname="The module is up to date.">
+        <source>The module is up to date.</source>
+        <target state="needs-review-translation">Il-modulu huwa aġġornat.</target>
+      </trans-unit>
+      <trans-unit id="18829a6d82a9c134f2228774f7cd817d" resname="The module uses the time zone configured in PrestaShop Localization.">
+        <source>The module uses the time zone configured in PrestaShop Localization.</source>
+        <target state="needs-review-translation">Il-modulu juża ż-żona tal-ħin konfigurata fil-Lokalizzazzjoni PrestaShop.</target>
+      </trans-unit>
+      <trans-unit id="af1084d5b85064320bde6bfb0d6de432" resname="The Norwegian register did not confirm VAT registration">
+        <source>The Norwegian register did not confirm VAT registration</source>
+        <target state="needs-review-translation">Ir-reġistru Norveġiż ma kkonfermax ir-reġistrazzjoni tal-VAT</target>
+      </trans-unit>
+      <trans-unit id="d2231a33e1ea08b668dc41a449657622" resname="The official PrestaShop cheque and cash-on-delivery modules can also be selected with supported versions. The shop must allow the method for this customer and order, and its order state must remain unpaid until you receive payment.">
+        <source>The official PrestaShop cheque and cash-on-delivery modules can also be selected with supported versions. The shop must allow the method for this customer and order, and its order state must remain unpaid until you receive payment.</source>
+        <target state="needs-review-translation">Iċ-ċekk uffiċjali PrestaShop u l-moduli tal-konsenja fi flus kontanti jistgħu jintgħażlu wkoll b'verżjonijiet appoġġjati. Il-ħanut għandu jippermetti l-metodu għal dan il-klijent u l-ordni, u l-istat tal-ordni tiegħu għandu jibqa 'mhux imħallas sakemm tirċievi l-ħlas.</target>
+      </trans-unit>
+      <trans-unit id="116795ed2556cc923ff60328291c6c7e" resname="The profile is missing the warehouse from which orders are shipped.">
+        <source>The profile is missing the warehouse from which orders are shipped.</source>
+        <target state="needs-review-translation">Il-profil huwa nieqes il-maħżen li minnu jintbagħtu l-ordnijiet.</target>
+      </trans-unit>
+      <trans-unit id="1bd9c664cc62438cdec8d5ebc267785c" resname="The register could not be reached or returned no usable result">
+        <source>The register could not be reached or returned no usable result</source>
+        <target state="needs-review-translation">Ir-reġistru ma setax jintlaħaq jew irritorna l-ebda riżultat użabbli</target>
+      </trans-unit>
+      <trans-unit id="10729241c3968dbdd0271371529cbb68" resname="The release has no installation ZIP and SHA-256 assets.">
+        <source>The release has no installation ZIP and SHA-256 assets.</source>
+        <target state="needs-review-translation">Ir-rilaxx m'għandu l-ebda assi ta 'installazzjoni ZIP u SHA-256.</target>
+      </trans-unit>
+      <trans-unit id="8d252c5c3dff958bf5b3a007fd7ce42e" resname="The saved carrier is unavailable. Select an active PrestaShop carrier and save again.">
+        <source>The saved carrier is unavailable. Select an active PrestaShop carrier and save again.</source>
+        <target state="needs-review-translation">It-trasportatur salvat mhuwiex disponibbli. Agħżel trasportatur PrestaShop attiv u erġa ssejvja.</target>
+      </trans-unit>
+      <trans-unit id="9a4f52c48cd7d53a4a9bec217229e1e8" resname="The saved seller profile is missing. Select a ready profile and save the checkout settings.">
+        <source>The saved seller profile is missing. Select a ready profile and save the checkout settings.</source>
+        <target state="needs-review-translation">Il-profil tal-bejjiegħ salvat huwa nieqes. Agħżel profil lest u ssalva s-settings tal-formola tal-ordni.</target>
+      </trans-unit>
+      <trans-unit id="ee133d2dbb7cb1e4f9640fa55d295d8b" resname="The saved seller profile is ready and has changed. Save the checkout settings to apply the updated profile.">
+        <source>The saved seller profile is ready and has changed. Save the checkout settings to apply the updated profile.</source>
+        <target state="needs-review-translation">Il-profil tal-bejjiegħ salvat huwa lest u nbidel. Issejvja s-settings tal-formola tal-ordni biex tapplika l-profil aġġornat.</target>
+      </trans-unit>
+      <trans-unit id="fcc247e9b21c3f72d7ff96d7ab673912" resname="The saved seller profile needs attention. Correct it in the profile table or select another ready profile, then save.">
+        <source>The saved seller profile needs attention. Correct it in the profile table or select another ready profile, then save.</source>
+        <target state="needs-review-translation">Il-profil tal-bejjiegħ salvat jeħtieġ attenzjoni. Ikkoreġiha fit-tabella tal-profil jew agħżel profil ieħor lest, imbagħad issalva.</target>
+      </trans-unit>
+      <trans-unit id="b70f33ad08ef3c3cc375c07eb733480a" resname="The selected carrier is unavailable. Choose an active standard PrestaShop carrier.">
+        <source>The selected carrier is unavailable. Choose an active standard PrestaShop carrier.</source>
+        <target state="needs-review-translation">It-trasportatur magħżul mhuwiex disponibbli. Agħżel trasportatur PrestaShop standard attiv.</target>
+      </trans-unit>
+      <trans-unit id="fe37cdccab1878e21f9fcaf48d77e71b" resname="The selected seller profile needs attention. Follow the instruction in the profile table and save the checkout settings again.">
+        <source>The selected seller profile needs attention. Follow the instruction in the profile table and save the checkout settings again.</source>
+        <target state="needs-review-translation">Il-profil tal-bejjiegħ magħżul jeħtieġ attenzjoni. Segwi l-istruzzjoni fit-tabella tal-profil u erġa ssejvja s-settings tal-formola tal-ordni.</target>
+      </trans-unit>
+      <trans-unit id="728dcecda3b17d3c3c6fe53f8be0d02b" resname="The seller dropdown is empty">
+        <source>The seller dropdown is empty</source>
+        <target state="needs-review-translation">Id-dropdown tal-bejjiegħ huwa vojt</target>
+      </trans-unit>
+      <trans-unit id="5f123c2fb08e3ce9155efbd74fc7aae6" resname="The total still includes VAT">
+        <source>The total still includes VAT</source>
+        <target state="needs-review-translation">It-total għadu jinkludi l-VAT</target>
+      </trans-unit>
+      <trans-unit id="96cce2fbe504ce548d87f888b42264e8" resname="The VAT review could not be saved. Reload the order and try again.">
+        <source>The VAT review could not be saved. Reload the order and try again.</source>
+        <target state="needs-review-translation">Ir-reviżjoni tal-VAT ma setgħetx tiġi salvata. Erġa' tagħbija l-ordni u erġa' pprova.</target>
+      </trans-unit>
+      <trans-unit id="3dc2530f5817757ef66b3b10e6b46e81" resname="The VIES check is more than 30 days old. Verify the VAT number again.">
+        <source>The VIES check is more than 30 days old. Verify the VAT number again.</source>
+        <target state="needs-review-translation">Iċ-ċekk VIES għandu aktar minn 30 jum. Ivverifika n-numru tal-VAT mill-ġdid.</target>
+      </trans-unit>
+      <trans-unit id="0ae936e45549aa6d4805d81953bdfcd8" resname="The warehouse is where the parcel physically leaves for the buyer. Choose its country or region and enter its postcode. In Northern Ireland use the Northern Ireland region, a BT postcode and an XI VAT number. Where the warehouse has a different registration from the seller profile, fill in VAT number for the dispatch warehouse.">
+        <source>The warehouse is where the parcel physically leaves for the buyer. Choose its country or region and enter its postcode. In Northern Ireland use the Northern Ireland region, a BT postcode and an XI VAT number. Where the warehouse has a different registration from the seller profile, fill in VAT number for the dispatch warehouse.</source>
+        <target state="needs-review-translation">Il-maħżen huwa fejn il-pakkett jitlaq fiżikament għax-xerrej. Agħżel il-pajjiż jew ir-reġjun tiegħu u daħħal il-kodiċi postali tiegħu. Fl-Irlanda ta' Fuq uża r-reġjun ta' l-Irlanda ta' Fuq, kodiċi postali BT u numru tal-VAT XI. Fejn il-maħżen għandu reġistrazzjoni differenti mill-profil tal-bejjiegħ, imla n-numru tal-VAT għall-maħżen tat-tbaħħir.</target>
+      </trans-unit>
+      <trans-unit id="2b84a829ed43f68db821f252bf700578" resname="There are no draft profiles for this shop.">
+        <source>There are no draft profiles for this shop.</source>
+        <target state="needs-review-translation">M'hemm l-ebda abbozz ta' profili għal dan il-ħanut.</target>
+      </trans-unit>
+      <trans-unit id="cec9fe2e8385351c48ae1d772a83e406" resname="This free GitHub module is provided without individual technical support. Installation, configuration, production testing, updates and troubleshooting are available to customers of Joobox PrestaShop Cloud or another paid service expressly agreed with JOO INTERNET MEDIA LTD.">
+        <source>This free GitHub module is provided without individual technical support. Installation, configuration, production testing, updates and troubleshooting are available to customers of Joobox PrestaShop Cloud or another paid service expressly agreed with JOO INTERNET MEDIA LTD.</source>
+        <target state="needs-review-translation">Dan il-modulu GitHub b’xejn huwa pprovdut mingħajr appoġġ tekniku individwali. L-installazzjoni, il-konfigurazzjoni, l-ittestjar fil-produzzjoni, l-aġġornamenti u s-soluzzjoni tal-problemi huma disponibbli għall-klijenti ta’ Joobox PrestaShop Cloud jew ta’ servizz ieħor bi ħlas miftiehem espressament ma’ JOO INTERNET MEDIA LTD.</target>
+      </trans-unit>
+      <trans-unit id="10a5f746bac9ffba740dfcff24c86d77" resname="This payment module does not provide a compatible VAT checkout integration.">
+        <source>This payment module does not provide a compatible VAT checkout integration.</source>
+        <target state="needs-review-translation">Dan il-modulu tal-ħlas ma jipprovdix integrazzjoni kompatibbli tal-formola tal-ordni tal-VAT.</target>
+      </trans-unit>
+      <trans-unit id="cd5a4e670d6e65659d1fb1bae69688cf" resname="This PrestaShop or PHP version is outside the module target range.">
+        <source>This PrestaShop or PHP version is outside the module target range.</source>
+        <target state="needs-review-translation">Din il-verżjoni PrestaShop jew PHP hija barra mill-firxa fil-mira tal-modulu.</target>
+      </trans-unit>
+      <trans-unit id="23fc12a85fa2ebe7bbc52f0642fb7d27" resname="This will permanently remove the draft profile from this shop.">
+        <source>This will permanently remove the draft profile from this shop.</source>
+        <target state="needs-review-translation">Dan se jneħħi b'mod permanenti l-abbozz tal-profil minn dan il-ħanut.</target>
+      </trans-unit>
+      <trans-unit id="cd2da4738b1b4138a0b1a3f414816d18" resname="To verify a dispatch VAT number, enter one eligible warehouse with its postcode and use the VAT number issued for that territory.">
+        <source>To verify a dispatch VAT number, enter one eligible warehouse with its postcode and use the VAT number issued for that territory.</source>
+        <target state="needs-review-translation">Biex tivverifika numru tal-VAT tad-dispaċċ, daħħal maħżen eliġibbli wieħed bil-kodiċi postali tiegħu u uża n-numru tal-VAT maħruġ għal dak it-territorju.</target>
+      </trans-unit>
+      <trans-unit id="3c2e6e89a99440041841a2d64518f19d" resname="Total (VAT exempt)">
+        <source>Total (VAT exempt)</source>
+        <target state="needs-review-translation">Total (eżenti mill-VAT)</target>
+      </trans-unit>
+      <trans-unit id="cf654974efca562548f8e4bbd16d4dc3" resname="UK VAT registration">
+        <source>UK VAT registration</source>
+        <target state="needs-review-translation">Reġistrazzjoni tal-VAT tar-Renju Unit</target>
+      </trans-unit>
+      <trans-unit id="e3746da3a9eefd0dbc429382b36767cf" resname="Unable to access the draft profiles. Reload and try again.">
+        <source>Unable to access the draft profiles. Reload and try again.</source>
+        <target state="needs-review-translation">Ma tistax taċċessa l-abbozz tal-profili. Erġa' tagħbija u erġa' pprova.</target>
+      </trans-unit>
+      <trans-unit id="251d1bf591103fc94608a46f00dd964d" resname="Unable to save the checkout settings. Try again.">
+        <source>Unable to save the checkout settings. Try again.</source>
+        <target state="needs-review-translation">Ma tistax tissejvja s-settings tal-formola tal-ordni. Erġa' pprova.</target>
+      </trans-unit>
+      <trans-unit id="ddc725eae7cbd49e09089df5f6cd7f50" resname="Unable to verify the latest version from GitHub. Check releases manually.">
+        <source>Unable to verify the latest version from GitHub. Check releases manually.</source>
+        <target state="needs-review-translation">Ma setgħetx tiġi vverifikata l-aħħar verżjoni minn GitHub. Iċċekkja r-rilaxxi manwalment.</target>
+      </trans-unit>
+      <trans-unit id="b12248e0f317a39022579b94dd46ce7f" resname="Unnamed profile">
+        <source>Unnamed profile</source>
+        <target state="needs-review-translation">Profil bla isem</target>
+      </trans-unit>
+      <trans-unit id="e2b8575e1fd2467e8d1ee9749a57513c" resname="Update check">
+        <source>Update check</source>
+        <target state="needs-review-translation">Verifika għall-aġġornamenti</target>
+      </trans-unit>
+      <trans-unit id="f5359d1dd07def542aa9b0577fb27068" resname="Update status">
+        <source>Update status</source>
+        <target state="needs-review-translation">Stat tal-aġġornament</target>
+      </trans-unit>
+      <trans-unit id="3a182c9afbfbce31b7e3d51ab9ef7d06" resname="Use a supported version of the PrestaShop payment module and configure its unpaid order status.">
+        <source>Use a supported version of the PrestaShop payment module and configure its unpaid order status.</source>
+        <target state="needs-review-translation">Uża verżjoni appoġġjata tal-modulu tal-ħlas PrestaShop u kkonfigura l-istatus tal-ordni mhux imħallas tiegħu.</target>
+      </trans-unit>
+      <trans-unit id="2629141de12fdad9fc37081ba67e6ae6" resname="Use Save and verify VAT number to obtain a VIES result for the warehouse territory.">
+        <source>Use Save and verify VAT number to obtain a VIES result for the warehouse territory.</source>
+        <target state="needs-review-translation">Uża Save u vverifika n-numru tal-VAT biex tikseb riżultat VIES għat-territorju tal-maħżen.</target>
+      </trans-unit>
+      <trans-unit id="cfe3556b7d6f3f09ee339d1e203d51bb" resname="Use the compatible eCard VÚB 1.7.8 build. It requires the order-before-payment mode, Hash Version 2, Auth, valid order states and debugging off.">
+        <source>Use the compatible eCard VÚB 1.7.8 build. It requires the order-before-payment mode, Hash Version 2, Auth, valid order states and debugging off.</source>
+        <target state="needs-review-translation">Uża l-eCard kompatibbli VÚB 1.7.8 build. Tirrikjedi l-modalità ta 'ordni qabel il-ħlas, Verżjoni Hash 2, Auth, stati ta' ordni validi u debugging off.</target>
+      </trans-unit>
+      <trans-unit id="ef138a53efce18375dfc93452db98b51" resname="Use the number issued in the selected country. Save and verify sends it to the relevant official register where automatic verification is available.">
+        <source>Use the number issued in the selected country. Save and verify sends it to the relevant official register where automatic verification is available.</source>
+        <target state="needs-review-translation">Uża n-numru maħruġ fil-pajjiż magħżul. Issejvja u tivverifika tibgħatha lir-reġistru uffiċjali rilevanti fejn tkun disponibbli verifika awtomatika.</target>
+      </trans-unit>
+      <trans-unit id="3046e8bb489b76bfb2db61a50a5b5bc9" resname="Use the registered business name that identifies the seller on legal and tax records.">
+        <source>Use the registered business name that identifies the seller on legal and tax records.</source>
+        <target state="needs-review-translation">Uża l-isem tan-negozju reġistrat li jidentifika l-bejjiegħ fir-rekords legali u tat-taxxa.</target>
+      </trans-unit>
+      <trans-unit id="eb902cf204f3e4dfffeb56d92a9b5c26" resname="Valid from">
+        <source>Valid from</source>
+        <target state="needs-review-translation">Valida minn</target>
+      </trans-unit>
+      <trans-unit id="edfb9301e37e67b3b16da2783aaa78d5" resname="Valid until (optional)">
+        <source>Valid until (optional)</source>
+        <target state="needs-review-translation">Validu sa (mhux obbligatorju)</target>
+      </trans-unit>
+      <trans-unit id="a8799e9ae54a587350af56155cc6dd98" resname="VAT exempt · Review required">
+        <source>VAT exempt · Review required</source>
+        <target state="needs-review-translation">Eżenti mill-VAT · Jeħtieġ verifika</target>
+      </trans-unit>
+      <trans-unit id="8d4e003d7f7a49daab6420f2a7a40565" resname="VAT exempt · Reviewed">
+        <source>VAT exempt · Reviewed</source>
+        <target state="needs-review-translation">Eżenti mill-VAT · Ivverifikat</target>
+      </trans-unit>
+      <trans-unit id="713da9f821a60f239c7de23c115ba238" resname="VAT exemption is disabled for this shop. Select the seller and carrier, confirm the dispatch conditions and save.">
+        <source>VAT exemption is disabled for this shop. Select the seller and carrier, confirm the dispatch conditions and save.</source>
+        <target state="needs-review-translation">L-eżenzjoni tal-VAT hija diżattivata għal dan il-ħanut. Agħżel il-bejjiegħ u t-trasportatur, ikkonferma l-kundizzjonijiet tad-dispaċċ u ssalva.</target>
+      </trans-unit>
+      <trans-unit id="7a318ee0950d6f18b81a06961a806df1" resname="VAT exemption is enabled. In checkout, confirm the addresses and the configured carrier to recalculate the total.">
+        <source>VAT exemption is enabled. In checkout, confirm the addresses and the configured carrier to recalculate the total.</source>
+        <target state="needs-review-translation">L-eżenzjoni mill-VAT hija attivata. Fil-formola tal-ordni, ikkonferma l-indirizzi u t-trasportatur konfigurat biex tikkalkula mill-ġdid it-total.</target>
+      </trans-unit>
+      <trans-unit id="7cb32e708d6b961d476baced73d362bb" resname="VAT number">
+        <source>VAT number</source>
+        <target state="needs-review-translation">Numru tal-VAT</target>
+      </trans-unit>
+      <trans-unit id="9d61fad240f9d3c87f0e87cb54ac7753" resname="VAT number for the dispatch warehouse (optional)">
+        <source>VAT number for the dispatch warehouse (optional)</source>
+        <target state="needs-review-translation">Numru tal-VAT għall-maħżen tat-tbaħħir (mhux obbligatorju)</target>
+      </trans-unit>
+      <trans-unit id="aece559014b09928bdbbf7e5a3f6e6c2" resname="VAT number missing">
+        <source>VAT number missing</source>
+        <target state="needs-review-translation">Numru tal-VAT nieqes</target>
+      </trans-unit>
+      <trans-unit id="7174337b944e08b03b53488fe065880e" resname="VAT registration">
+        <source>VAT registration</source>
+        <target state="needs-review-translation">Reġistrazzjoni tal-VAT</target>
+      </trans-unit>
+      <trans-unit id="05fe3b719a49e40b9a799c7190a29498" resname="VAT review">
+        <source>VAT review</source>
+        <target state="needs-review-translation">Reviżjoni tal-VAT</target>
+      </trans-unit>
+      <trans-unit id="83cff57c0f09dfdc649605f6119b675e" resname="VAT territory %s → %s">
+        <source>VAT territory %s → %s</source>
+        <target state="needs-review-translation">It-territorju tal-VAT %s → %s</target>
+      </trans-unit>
+      <trans-unit id="0d92f53ade11536f217be5c9621ede7c" resname="VAT verification">
+        <source>VAT verification</source>
+        <target state="needs-review-translation">Verifika tal-VAT</target>
+      </trans-unit>
+      <trans-unit id="09434bc19af9e9d41eff3980c1b87f3a" resname="Verify VAT number">
+        <source>Verify VAT number</source>
+        <target state="needs-review-translation">Ivverifika n-numru tal-VAT</target>
+      </trans-unit>
+      <trans-unit id="26b556b0e2b75076f0b31b363833d178" resname="VIES confirmed the number for EU cross-border VAT">
+        <source>VIES confirmed the number for EU cross-border VAT</source>
+        <target state="needs-review-translation">Il-VIES ikkonferma n-numru għall-VAT transkonfinali tal-UE</target>
+      </trans-unit>
+      <trans-unit id="39eaa719507510fd8ff73a9336ae1755" resname="VIES did not confirm the number for EU cross-border VAT">
+        <source>VIES did not confirm the number for EU cross-border VAT</source>
+        <target state="needs-review-translation">Il-VIES ma kkonfermax in-numru għall-VAT transkonfinali tal-UE</target>
+      </trans-unit>
+      <trans-unit id="abd8b9ee8c07d92152fc53c6eeac4b52" resname="VIES did not confirm this VAT number. Check it and verify again.">
+        <source>VIES did not confirm this VAT number. Check it and verify again.</source>
+        <target state="needs-review-translation">Il-VIES ma kkonfermax dan in-numru tal-VAT. Iċċekkjaha u erġa 'vverifika.</target>
+      </trans-unit>
+      <trans-unit id="ab64bced351b21d9cc83a4d289d37ce2" resname="VIES did not return a result. Verify the VAT number again when the service is available.">
+        <source>VIES did not return a result. Verify the VAT number again when the service is available.</source>
+        <target state="needs-review-translation">VIES ma rritornax riżultat. Ivverifika n-numru tal-VAT mill-ġdid meta s-servizz ikun disponibbli.</target>
+      </trans-unit>
+      <trans-unit id="c3a683c512e16c36fe33d76001ad19e4" resname="Warehouse name">
+        <source>Warehouse name</source>
+        <target state="needs-review-translation">Isem tal-maħżen</target>
+      </trans-unit>
+      <trans-unit id="f55b609e108112480cdb3424e88ee3f0" resname="When checkout needs attention">
+        <source>When checkout needs attention</source>
+        <target state="needs-review-translation">Meta l-formola tal-ordni teħtieġ attenzjoni</target>
+      </trans-unit>
+      <trans-unit id="6310f8e1d84bcafe0262f372d92fae68" resname="Yukon">
+        <source>Yukon</source>
+        <target state="needs-review-translation">Yukon</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

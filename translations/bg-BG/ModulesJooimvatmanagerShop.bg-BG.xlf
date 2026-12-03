@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="ModulesJooimvatmanagerShop" datatype="plaintext" source-language="en-US" target-language="bg-BG">
+    <body>
+      <trans-unit id="6a0b8fb47e8320979437b3ce9f5eb375" resname="Confirm an eligible delivery method to update the VAT calculation.">
+        <source>Confirm an eligible delivery method to update the VAT calculation.</source>
+        <target state="needs-review-translation">Потвърдете допустим метод за доставка, за да актуализирате изчислението на ДДС.</target>
+      </trans-unit>
+      <trans-unit id="335b39a26cf57f71eba521b45ae119d2" resname="Confirm your addresses and continue to delivery. The VAT calculation is updated after you confirm an eligible carrier.">
+        <source>Confirm your addresses and continue to delivery. The VAT calculation is updated after you confirm an eligible carrier.</source>
+        <target state="needs-review-translation">Потвърдете адресите си и продължете с доставката. Изчислението на ДДС се актуализира, след като потвърдите отговарящ на условията превозвач.</target>
+      </trans-unit>
+      <trans-unit id="87e1ae832dc2a32596b2470c165293e5" resname="Dispatch VAT number %s · Customer VAT number %s">
+        <source>Dispatch VAT number %s · Customer VAT number %s</source>
+        <target state="needs-review-translation">ДДС номер на изпращане %s · ДДС номер на клиент %s</target>
+      </trans-unit>
+      <trans-unit id="59a332c8a8836b1f13b34ab98c3830d5" resname="For the VAT exemption, choose a delivery address in the VAT territory that issued the VAT number. The displayed total uses the shop tax rules.">
+        <source>For the VAT exemption, choose a delivery address in the VAT territory that issued the VAT number. The displayed total uses the shop tax rules.</source>
+        <target state="needs-review-translation">За освобождаване от ДДС изберете адрес за доставка на ДДС територията, която е издала ДДС номера. Показаната обща сума използва данъчните правила на магазина.</target>
+      </trans-unit>
+      <trans-unit id="ddc796b10ff22262407e143e3b59fdff" resname="PrestaShop module by">
+        <source>PrestaShop module by</source>
+        <target state="needs-review-translation">Модул за PrestaShop от</target>
+      </trans-unit>
+      <trans-unit id="278da4dfbcf39f8399b68880e8c8ea5e" resname="The selected delivery method is outside the VAT exemption setup. Choose an eligible carrier to recalculate.">
+        <source>The selected delivery method is outside the VAT exemption setup. Choose an eligible carrier to recalculate.</source>
+        <target state="needs-review-translation">Избраният метод на доставка е извън настройката за освобождаване от ДДС. Изберете отговарящ на условията превозвач, за да преизчислите.</target>
+      </trans-unit>
+      <trans-unit id="1b96bef0f398b3950f6b39e3a5e541c4" resname="The VAT calculation changed. Review your order total and confirm the payment again.">
+        <source>The VAT calculation changed. Review your order total and confirm the payment again.</source>
+        <target state="needs-review-translation">Изчислението на ДДС е променено. Прегледайте общата сума на поръчката си и потвърдете плащането отново.</target>
+      </trans-unit>
+      <trans-unit id="9bbbd282dffdef7cf882452fda3a8a08" resname="The VAT exemption requires a VIES-confirmed VAT number and a confirmed carrier to the same VAT territory as the billing address. The displayed total uses the shop tax rules.">
+        <source>The VAT exemption requires a VIES-confirmed VAT number and a confirmed carrier to the same VAT territory as the billing address. The displayed total uses the shop tax rules.</source>
+        <target state="needs-review-translation">Освобождаването от ДДС изисква потвърден от VIES номер по ДДС и потвърден превозвач до същата територия по ДДС като адреса за фактуриране. Показаната обща сума използва данъчните правила на магазина.</target>
+      </trans-unit>
+      <trans-unit id="0486a030c7b047e11a3f93b56d1df7a6" resname="The VAT registry is temporarily unavailable. The displayed total uses the shop tax rules.">
+        <source>The VAT registry is temporarily unavailable. The displayed total uses the shop tax rules.</source>
+        <target state="needs-review-translation">Регистърът по ДДС е временно недостъпен. Показаната обща сума използва данъчните правила на магазина.</target>
+      </trans-unit>
+      <trans-unit id="3320ea4a38bb33b0cc46d29d9dc4d087" resname="This destination requires a manual VAT review. The displayed total uses the shop tax rules.">
+        <source>This destination requires a manual VAT review. The displayed total uses the shop tax rules.</source>
+        <target state="needs-review-translation">Тази дестинация изисква ръчен преглед на ДДС. Показаната обща сума използва данъчните правила на магазина.</target>
+      </trans-unit>
+      <trans-unit id="099ea8f0dc0001caa19daa22d44339d9" resname="VAT exempt intra-Community supply of goods under Article 138 of Directive 2006/112/EC.">
+        <source>VAT exempt intra-Community supply of goods under Article 138 of Directive 2006/112/EC.</source>
+        <target state="needs-review-translation">Освободена от ДДС вътреобщностна доставка на стоки съгласно член 138 от Директива 2006/112/ЕО.</target>
+      </trans-unit>
+      <trans-unit id="a76e5e29a73cf4a5e8d6d0a4cbbc10ac" resname="VAT exempt intra-Community supply of goods under Section 43 of the Slovak VAT Act.">
+        <source>VAT exempt intra-Community supply of goods under Section 43 of the Slovak VAT Act.</source>
+        <target state="needs-review-translation">Освободена от ДДС вътреобщностна доставка на стоки съгласно раздел 43 от словашкия Закон за ДДС.</target>
+      </trans-unit>
+      <trans-unit id="908e4c179c08995e614d55a1a3c321f8" resname="VAT exemption for an intra-EU business delivery. The order total is checked again when you confirm payment.">
+        <source>VAT exemption for an intra-EU business delivery. The order total is checked again when you confirm payment.</source>
+        <target state="needs-review-translation">Освобождаване от ДДС за бизнес доставка в рамките на ЕС. Общата сума на поръчката се проверява отново, когато потвърдите плащането.</target>
+      </trans-unit>
+      <trans-unit id="bce9ac10de55373ef9f1077e63462060" resname="VAT exemption is unavailable for this checkout. The displayed total uses the shop tax rules.">
+        <source>VAT exemption is unavailable for this checkout. The displayed total uses the shop tax rules.</source>
+        <target state="needs-review-translation">Освобождаването от ДДС не е налично за този формуляр за поръчка. Показаната обща сума използва данъчните правила на магазина.</target>
+      </trans-unit>
+      <trans-unit id="55b449a171b6aa11c670179adf396bae" resname="VIES did not confirm the VAT number. Check the billing address. The displayed total uses the shop tax rules.">
+        <source>VIES did not confirm the VAT number. Check the billing address. The displayed total uses the shop tax rules.</source>
+        <target state="needs-review-translation">VIES не потвърди номера по ДДС. Проверете адреса за фактуриране. Показаната обща сума използва данъчните правила на магазина.</target>
+      </trans-unit>
+      <trans-unit id="fd384e2d2b07a5ca47e43e0e5b392224" resname="Zero-rated supply of goods from Northern Ireland under UK VAT Notice 725.">
+        <source>Zero-rated supply of goods from Northern Ireland under UK VAT Notice 725.</source>
+        <target state="needs-review-translation">Доставка на стоки с нулева ставка от Северна Ирландия съгласно ДДС известие 725 на Обединеното кралство.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

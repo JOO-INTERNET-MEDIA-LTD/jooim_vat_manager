@@ -1,0 +1,923 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="ModulesJooimvatmanagerAdmin" datatype="plaintext" source-language="en-US" target-language="nl-NL">
+    <body>
+      <trans-unit id="389b04eaaf5e120861e4d31cf2ae06b6" resname="(VAT exempt)">
+        <source>(VAT exempt)</source>
+        <target state="needs-review-translation">(BTW vrijgesteld)</target>
+      </trans-unit>
+      <trans-unit id="105639f6b7c568ce5ecf630b6d196109" resname="A new module version is available.">
+        <source>A new module version is available.</source>
+        <target state="needs-review-translation">Er is een nieuwe moduleversie beschikbaar.</target>
+      </trans-unit>
+      <trans-unit id="2583a9189056d67aea24dafb10e999ad" resname="A ready profile was edited">
+        <source>A ready profile was edited</source>
+        <target state="needs-review-translation">Er is een gereed profiel bewerkt</target>
+      </trans-unit>
+      <trans-unit id="e3228bac80f6a13f362fb5b3f4ac53b5" resname="A selected payment method is unavailable for VAT-exempt checkout. Check the installed payment modules and save the selection again.">
+        <source>A selected payment method is unavailable for VAT-exempt checkout. Check the installed payment modules and save the selection again.</source>
+        <target state="needs-review-translation">Een geselecteerde betaalmethode is niet beschikbaar voor het bestelproces met BTW-vrijstelling. Controleer de geïnstalleerde betaalmodules en sla de selectie opnieuw op.</target>
+      </trans-unit>
+      <trans-unit id="3d6623b8d5249788a0d797d4bbc5e5a1" resname="Action required">
+        <source>Action required</source>
+        <target state="needs-review-translation">Actie vereist</target>
+      </trans-unit>
+      <trans-unit id="06df33001c1d7187fdd81ea1f5b277aa" resname="Actions">
+        <source>Actions</source>
+        <target state="needs-review-translation">Acties</target>
+      </trans-unit>
+      <trans-unit id="7d39baa3ac22e88e68968ec22be322b2" resname="Add business premises if you have any. Enter their name and select their location.">
+        <source>Add business premises if you have any. Enter their name and select their location.</source>
+        <target state="needs-review-translation">Voeg eventueel een bedrijfspand toe. Voer hun naam in en selecteer hun locatie.</target>
+      </trans-unit>
+      <trans-unit id="91ed15d1184fe72b82238bdc28c54c1c" resname="Add establishment">
+        <source>Add establishment</source>
+        <target state="needs-review-translation">Vestiging toevoegen</target>
+      </trans-unit>
+      <trans-unit id="600e95f3ce0908869001d0ef9817d7d3" resname="Add profile">
+        <source>Add profile</source>
+        <target state="needs-review-translation">Profiel toevoegen</target>
+      </trans-unit>
+      <trans-unit id="dd1c686c1a042e91f27ba41b0084f20d" resname="Add registration">
+        <source>Add registration</source>
+        <target state="needs-review-translation">Registratie toevoegen</target>
+      </trans-unit>
+      <trans-unit id="406342a954042314e24526d80caddeb6" resname="Add warehouse">
+        <source>Add warehouse</source>
+        <target state="needs-review-translation">Magazijn toevoegen</target>
+      </trans-unit>
+      <trans-unit id="d7a5be172f77453b4400144c8b66df1a" resname="Alberta">
+        <source>Alberta</source>
+        <target state="needs-review-translation">Alberta</target>
+      </trans-unit>
+      <trans-unit id="5ebf6336c582466109260325caedf541" resname="Another VAT calculation feature is active. Check the native VAT settings and tax modules.">
+        <source>Another VAT calculation feature is active. Check the native VAT settings and tax modules.</source>
+        <target state="needs-review-translation">Er is nog een functie voor BTW-berekening actief. Controleer de eigen btw-instellingen en belastingmodules.</target>
+      </trans-unit>
+      <trans-unit id="dffe7247636560407ae4284d726160c0" resname="Awaiting verification">
+        <source>Awaiting verification</source>
+        <target state="needs-review-translation">In afwachting van verificatie</target>
+      </trans-unit>
+      <trans-unit id="2e06cfb271922146eaebed909ea2e886" resname="Back to profiles">
+        <source>Back to profiles</source>
+        <target state="needs-review-translation">Terug naar profielen</target>
+      </trans-unit>
+      <trans-unit id="8ce94baacc570c97dae055b23ea897fa" resname="British Columbia">
+        <source>British Columbia</source>
+        <target state="needs-review-translation">Brits-Columbia</target>
+      </trans-unit>
+      <trans-unit id="fc625d730209f3832275ce7cfa2ee44a" resname="Canada GST/HST">
+        <source>Canada GST/HST</source>
+        <target state="needs-review-translation">Canada GST/HST</target>
+      </trans-unit>
+      <trans-unit id="225740c608d245fcec0b43b24b0eca12" resname="Canada provincial sales tax (PST)">
+        <source>Canada provincial sales tax (PST)</source>
+        <target state="needs-review-translation">Canadese provinciale omzetbelasting (PST)</target>
+      </trans-unit>
+      <trans-unit id="ea4788705e6873b424c65e91c2846b19" resname="Cancel">
+        <source>Cancel</source>
+        <target state="needs-review-translation">Annuleren</target>
+      </trans-unit>
+      <trans-unit id="bcd17520737ad032118f213c91006a00" resname="Carrier for deliveries to EU businesses">
+        <source>Carrier for deliveries to EU businesses</source>
+        <target state="needs-review-translation">Vervoerder voor leveringen aan bedrijven in de EU</target>
+      </trans-unit>
+      <trans-unit id="4278a771c88808e90cfee6dcfd53468e" resname="Cash on delivery is available with the JOObox module on qualifying shipments. Its amount limits use the recalculated cart, and the final total includes the disclosed fee after any eligible discounts. Cash at a local pickup point follows the normal shop rules.">
+        <source>Cash on delivery is available with the JOObox module on qualifying shipments. Its amount limits use the recalculated cart, and the final total includes the disclosed fee after any eligible discounts. Cash at a local pickup point follows the normal shop rules.</source>
+        <target state="needs-review-translation">Rembours is beschikbaar met de JOObox-module voor in aanmerking komende zendingen. De bedraglimieten maken gebruik van het herberekende winkelwagentje en het uiteindelijke totaal omvat de bekendgemaakte kosten na eventuele in aanmerking komende kortingen. Contant geld bij een lokaal afhaalpunt volgt de normale winkelregels.</target>
+      </trans-unit>
+      <trans-unit id="6ae3db221a2f6ed11458b771252f33a8" resname="Check a Québec QST number with Revenu Québec">
+        <source>Check a Québec QST number with Revenu Québec</source>
+        <target state="needs-review-translation">Controleer een Québec QST-nummer bij Revenu Québec</target>
+      </trans-unit>
+      <trans-unit id="aca58cba77651db28d87b8cd09e01f42" resname="Check a UK VAT number on GOV.UK">
+        <source>Check a UK VAT number on GOV.UK</source>
+        <target state="needs-review-translation">Controleer een Brits BTW-nummer op GOV.UK</target>
+      </trans-unit>
+      <trans-unit id="33d3aa2d7188e6dc22c9a7bedb907fec" resname="Check domestic VAT payer status in the Slovak Financial Administration register">
+        <source>Check domestic VAT payer status in the Slovak Financial Administration register</source>
+        <target state="needs-review-translation">Controleer de status van binnenlandse btw-betaler in het register van de Slowaakse financiële administratie</target>
+      </trans-unit>
+      <trans-unit id="158054c5b494c91a157c611e0f4c1d56" resname="Check in the national tax register">
+        <source>Check in the national tax register</source>
+        <target state="needs-review-translation">Controleer het nationale belastingregister</target>
+      </trans-unit>
+      <trans-unit id="2c872e677f8b5831f20a66c65e7f8966" resname="Check now">
+        <source>Check now</source>
+        <target state="needs-review-translation">Controleer nu</target>
+      </trans-unit>
+      <trans-unit id="990a1af2f7929fd9c80d90312f03ca9c" resname="Check now refreshes the GitHub release status. If the repository is private, open GitHub Releases while signed in. Verify the SHA256 file against the installation ZIP before uploading it in Module Manager.">
+        <source>Check now refreshes the GitHub release status. If the repository is private, open GitHub Releases while signed in. Verify the SHA256 file against the installation ZIP before uploading it in Module Manager.</source>
+        <target state="needs-review-translation">Check nu vernieuwt de releasestatus van GitHub. Als de repository privé is, open dan GitHub Releases terwijl je bent aangemeld. Controleer het SHA256-bestand aan de hand van de installatie-ZIP voordat je het uploadt in Module Manager.</target>
+      </trans-unit>
+      <trans-unit id="b8ec0cd33fe38e02409c78b122fb4c48" resname="Check the billing company and VAT number, the delivery territory, and the selected carrier. Checkout recalculates after confirmation of an eligible carrier. Domestic deliveries, deliveries outside the supported VAT territories and an unsuccessful VIES check use the shop tax rules.">
+        <source>Check the billing company and VAT number, the delivery territory, and the selected carrier. Checkout recalculates after confirmation of an eligible carrier. Domestic deliveries, deliveries outside the supported VAT territories and an unsuccessful VIES check use the shop tax rules.</source>
+        <target state="needs-review-translation">Controleer het factureringsbedrijf en BTW-nummer, het leveringsgebied en de geselecteerde vervoerder. Het bestelformulier wordt opnieuw berekend na bevestiging van een in aanmerking komende vervoerder. Binnenlandse leveringen, leveringen buiten de ondersteunde BTW-gebieden en een mislukte VIES-controle maken gebruik van de winkelbelastingregels.</target>
+      </trans-unit>
+      <trans-unit id="9533b758f288ab4431777db3fde3466e" resname="Check the Checkout readiness column in the profile table. Use the action in that row to add the warehouse, correct its location or verify the VAT number. A profile can have a valid VAT number and still require a warehouse.">
+        <source>Check the Checkout readiness column in the profile table. Use the action in that row to add the warehouse, correct its location or verify the VAT number. A profile can have a valid VAT number and still require a warehouse.</source>
+        <target state="needs-review-translation">Controleer de profielstatus voor de kolom Orders in de profieltabel. Gebruik de actie in die rij om het magazijn toe te voegen, de locatie te corrigeren of het BTW-nummer te verifiëren. Een profiel kan een geldig BTW-nummer hebben en toch een magazijn vereisen.</target>
+      </trans-unit>
+      <trans-unit id="d567c8d56c3cf923ca6425209d80c99e" resname="Check the customer company, VAT number and delivery details before dispatch.">
+        <source>Check the customer company, VAT number and delivery details before dispatch.</source>
+        <target state="needs-review-translation">Controleer vóór verzending het bedrijf van de klant, het BTW-nummer en de leveringsgegevens.</target>
+      </trans-unit>
+      <trans-unit id="5540f4b82133cee8fc9102eeb841e55a" resname="Check the dispatch country and postcode. This checkout requires a warehouse in a supported VAT territory.">
+        <source>Check the dispatch country and postcode. This checkout requires a warehouse in a supported VAT territory.</source>
+        <target state="needs-review-translation">Controleer het land van verzending en de postcode. Voor dit bestelformulier is een magazijn in een ondersteund BTW-gebied vereist.</target>
+      </trans-unit>
+      <trans-unit id="1d36d85d98654bfc16ae84415e485a10" resname="Check the selections and complete each row you added.">
+        <source>Check the selections and complete each row you added.</source>
+        <target state="needs-review-translation">Controleer de selecties en voltooi elke rij die u hebt toegevoegd.</target>
+      </trans-unit>
+      <trans-unit id="456ca2846ea59efeae4f565f9fbdf6ee" resname="Checkout readiness">
+        <source>Checkout readiness</source>
+        <target state="needs-review-translation">Profielstatus voor bestellingen</target>
+      </trans-unit>
+      <trans-unit id="352ccfc04594dadaa1b47d4af5da3e3c" resname="Checkout settings are saved as a draft. Enable VAT exemption and save when the shop is ready.">
+        <source>Checkout settings are saved as a draft. Enable VAT exemption and save when the shop is ready.</source>
+        <target state="needs-review-translation">bestelformulierinstellingen worden als concept opgeslagen. Schakel BTW-vrijstelling in en bespaar wanneer de winkel klaar is.</target>
+      </trans-unit>
+      <trans-unit id="cc0b5263ccb1cec8330f0c046d4bb366" resname="Checkout settings saved as a draft. VAT exemption is disabled. Review the checkout status before enabling it.">
+        <source>Checkout settings saved as a draft. VAT exemption is disabled. Review the checkout status before enabling it.</source>
+        <target state="needs-review-translation">bestelformulierinstellingen opgeslagen als concept. Btw-vrijstelling is uitgeschakeld. Controleer de status van de BTW-herberekening voordat u deze inschakelt.</target>
+      </trans-unit>
+      <trans-unit id="fd0c25c32c1b032a7a5d4928e6cefbc3" resname="Checkout settings saved.">
+        <source>Checkout settings saved.</source>
+        <target state="needs-review-translation">bestelformulierinstellingen opgeslagen.</target>
+      </trans-unit>
+      <trans-unit id="a5a73eaaf0fa9d65f59e5285e4be19cd" resname="Checkout status">
+        <source>Checkout status</source>
+        <target state="needs-review-translation">status van de BTW-herberekening</target>
+      </trans-unit>
+      <trans-unit id="76afd44f69b5102ab8b36d4605ece3c0" resname="Choose a currency configured in PrestaShop for this shop. The field stores the currency used for the tax profile. Customers continue to pay in the checkout currency.">
+        <source>Choose a currency configured in PrestaShop for this shop. The field stores the currency used for the tax profile. Customers continue to pay in the checkout currency.</source>
+        <target state="needs-review-translation">Kies een valuta die in PrestaShop voor deze winkel is geconfigureerd. In het veld wordt de valuta opgeslagen die voor het belastingprofiel wordt gebruikt. Klanten blijven betalen in de valuta van het bestelformulier.</target>
+      </trans-unit>
+      <trans-unit id="5cd962788810f1e59548494b9351f575" resname="Choose at least one compatible payment method.">
+        <source>Choose at least one compatible payment method.</source>
+        <target state="needs-review-translation">Kies ten minste één compatibele betaalmethode.</target>
+      </trans-unit>
+      <trans-unit id="fb0c8669f3346431cb493080e2f6b535" resname="Choose delivery and payment">
+        <source>Choose delivery and payment</source>
+        <target state="needs-review-translation">Kies voor bezorging en betaling</target>
+      </trans-unit>
+      <trans-unit id="383bd61c438fc4c94c08ae5f8cfa1e84" resname="Choose one or more compatible methods for orders with VAT exemption. Other orders use the normal PrestaShop payment settings.">
+        <source>Choose one or more compatible methods for orders with VAT exemption. Other orders use the normal PrestaShop payment settings.</source>
+        <target state="needs-review-translation">Kies een of meer compatibele methoden voor bestellingen met btw-vrijstelling. Voor andere bestellingen worden de normale PrestaShop-betalingsinstellingen gebruikt.</target>
+      </trans-unit>
+      <trans-unit id="57342f3517d0c930008fba8b4b1a355b" resname="Choose where the business is registered. A new profile starts with the shop contact country. The country of the warehouse is selected separately.">
+        <source>Choose where the business is registered. A new profile starts with the shop contact country. The country of the warehouse is selected separately.</source>
+        <target state="needs-review-translation">Kies waar het bedrijf is geregistreerd. Een nieuw profiel begint met het winkelcontactland. Het land van het magazijn wordt afzonderlijk geselecteerd.</target>
+      </trans-unit>
+      <trans-unit id="a6ae0cb29869b1592a90b295fbc964f2" resname="Complete a seller profile here first. Profiles marked Ready for checkout appear in the seller dropdown.">
+        <source>Complete a seller profile here first. Profiles marked Ready for checkout appear in the seller dropdown.</source>
+        <target state="needs-review-translation">Vul hier eerst een verkopersprofiel in. Profielen gemarkeerd als Gereed voor bestellingen verschijnen in de vervolgkeuzelijst met verkopers.</target>
+      </trans-unit>
+      <trans-unit id="c9f16bae5371e08b36e2df46943597ef" resname="Configure the standard bank transfer module for this shop.">
+        <source>Configure the standard bank transfer module for this shop.</source>
+        <target state="needs-review-translation">Configureer de standaard bankoverschrijvingsmodule voor deze winkel.</target>
+      </trans-unit>
+      <trans-unit id="d4a2f5da0fdab6d88990a1175b7e4885" resname="Confirm the dispatch conditions before enabling the VAT exemption.">
+        <source>Confirm the dispatch conditions before enabling the VAT exemption.</source>
+        <target state="needs-review-translation">Bevestig de verzendvoorwaarden voordat u de btw-vrijstelling inschakelt.</target>
+      </trans-unit>
+      <trans-unit id="f13bbe1b97c5448a9d2ed6e9159fb98d" resname="Country of establishment">
+        <source>Country of establishment</source>
+        <target state="needs-review-translation">Land van vestiging</target>
+      </trans-unit>
+      <trans-unit id="834e1c0b12383e7ef91ef0f691728c13" resname="Country or region">
+        <source>Country or region</source>
+        <target state="needs-review-translation">Land of regio</target>
+      </trans-unit>
+      <trans-unit id="703fcb0886c6ebf92fdd6d8267262b3d" resname="Create a seller profile">
+        <source>Create a seller profile</source>
+        <target state="needs-review-translation">Maak een verkopersprofiel aan</target>
+      </trans-unit>
+      <trans-unit id="68af74b08d0a6bef3a7cab83b43007a8" resname="Current module version">
+        <source>Current module version</source>
+        <target state="needs-review-translation">Huidige moduleversie</target>
+      </trans-unit>
+      <trans-unit id="401e77f42f9111f98ba00cf5b2a6308f" resname="Delete draft profile?">
+        <source>Delete draft profile?</source>
+        <target state="needs-review-translation">Conceptprofiel verwijderen?</target>
+      </trans-unit>
+      <trans-unit id="549189964b15565b5ca163022bcb7404" resname="Delete profile">
+        <source>Delete profile</source>
+        <target state="needs-review-translation">Profiel verwijderen</target>
+      </trans-unit>
+      <trans-unit id="13d8473516c69dd257c5e65acd711a0d" resname="Describe where the goods leave from">
+        <source>Describe where the goods leave from</source>
+        <target state="needs-review-translation">Beschrijf waar de goederen vandaan komen</target>
+      </trans-unit>
+      <trans-unit id="87e1ae832dc2a32596b2470c165293e5" resname="Dispatch VAT number %s · Customer VAT number %s">
+        <source>Dispatch VAT number %s · Customer VAT number %s</source>
+        <target state="needs-review-translation">BTW-nummer verzending %s · BTW-nummer klant %s</target>
+      </trans-unit>
+      <trans-unit id="f3f8a0ed92ebcbb70c6a321e9bc793be" resname="Dispatch warehouse postcode">
+        <source>Dispatch warehouse postcode</source>
+        <target state="needs-review-translation">Postcode verzendmagazijn</target>
+      </trans-unit>
+      <trans-unit id="36c51f7c3c26185dfbb182ba401f4a48" resname="Dispatch warehouses">
+        <source>Dispatch warehouses</source>
+        <target state="needs-review-translation">Verzendmagazijnen</target>
+      </trans-unit>
+      <trans-unit id="b65e86c225f7462226513c7a25998945" resname="Draft profile deleted.">
+        <source>Draft profile deleted.</source>
+        <target state="needs-review-translation">Conceptprofiel verwijderd.</target>
+      </trans-unit>
+      <trans-unit id="43013f4c9f33ed4080008a8f17cf77c7" resname="Draft profile not found in this shop.">
+        <source>Draft profile not found in this shop.</source>
+        <target state="needs-review-translation">Conceptprofiel niet gevonden in deze winkel.</target>
+      </trans-unit>
+      <trans-unit id="163ecc4dee4ef091dbcb41075e6e3c1b" resname="Draft profiles">
+        <source>Draft profiles</source>
+        <target state="needs-review-translation">Profielen opstellen</target>
+      </trans-unit>
+      <trans-unit id="65ee0ed529d5a5ef89e8ccb5b1ef65d4" resname="Draft tax profile saved.">
+        <source>Draft tax profile saved.</source>
+        <target state="needs-review-translation">Concept belastingprofiel opgeslagen.</target>
+      </trans-unit>
+      <trans-unit id="08d6a6dd8f0d663f44fe9d4d6b62ecd4" resname="Edit dispatch VAT number">
+        <source>Edit dispatch VAT number</source>
+        <target state="needs-review-translation">BTW-nummer van verzending bewerken</target>
+      </trans-unit>
+      <trans-unit id="dfd87bd34b4599aaaef6d0f2c8b6e3d7" resname="Edit profile">
+        <source>Edit profile</source>
+        <target state="needs-review-translation">Profiel bewerken</target>
+      </trans-unit>
+      <trans-unit id="91543439885def10baeb812f205c12db" resname="Edit warehouse">
+        <source>Edit warehouse</source>
+        <target state="needs-review-translation">Magazijn bewerken</target>
+      </trans-unit>
+      <trans-unit id="af156af271ab1aa69af14971e779b9df" resname="Edit warehouses">
+        <source>Edit warehouses</source>
+        <target state="needs-review-translation">Magazijnen bewerken</target>
+      </trans-unit>
+      <trans-unit id="6dfac87d90304a3f5c9129a3ced10635" resname="Enable EU business checkout for this shop">
+        <source>Enable EU business checkout for this shop</source>
+        <target state="needs-review-translation">Schakel Bestellingen voor bedrijven in de EU in voor deze winkel</target>
+      </trans-unit>
+      <trans-unit id="507bc98e5083a089e26ffa3f8ed3dcf5" resname="Enable the payment method for this shop in PrestaShop. The module lists a reason next to each unavailable method. Standard bank transfer is a useful first test. To use a card gateway or cash on delivery, choose a compatible integration and test the amount through to the order and invoice.">
+        <source>Enable the payment method for this shop in PrestaShop. The module lists a reason next to each unavailable method. Standard bank transfer is a useful first test. To use a card gateway or cash on delivery, choose a compatible integration and test the amount through to the order and invoice.</source>
+        <target state="needs-review-translation">Schakel de betaalmethode voor deze winkel in PrestaShop in. De module vermeldt een reden naast elke niet-beschikbare methode. Standaard bankoverschrijving is een nuttige eerste test. Als u een kaartgateway of onder rembours wilt gebruiken, kiest u een compatibele integratie en test u het bedrag tot en met de bestelling en factuur.</target>
+      </trans-unit>
+      <trans-unit id="1862a8acbcdf0fbd27ce4368aa2e0057" resname="Enter a separate number here if the seller has a different VAT number for the warehouse territory. Save and verify to check the number in VIES.">
+        <source>Enter a separate number here if the seller has a different VAT number for the warehouse territory. Save and verify to check the number in VIES.</source>
+        <target state="needs-review-translation">Vul hier een apart nummer in als de verkoper een ander BTW-nummer heeft voor het magazijngebied. Bewaar en verifieer om het nummer in VIES te controleren.</target>
+      </trans-unit>
+      <trans-unit id="567d617f84ab29bdcfe1e9ad89a91004" resname="Enter a VAT number before checking it.">
+        <source>Enter a VAT number before checking it.</source>
+        <target state="needs-review-translation">Voer een BTW-nummer in voordat u het controleert.</target>
+      </trans-unit>
+      <trans-unit id="06fd064cf24b009bc730c32e1cc354e3" resname="Enter a VAT number in the format used by the selected country.">
+        <source>Enter a VAT number in the format used by the selected country.</source>
+        <target state="needs-review-translation">Voer een BTW-nummer in in het formaat dat door het geselecteerde land wordt gebruikt.</target>
+      </trans-unit>
+      <trans-unit id="244f1b44414119e04d31c87776cfdb5e" resname="Enter seller name">
+        <source>Enter seller name</source>
+        <target state="needs-review-translation">Voer de naam van de verkoper in</target>
+      </trans-unit>
+      <trans-unit id="5892382a53e8f379d5c3a2144c37db33" resname="Enter the number issued to the seller in the country of establishment. Save and verify VAT number can check EU and Northern Ireland (XI) numbers in VIES and Norwegian VAT numbers in the Norwegian register. Use the official registry links for manual domestic checks.">
+        <source>Enter the number issued to the seller in the country of establishment. Save and verify VAT number can check EU and Northern Ireland (XI) numbers in VIES and Norwegian VAT numbers in the Norwegian register. Use the official registry links for manual domestic checks.</source>
+        <target state="needs-review-translation">Vul het nummer in dat is afgegeven aan de verkoper in het land van vestiging. Opslaan en verifiëren van het BTW-nummer kan EU- en Noord-Ierland (XI)-nummers in VIES en Noorse BTW-nummers in het Noorse register controleren. Gebruik de officiële registerlinks voor handmatige binnenlandse controles.</target>
+      </trans-unit>
+      <trans-unit id="cfca94509be6af3a8b11b2f50db908a0" resname="Enter the official name of the seller.">
+        <source>Enter the official name of the seller.</source>
+        <target state="needs-review-translation">Voer de officiële naam van de verkoper in.</target>
+      </trans-unit>
+      <trans-unit id="4570ae86cf2225dc8865fe2d2271e814" resname="Enter the postcode of the dispatch warehouse.">
+        <source>Enter the postcode of the dispatch warehouse.</source>
+        <target state="needs-review-translation">Voer de postcode van het verzendmagazijn in.</target>
+      </trans-unit>
+      <trans-unit id="ad0b52d080d756ab87d60646ab5e38e3" resname="Enter the seller VAT number and use Save and verify VAT number.">
+        <source>Enter the seller VAT number and use Save and verify VAT number.</source>
+        <target state="needs-review-translation">Voer het BTW-nummer van de verkoper in en gebruik Btw-nummer opslaan en controleren.</target>
+      </trans-unit>
+      <trans-unit id="0856fba20babd7b7551ba200f1807867" resname="Enter the VAT number for the warehouse territory and verify it in VIES.">
+        <source>Enter the VAT number for the warehouse territory and verify it in VIES.</source>
+        <target state="needs-review-translation">Voer het BTW-nummer voor het magazijngebied in en verifieer dit in VIES.</target>
+      </trans-unit>
+      <trans-unit id="8a2b2db7a27f5983d2529e59d17b90fe" resname="Enter VAT number">
+        <source>Enter VAT number</source>
+        <target state="needs-review-translation">BTW-nummer invoeren</target>
+      </trans-unit>
+      <trans-unit id="9f94670e302168bfb258bd8d8dee352e" resname="Establishments">
+        <source>Establishments</source>
+        <target state="needs-review-translation">Vestigingen</target>
+      </trans-unit>
+      <trans-unit id="99b59219f19595ab01a8c7151a157567" resname="EU business checkout">
+        <source>EU business checkout</source>
+        <target state="needs-review-translation">Bestellingen voor bedrijven in de EU</target>
+      </trans-unit>
+      <trans-unit id="494675ce2e27ce9372baede6180f64e1" resname="EU One Stop Shop (OSS)">
+        <source>EU One Stop Shop (OSS)</source>
+        <target state="needs-review-translation">EU-éénloketsysteem (OSS)</target>
+      </trans-unit>
+      <trans-unit id="437bf62e36d48dc79517709596bcfe0e" resname="EU small business scheme (EX)">
+        <source>EU small business scheme (EX)</source>
+        <target state="needs-review-translation">EU-regeling voor kleine bedrijven (EX)</target>
+      </trans-unit>
+      <trans-unit id="c2145295809af044c5083d03667056e7" resname="For eCard VÚB 1.7.8, use the compatible build of your licensed module. Choose order creation before payment, Hash Version 2 and Auth. Turn off debugging and map the waiting and paid states. Run a card test with the bank test gateway before accepting live payments.">
+        <source>For eCard VÚB 1.7.8, use the compatible build of your licensed module. Choose order creation before payment, Hash Version 2 and Auth. Turn off debugging and map the waiting and paid states. Run a card test with the bank test gateway before accepting live payments.</source>
+        <target state="needs-review-translation">Gebruik voor eCard VÚB 1.7.8 de compatibele versie van uw gelicentieerde module. Kies voor het aanmaken van bestellingen vóór betaling, Hash Versie 2 en Auth. Schakel foutopsporing uit en breng de wachtende en betaalde status in kaart. Voer een kaarttest uit met de banktestgateway voordat u live betalingen accepteert.</target>
+      </trans-unit>
+      <trans-unit id="2d9f1cf6ce8dac40311097e838ab4cc5" resname="For EU business checkout, add the one location that actually ships orders. Enter its name, country or region, and postcode.">
+        <source>For EU business checkout, add the one location that actually ships orders. Enter its name, country or region, and postcode.</source>
+        <target state="needs-review-translation">Voor bestellingen voor bedrijven in de EU voegt u de enige locatie toe waar bestellingen daadwerkelijk worden verzonden. Voer de naam, het land of de regio en de postcode in.</target>
+      </trans-unit>
+      <trans-unit id="024844bdfcecb1cc21ce84b32f90937a" resname="For ordinary physical goods shipped from one warehouse in the EU VAT area or Northern Ireland. Checkout recalculates after confirmation of an approved carrier.">
+        <source>For ordinary physical goods shipped from one warehouse in the EU VAT area or Northern Ireland. Checkout recalculates after confirmation of an approved carrier.</source>
+        <target state="needs-review-translation">Voor gewone fysieke goederen die worden verzonden vanuit één magazijn in het EU-btw-gebied of Noord-Ierland. Het bestelformulier wordt opnieuw berekend na bevestiging van een goedgekeurde vervoerder.</target>
+      </trans-unit>
+      <trans-unit id="1d1840de10b4c570a590a590a07b508c" resname="For PrestaShop installation, do not use GitHub automatic &quot;Source code ZIP&quot;. Use only the installation ZIP file from the release assets.">
+        <source>For PrestaShop installation, do not use GitHub automatic "Source code ZIP". Use only the installation ZIP file from the release assets.</source>
+        <target state="needs-review-translation">Gebruik voor installatie in PrestaShop niet het automatische GitHub-archief ‘Source code ZIP’. Gebruik uitsluitend het installatie-ZIP-bestand uit de bijlagen van de release.</target>
+      </trans-unit>
+      <trans-unit id="189797bb7c7c6b6ffecb05ab1583781a" resname="Get Joobox support">
+        <source>Get Joobox support</source>
+        <target state="needs-review-translation">Joobox-ondersteuning krijgen</target>
+      </trans-unit>
+      <trans-unit id="d7324ee53636e346409ca80c084ede70" resname="Great Britain">
+        <source>Great Britain</source>
+        <target state="needs-review-translation">Groot-Brittannië</target>
+      </trans-unit>
+      <trans-unit id="4ef472687dc414e6a0b5b378250e7d37" resname="I confirm the seller is VAT registered where the goods are dispatched, the selected carrier delivers from this warehouse within the supported VAT territories, and the shop keeps transport evidence and files the required declarations.">
+        <source>I confirm the seller is VAT registered where the goods are dispatched, the selected carrier delivers from this warehouse within the supported VAT territories, and the shop keeps transport evidence and files the required declarations.</source>
+        <target state="needs-review-translation">Ik bevestig dat de verkoper BTW-geregistreerd is waar de goederen worden verzonden, dat de geselecteerde vervoerder vanuit dit magazijn levert binnen de ondersteunde BTW-gebieden, en dat de winkel transportbewijs bewaart en de vereiste aangiften indient.</target>
+      </trans-unit>
+      <trans-unit id="5d7275aef3b766079e3d40945b2e6728" resname="If the seller VAT number is for the same territory as the warehouse, enter it in VAT verification. If the warehouse uses a separate registration, enter that number in the warehouse section. Use Save and verify VAT number and return to Settings. The profile becomes selectable when Checkout readiness shows Ready for checkout.">
+        <source>If the seller VAT number is for the same territory as the warehouse, enter it in VAT verification. If the warehouse uses a separate registration, enter that number in the warehouse section. Use Save and verify VAT number and return to Settings. The profile becomes selectable when Checkout readiness shows Ready for checkout.</source>
+        <target state="needs-review-translation">Als het BTW-nummer van de verkoper voor hetzelfde gebied geldt als het magazijn, voert u dit in bij BTW-verificatie. Als het magazijn een aparte registratie gebruikt, vult u dat nummer in de magazijnsectie in. Gebruik Opslaan en verifiëren BTW-nummer en ga terug naar Instellingen. Het profiel wordt selecteerbaar wanneer de Profielstatus voor bestellingen het formulier Klaar voor bestelling weergeeft.</target>
+      </trans-unit>
+      <trans-unit id="40dc6771a4cd6c9f785b0a18d98d7387" resname="Import One Stop Shop (IOSS)">
+        <source>Import One Stop Shop (IOSS)</source>
+        <target state="needs-review-translation">One-stop-shop (IOSS) importeren</target>
+      </trans-unit>
+      <trans-unit id="f2470697b5104cce249a83f188971940" resname="In EU business checkout, enable the option for the shop and select the ready seller profile. Choose the active PrestaShop carrier that sends parcels from this warehouse to the destination. Select at least one available payment method, confirm the dispatch conditions and click Save checkout settings. Check the message next to Checkout status.">
+        <source>In EU business checkout, enable the option for the shop and select the ready seller profile. Choose the active PrestaShop carrier that sends parcels from this warehouse to the destination. Select at least one available payment method, confirm the dispatch conditions and click Save checkout settings. Check the message next to Checkout status.</source>
+        <target state="needs-review-translation">Als u voor bedrijven in de EU bestelt, schakelt u de optie voor de winkel in en selecteert u het kant-en-klare verkopersprofiel. Kies de actieve PrestaShop-vervoerder die pakketten vanuit dit magazijn naar de bestemming verzendt. Selecteer minimaal één beschikbare betaalmethode, bevestig de verzendvoorwaarden en klik op Bestelformulierinstellingen opslaan. Controleer het bericht naast de status van de BTW-herberekening.</target>
+      </trans-unit>
+      <trans-unit id="f82dd466ba09872da7ebfd6447a5a916" resname="In multishop, first select the shop you are configuring. In Settings, choose Add profile. Enter the official business name, choose the country of establishment and select the reporting currency. The shop time zone is shown automatically.">
+        <source>In multishop, first select the shop you are configuring. In Settings, choose Add profile. Enter the official business name, choose the country of establishment and select the reporting currency. The shop time zone is shown automatically.</source>
+        <target state="needs-review-translation">In multishop selecteert u eerst de winkel die u configureert. Kies in Instellingen Profiel toevoegen. Voer de officiële bedrijfsnaam in, kies het land van vestiging en selecteer de rapportagevaluta. De winkeltijdzone wordt automatisch weergegeven.</target>
+      </trans-unit>
+      <trans-unit id="6257b482b61d87ad237d58127dd06e29" resname="In Orders, use the VAT review column to find VAT-exempt orders. Open the order, verify the company details and delivery, and mark the review complete.">
+        <source>In Orders, use the VAT review column to find VAT-exempt orders. Open the order, verify the company details and delivery, and mark the review complete.</source>
+        <target state="needs-review-translation">Gebruik in Bestellingen de kolom BTW-controle om BTW-vrijgestelde bestellingen te vinden. Open de bestelling, controleer de bedrijfsgegevens en levering en markeer de beoordeling als voltooid.</target>
+      </trans-unit>
+      <trans-unit id="2de41019d7be912426ac7ab7b4031251" resname="Install the cash-on-delivery module with VAT Manager support.">
+        <source>Install the cash-on-delivery module with VAT Manager support.</source>
+        <target state="needs-review-translation">Installeer de remboursmodule met ondersteuning voor BTW Manager.</target>
+      </trans-unit>
+      <trans-unit id="b3111a3bf3bb14e96b0167feda103c03" resname="Install the GP webpay module with VAT Manager support.">
+        <source>Install the GP webpay module with VAT Manager support.</source>
+        <target state="needs-review-translation">Installeer de GP webpay-module met BTW Manager-ondersteuning.</target>
+      </trans-unit>
+      <trans-unit id="dc6c3d831f483df00867d0c8f28f05ed" resname="Invalid or expired settings request.">
+        <source>Invalid or expired settings request.</source>
+        <target state="needs-review-translation">Ongeldig of verlopen instellingsverzoek.</target>
+      </trans-unit>
+      <trans-unit id="f7266ba0eb429463c24906863d97f74d" resname="Joobox support for this module">
+        <source>Joobox support for this module</source>
+        <target state="needs-review-translation">Joobox-ondersteuning voor deze module</target>
+      </trans-unit>
+      <trans-unit id="31c92412fc28795e21461e39949b5f22" resname="JOObox VAT Manager – International Tax Compliance">
+        <source>JOObox VAT Manager – International Tax Compliance</source>
+        <target state="needs-review-translation">JOObox BTW Manager – Internationale belastingnaleving</target>
+      </trans-unit>
+      <trans-unit id="712bd563f4ec14a3e9f63cd426a8f515" resname="Last checked">
+        <source>Last checked</source>
+        <target state="needs-review-translation">Laatst gecontroleerd</target>
+      </trans-unit>
+      <trans-unit id="90725f7a92bc20cc7d26c20261af79da" resname="Latest version on GitHub">
+        <source>Latest version on GitHub</source>
+        <target state="needs-review-translation">Nieuwste versie op GitHub</target>
+      </trans-unit>
+      <trans-unit id="0be82c07536598950a624f3067c0e648" resname="Legal name">
+        <source>Legal name</source>
+        <target state="needs-review-translation">Wettelijke naam</target>
+      </trans-unit>
+      <trans-unit id="c3c3720080d9497b9df37fcd78994144" resname="Location name">
+        <source>Location name</source>
+        <target state="needs-review-translation">Naam van locatie</target>
+      </trans-unit>
+      <trans-unit id="bcd17076203b3cd37e25ef2e09625e52" resname="Manage international tax profiles and configure VAT treatment for eligible cross-border business deliveries.">
+        <source>Manage international tax profiles and configure VAT treatment for eligible cross-border business deliveries.</source>
+        <target state="needs-review-translation">Beheer internationale belastingprofielen en configureer de btw-behandeling voor in aanmerking komende grensoverschrijdende zakelijke leveringen.</target>
+      </trans-unit>
+      <trans-unit id="b8b460926221fddc28bf9ab30e83db2d" resname="Manitoba retail sales tax (RST)">
+        <source>Manitoba retail sales tax (RST)</source>
+        <target state="needs-review-translation">Manitoba detailhandelsbelasting (RST)</target>
+      </trans-unit>
+      <trans-unit id="e1ba155a9f2e8c3be94020eef32a0301" resname="Manual">
+        <source>Manual</source>
+        <target state="needs-review-translation">Handmatig</target>
+      </trans-unit>
+      <trans-unit id="db552ca8ba6e9b24c7711db232ed1398" resname="Mark VAT review complete">
+        <source>Mark VAT review complete</source>
+        <target state="needs-review-translation">Btw-controle als voltooid markeren</target>
+      </trans-unit>
+      <trans-unit id="3a880b0509da1890e85d2fca69d1d987" resname="Module sections">
+        <source>Module sections</source>
+        <target state="needs-review-translation">Modulesecties</target>
+      </trans-unit>
+      <trans-unit id="2dbd2bb893af0e3d16b085324e275d81" resname="New Brunswick">
+        <source>New Brunswick</source>
+        <target state="needs-review-translation">Nieuw Brunswijk</target>
+      </trans-unit>
+      <trans-unit id="daa7c9df2fe7748fad7a9769778fca17" resname="Newfoundland and Labrador">
+        <source>Newfoundland and Labrador</source>
+        <target state="needs-review-translation">Newfoundland en Labrador</target>
+      </trans-unit>
+      <trans-unit id="8afd987ac1a07e472d60f8383c894c5c" resname="No active standard PrestaShop carrier is available for this shop.">
+        <source>No active standard PrestaShop carrier is available for this shop.</source>
+        <target state="needs-review-translation">Voor deze winkel is geen actieve standaard PrestaShop-drager beschikbaar.</target>
+      </trans-unit>
+      <trans-unit id="0db85f762c7a04b26b5497984986719b" resname="No compatible payment method is available. Enable and configure a compatible payment module for this shop.">
+        <source>No compatible payment method is available. Enable and configure a compatible payment module for this shop.</source>
+        <target state="needs-review-translation">Er is geen compatibele betaalmethode beschikbaar. Activeer en configureer een compatibele betalingsmodule voor deze winkel.</target>
+      </trans-unit>
+      <trans-unit id="e3ac5a39682f9b3a09f6063f714ffc48" resname="No payment method is available">
+        <source>No payment method is available</source>
+        <target state="needs-review-translation">Er is geen betaalmethode beschikbaar</target>
+      </trans-unit>
+      <trans-unit id="cb3b7adb50c35018ea0f8a898bddb15f" resname="No profiles ready for checkout">
+        <source>No profiles ready for checkout</source>
+        <target state="needs-review-translation">Geen profielen gereed voor bestellingen</target>
+      </trans-unit>
+      <trans-unit id="65009177afae0c55193667772e2f8f4a" resname="No public release is available yet, or the repository is not publicly accessible.">
+        <source>No public release is available yet, or the repository is not publicly accessible.</source>
+        <target state="needs-review-translation">Er is nog geen openbare release beschikbaar of de repository is niet openbaar toegankelijk.</target>
+      </trans-unit>
+      <trans-unit id="03bcf8bd882f234996eb7701701e1d89" resname="No seller profile is ready for EU business checkout.">
+        <source>No seller profile is ready for EU business checkout.</source>
+        <target state="needs-review-translation">Er is geen verkopersprofiel klaar om te Bestellingen voor bedrijven in de EU.</target>
+      </trans-unit>
+      <trans-unit id="48a97757b79e27034f824854ee0f4f46" resname="Northern Ireland">
+        <source>Northern Ireland</source>
+        <target state="needs-review-translation">Noord-Ierland</target>
+      </trans-unit>
+      <trans-unit id="414009ec3174504cf700861d25b6e64c" resname="Northern Ireland VAT (XI)">
+        <source>Northern Ireland VAT (XI)</source>
+        <target state="needs-review-translation">Btw Noord-Ierland (XI)</target>
+      </trans-unit>
+      <trans-unit id="53d3611ed3d44d0aab402559fe84576f" resname="Northwest Territories">
+        <source>Northwest Territories</source>
+        <target state="needs-review-translation">Noordwestelijke gebieden</target>
+      </trans-unit>
+      <trans-unit id="62a083fddd377c2f047836f7ffb36ba4" resname="Norway e-commerce VAT scheme (VOEC)">
+        <source>Norway e-commerce VAT scheme (VOEC)</source>
+        <target state="needs-review-translation">Noorwegen BTW-regeling voor e-commerce (VOEC)</target>
+      </trans-unit>
+      <trans-unit id="f0732d9fba1d8513909fd76e231e85f9" resname="Norway VAT (MVA)">
+        <source>Norway VAT (MVA)</source>
+        <target state="needs-review-translation">Noorwegen BTW (MVA)</target>
+      </trans-unit>
+      <trans-unit id="f18c0fc1ba22e04976fd2727ec9a0304" resname="Norwegian VAT register confirmed the number">
+        <source>Norwegian VAT register confirmed the number</source>
+        <target state="needs-review-translation">Het Noorse BTW-register heeft het nummer bevestigd</target>
+      </trans-unit>
+      <trans-unit id="f367441789e8e2ca41761615d9f5b804" resname="Nova Scotia">
+        <source>Nova Scotia</source>
+        <target state="needs-review-translation">Nova Scotia</target>
+      </trans-unit>
+      <trans-unit id="6aa30082cd1be6d00f5bf9fb22a3eda9" resname="Nunavut">
+        <source>Nunavut</source>
+        <target state="needs-review-translation">Nunavut</target>
+      </trans-unit>
+      <trans-unit id="4a0ade8fc063e6e461708e6a8f2f8f43" resname="Ontario">
+        <source>Ontario</source>
+        <target state="needs-review-translation">Ontario</target>
+      </trans-unit>
+      <trans-unit id="5f66bf51ed3526386cfe8418b04e3869" resname="Open Dispatch warehouses and fill in the visible warehouse row. Enter a recognizable name, choose the country or region, and enter the postcode. For example, a Slovak business shipping from Zlaté Moravce could enter Main warehouse, Slovakia, 953 01. Use one warehouse per checkout profile.">
+        <source>Open Dispatch warehouses and fill in the visible warehouse row. Enter a recognizable name, choose the country or region, and enter the postcode. For example, a Slovak business shipping from Zlaté Moravce could enter Main warehouse, Slovakia, 953 01. Use one warehouse per checkout profile.</source>
+        <target state="needs-review-translation">Open Verzendmagazijnen en vul de zichtbare magazijnrij in. Vul een herkenbare naam in, kies het land of de regio en voer de postcode in. Een Slowaakse zakelijke verzending vanuit Zlaté Moravce kan bijvoorbeeld Hoofdmagazijn, Slowakije, 953 01 binnenkomen. Gebruik één magazijn per bestelformulierprofiel.</target>
+      </trans-unit>
+      <trans-unit id="4e1ac206a67a6a32b0e8c63a2a0f3af2" resname="Open the Canada GST/HST Registry">
+        <source>Open the Canada GST/HST Registry</source>
+        <target state="needs-review-translation">Open het Canadese GST/HST-register</target>
+      </trans-unit>
+      <trans-unit id="fe92c8ab28117d8ee41f1afe58227a70" resname="Payment compatibility and updates">
+        <source>Payment compatibility and updates</source>
+        <target state="needs-review-translation">Betalingscompatibiliteit en updates</target>
+      </trans-unit>
+      <trans-unit id="da8db6c64421d2ab29848c52c27cdd8a" resname="Payment methods for EU business checkout">
+        <source>Payment methods for EU business checkout</source>
+        <target state="needs-review-translation">Betaalmethoden voor bestellingen voor bedrijven in de EU</target>
+      </trans-unit>
+      <trans-unit id="43c741e1e62a2b84641d8e7709d14faf" resname="Place a test order using an ordinary physical product. Enter a company and its valid VAT number in the billing address. Choose delivery to the same VAT territory as the billing address, outside the warehouse VAT territory. Confirm the configured carrier. On the payment step, check the recalculated total and the available payment options.">
+        <source>Place a test order using an ordinary physical product. Enter a company and its valid VAT number in the billing address. Choose delivery to the same VAT territory as the billing address, outside the warehouse VAT territory. Confirm the configured carrier. On the payment step, check the recalculated total and the available payment options.</source>
+        <target state="needs-review-translation">Plaats een testbestelling met een gewoon fysiek product. Voer een bedrijf en het geldige BTW-nummer in het factuuradres in. Kies voor levering in hetzelfde BTW-gebied als het factuuradres, buiten het BTW-gebied van het magazijn. Bevestig de geconfigureerde vervoerder. Controleer bij de betaalstap het herberekende totaal en de beschikbare betaalmogelijkheden.</target>
+      </trans-unit>
+      <trans-unit id="f249d5123f7cc62260919900dc752dac" resname="PrestaShop Checkout requires an integration for its PayPal order and payment confirmation flow.">
+        <source>PrestaShop Checkout requires an integration for its PayPal order and payment confirmation flow.</source>
+        <target state="needs-review-translation">PrestaShop Checkout vereist een integratie voor de PayPal-bestelling en betalingsbevestiging.</target>
+      </trans-unit>
+      <trans-unit id="536505947700320d4737c3edcdb0435c" resname="PrestaShop taxes are disabled for this shop.">
+        <source>PrestaShop taxes are disabled for this shop.</source>
+        <target state="needs-review-translation">PrestaShop-belastingen zijn uitgeschakeld voor deze winkel.</target>
+      </trans-unit>
+      <trans-unit id="222794ef73b2ee5d46396a8f2e2d7880" resname="Prince Edward Island">
+        <source>Prince Edward Island</source>
+        <target state="needs-review-translation">Prins Edwardeiland</target>
+      </trans-unit>
+      <trans-unit id="6bfe7932518492fad8a9eb18d14417c5" resname="Profile fields">
+        <source>Profile fields</source>
+        <target state="needs-review-translation">Profielvelden</target>
+      </trans-unit>
+      <trans-unit id="09830269f2cc6fc41d67c985752dfda2" resname="Proportional shipping tax is enabled. This checkout requires the standard shipping tax calculation.">
+        <source>Proportional shipping tax is enabled. This checkout requires the standard shipping tax calculation.</source>
+        <target state="needs-review-translation">Proportionele verzendkosten zijn ingeschakeld. Voor dit bestelformulier is de standaardberekening van de verzendkosten vereist.</target>
+      </trans-unit>
+      <trans-unit id="3f7ce04f99c1beab986014346cfbd043" resname="Québec">
+        <source>Québec</source>
+        <target state="needs-review-translation">Quebec</target>
+      </trans-unit>
+      <trans-unit id="3174428094ecae34cfab690bb86e09e5" resname="Québec QST (general)">
+        <source>Québec QST (general)</source>
+        <target state="needs-review-translation">Québec QST (algemeen)</target>
+      </trans-unit>
+      <trans-unit id="539cdf2cc97def6bb8395dc821952e74" resname="Québec QST (specified)">
+        <source>Québec QST (specified)</source>
+        <target state="needs-review-translation">Québec QST (gespecificeerd)</target>
+      </trans-unit>
+      <trans-unit id="e612bb364eac90a336be85598eabca47" resname="Ready for checkout">
+        <source>Ready for checkout</source>
+        <target state="needs-review-translation">Gereed voor bestellingen</target>
+      </trans-unit>
+      <trans-unit id="baedf8b6002bd6aa65b795e1e6bf03be" resname="Record any additional tax schemes your business uses, such as OSS. Choose the scheme, territory and start date. Leave the end date empty for an ongoing registration. These records are optional for this checkout setup.">
+        <source>Record any additional tax schemes your business uses, such as OSS. Choose the scheme, territory and start date. Leave the end date empty for an ongoing registration. These records are optional for this checkout setup.</source>
+        <target state="needs-review-translation">Leg eventuele aanvullende belastingregelingen vast waar uw bedrijf gebruik van maakt, zoals OSS. Kies het schema, het gebied en de startdatum. Laat de einddatum leeg voor een lopende registratie. Deze records zijn optioneel voor deze bestelformulierconfiguratie.</target>
+      </trans-unit>
+      <trans-unit id="2526552a287f37c3900a00f2b4feff0e" resname="Record other business premises here if useful for your records. Use Dispatch warehouses for the place that actually sends the order.">
+        <source>Record other business premises here if useful for your records. Use Dispatch warehouses for the place that actually sends the order.</source>
+        <target state="needs-review-translation">Noteer hier andere bedrijfspanden indien dit nuttig is voor uw administratie. Gebruik Verzendmagazijnen voor de plaats waar de bestelling daadwerkelijk wordt verzonden.</target>
+      </trans-unit>
+      <trans-unit id="d3a6f8ee49cb5d5925709903eef076ed" resname="Registration type">
+        <source>Registration type</source>
+        <target state="needs-review-translation">Registratietype</target>
+      </trans-unit>
+      <trans-unit id="f22cc12954f8a6326b87efac5ab3bbd4" resname="Remove row">
+        <source>Remove row</source>
+        <target state="needs-review-translation">Rij verwijderen</target>
+      </trans-unit>
+      <trans-unit id="efbba0f1decfd457f94d94086d8a9115" resname="Reporting currency">
+        <source>Reporting currency</source>
+        <target state="needs-review-translation">Rapportagevaluta</target>
+      </trans-unit>
+      <trans-unit id="aa8605e9667001ff5707ff41a4f45f8c" resname="Review recorded on %s UTC">
+        <source>Review recorded on %s UTC</source>
+        <target state="needs-review-translation">Recensie opgenomen op %s UTC</target>
+      </trans-unit>
+      <trans-unit id="7b9ee7b7159c61cdc16d6892c795904d" resname="Review VAT-exempt orders">
+        <source>Review VAT-exempt orders</source>
+        <target state="needs-review-translation">Btw-vrijgestelde bestellingen beoordelen</target>
+      </trans-unit>
+      <trans-unit id="be4cc7ba93f66a3c61221f4f9f3141e2" resname="Save and verify VAT number">
+        <source>Save and verify VAT number</source>
+        <target state="needs-review-translation">Btw-nummer opslaan en controleren</target>
+      </trans-unit>
+      <trans-unit id="1c0657e80b8e519a1a2a7e444b6a8b97" resname="Save checkout settings">
+        <source>Save checkout settings</source>
+        <target state="needs-review-translation">Bewaar bestelformulierinstellingen</target>
+      </trans-unit>
+      <trans-unit id="2dd9af2cd8616c96440c67a56394ed25" resname="Save draft profile">
+        <source>Save draft profile</source>
+        <target state="needs-review-translation">Conceptprofiel opslaan</target>
+      </trans-unit>
+      <trans-unit id="51c4832d03f533767372eca9a05490b7" resname="Save the checkout settings again to apply the updated profile. If the VAT check has reached 30 days, reopen the profile and use Save and verify VAT number before saving the checkout settings.">
+        <source>Save the checkout settings again to apply the updated profile. If the VAT check has reached 30 days, reopen the profile and use Save and verify VAT number before saving the checkout settings.</source>
+        <target state="needs-review-translation">Sla de bestelformulierinstellingen opnieuw op om het bijgewerkte profiel toe te passen. Als de BTW-controle 30 dagen heeft geduurd, open dan het profiel opnieuw en gebruik Opslaan en verifieer BTW-nummer voordat u de bestelformulierinstellingen opslaat.</target>
+      </trans-unit>
+      <trans-unit id="4c2276da6704de365a9ca04ef8846ed5" resname="Save the new details to update the VAT verification status.">
+        <source>Save the new details to update the VAT verification status.</source>
+        <target state="needs-review-translation">Sla de nieuwe gegevens op om de btw-verificatiestatus bij te werken.</target>
+      </trans-unit>
+      <trans-unit id="67ee714aac1e3b73a55a3fc4dabfc011" resname="Saved value">
+        <source>Saved value</source>
+        <target state="needs-review-translation">Opgeslagen waarde</target>
+      </trans-unit>
+      <trans-unit id="32e3cf3b34e18edcadbf0a2000f7d451" resname="See what is missing in seller profiles">
+        <source>See what is missing in seller profiles</source>
+        <target state="needs-review-translation">Bekijk wat er ontbreekt in verkopersprofielen</target>
+      </trans-unit>
+      <trans-unit id="a58f0a5c8ca56309af25346c508d66de" resname="Select a carrier">
+        <source>Select a carrier</source>
+        <target state="needs-review-translation">Selecteer een vervoerder</target>
+      </trans-unit>
+      <trans-unit id="c63b5541500def634feb19f79cd62411" resname="Select a carrier for deliveries to EU businesses.">
+        <source>Select a carrier for deliveries to EU businesses.</source>
+        <target state="needs-review-translation">Selecteer een vervoerder voor leveringen aan bedrijven in de EU.</target>
+      </trans-unit>
+      <trans-unit id="5fe7ca009ef1c0aa5c0d782a8be37e0e" resname="Select a country">
+        <source>Select a country</source>
+        <target state="needs-review-translation">Selecteer een land</target>
+      </trans-unit>
+      <trans-unit id="4051db8644bb034a6cb847bd1b25407b" resname="Select a country or region">
+        <source>Select a country or region</source>
+        <target state="needs-review-translation">Selecteer een land of regio</target>
+      </trans-unit>
+      <trans-unit id="7d9ccccf4e5cc7d7949f26f0a2f5f341" resname="Select a currency">
+        <source>Select a currency</source>
+        <target state="needs-review-translation">Selecteer een valuta</target>
+      </trans-unit>
+      <trans-unit id="00e73403af287736c535a137458fd69f" resname="Select a profile with one warehouse for this checkout, or edit this profile to keep one warehouse.">
+        <source>Select a profile with one warehouse for this checkout, or edit this profile to keep one warehouse.</source>
+        <target state="needs-review-translation">Selecteer een profiel met één magazijn voor dit bestelformulier, of bewerk dit profiel om één magazijn te behouden.</target>
+      </trans-unit>
+      <trans-unit id="ccaebe1f68f53359527f3fb1de440117" resname="Select a ready seller profile">
+        <source>Select a ready seller profile</source>
+        <target state="needs-review-translation">Selecteer een kant-en-klaar verkopersprofiel</target>
+      </trans-unit>
+      <trans-unit id="b07fbf04c5a3bc51045bf21d98aec780" resname="Select a seller profile before enabling the VAT exemption.">
+        <source>Select a seller profile before enabling the VAT exemption.</source>
+        <target state="needs-review-translation">Selecteer een verkopersprofiel voordat u de btw-vrijstelling inschakelt.</target>
+      </trans-unit>
+      <trans-unit id="18b491fcd8b0efb5de47be83764ece16" resname="Select a shop you are authorized to configure.">
+        <source>Select a shop you are authorized to configure.</source>
+        <target state="needs-review-translation">Selecteer een winkel die u mag configureren.</target>
+      </trans-unit>
+      <trans-unit id="6cb57689f4bb0029f26938bdcd44c99f" resname="Select a type">
+        <source>Select a type</source>
+        <target state="needs-review-translation">Selecteer een type</target>
+      </trans-unit>
+      <trans-unit id="c55002a3f3c0c5aa85d2a288cb2f553c" resname="Select the type, location and start date. Leave the end date empty for an ongoing registration.">
+        <source>Select the type, location and start date. Leave the end date empty for an ongoing registration.</source>
+        <target state="needs-review-translation">Selecteer het type, de locatie en de startdatum. Laat de einddatum leeg voor een lopende registratie.</target>
+      </trans-unit>
+      <trans-unit id="170af0bbcb25d5f43d7a74f61c2d264c" resname="Seller profile">
+        <source>Seller profile</source>
+        <target state="needs-review-translation">Verkopersprofiel</target>
+      </trans-unit>
+      <trans-unit id="9530bca748cc67c3fadd2fd4bbb1f82b" resname="Set up EU business checkout">
+        <source>Set up EU business checkout</source>
+        <target state="needs-review-translation">Bestelbestellingen instellen voor bedrijven in de EU</target>
+      </trans-unit>
+      <trans-unit id="f4f70727dc34561dfde1a3c529b6205c" resname="Settings">
+        <source>Settings</source>
+        <target state="needs-review-translation">Instellingen</target>
+      </trans-unit>
+      <trans-unit id="f6fc1fc629526d770a9560e7454765f7" resname="Shop time zone">
+        <source>Shop time zone</source>
+        <target state="needs-review-translation">Winkel tijdzone</target>
+      </trans-unit>
+      <trans-unit id="16de73642e680f7aec0bd49c1f859ea7" resname="Start with a seller profile. The profile identifies the business and the warehouse that actually sends the parcel. The checkout uses both when deciding whether it can recalculate VAT.">
+        <source>Start with a seller profile. The profile identifies the business and the warehouse that actually sends the parcel. The checkout uses both when deciding whether it can recalculate VAT.</source>
+        <target state="needs-review-translation">Begin met een verkopersprofiel. Het profiel identificeert het bedrijf en het magazijn dat het pakket daadwerkelijk verzendt. Het bestelformulier gebruikt beide bij de beslissing of de BTW kan worden herberekend.</target>
+      </trans-unit>
+      <trans-unit id="d31d388569f133d589053cc009047725" resname="Tax registrations">
+        <source>Tax registrations</source>
+        <target state="needs-review-translation">Belastingregistraties</target>
+      </trans-unit>
+      <trans-unit id="3200bc83253841291cdc4d70f77391d7" resname="Test from the storefront">
+        <source>Test from the storefront</source>
+        <target state="needs-review-translation">Test uit de winkel</target>
+      </trans-unit>
+      <trans-unit id="0e69539eb56db56b91fd63c1b16f1bdc" resname="The draft profile changed. Reload the list and try again.">
+        <source>The draft profile changed. Reload the list and try again.</source>
+        <target state="needs-review-translation">Het conceptprofiel is gewijzigd. Laad de lijst opnieuw en probeer het opnieuw.</target>
+      </trans-unit>
+      <trans-unit id="cdcae7d6f1a3a202c8427fa5c53220be" resname="The installed NestPay module requires a VAT Manager integration.">
+        <source>The installed NestPay module requires a VAT Manager integration.</source>
+        <target state="needs-review-translation">Voor de geïnstalleerde NestPay-module is een BTW Manager-integratie vereist.</target>
+      </trans-unit>
+      <trans-unit id="f341abfccf43902984b3cdfa9ce48b47" resname="The latest version has not been checked yet.">
+        <source>The latest version has not been checked yet.</source>
+        <target state="needs-review-translation">De nieuwste versie is nog niet gecontroleerd.</target>
+      </trans-unit>
+      <trans-unit id="9b1c30237ba8488da852ca305c708f59" resname="The module is up to date.">
+        <source>The module is up to date.</source>
+        <target state="needs-review-translation">De module is bijgewerkt.</target>
+      </trans-unit>
+      <trans-unit id="18829a6d82a9c134f2228774f7cd817d" resname="The module uses the time zone configured in PrestaShop Localization.">
+        <source>The module uses the time zone configured in PrestaShop Localization.</source>
+        <target state="needs-review-translation">De module gebruikt de tijdzone die is geconfigureerd in PrestaShop-lokalisatie.</target>
+      </trans-unit>
+      <trans-unit id="af1084d5b85064320bde6bfb0d6de432" resname="The Norwegian register did not confirm VAT registration">
+        <source>The Norwegian register did not confirm VAT registration</source>
+        <target state="needs-review-translation">Het Noorse register heeft de BTW-registratie niet bevestigd</target>
+      </trans-unit>
+      <trans-unit id="d2231a33e1ea08b668dc41a449657622" resname="The official PrestaShop cheque and cash-on-delivery modules can also be selected with supported versions. The shop must allow the method for this customer and order, and its order state must remain unpaid until you receive payment.">
+        <source>The official PrestaShop cheque and cash-on-delivery modules can also be selected with supported versions. The shop must allow the method for this customer and order, and its order state must remain unpaid until you receive payment.</source>
+        <target state="needs-review-translation">De officiële PrestaShop-cheque- en remboursmodules kunnen ook worden geselecteerd met ondersteunde versies. De winkel moet de methode voor deze klant en bestelling toestaan, en de bestelstatus moet onbetaald blijven totdat u de betaling ontvangt.</target>
+      </trans-unit>
+      <trans-unit id="116795ed2556cc923ff60328291c6c7e" resname="The profile is missing the warehouse from which orders are shipped.">
+        <source>The profile is missing the warehouse from which orders are shipped.</source>
+        <target state="needs-review-translation">In het profiel ontbreekt het magazijn waaruit bestellingen worden verzonden.</target>
+      </trans-unit>
+      <trans-unit id="1bd9c664cc62438cdec8d5ebc267785c" resname="The register could not be reached or returned no usable result">
+        <source>The register could not be reached or returned no usable result</source>
+        <target state="needs-review-translation">Het register kon niet worden bereikt of leverde geen bruikbaar resultaat op</target>
+      </trans-unit>
+      <trans-unit id="10729241c3968dbdd0271371529cbb68" resname="The release has no installation ZIP and SHA-256 assets.">
+        <source>The release has no installation ZIP and SHA-256 assets.</source>
+        <target state="needs-review-translation">De release bevat geen installatie-ZIP- en SHA-256-middelen.</target>
+      </trans-unit>
+      <trans-unit id="8d252c5c3dff958bf5b3a007fd7ce42e" resname="The saved carrier is unavailable. Select an active PrestaShop carrier and save again.">
+        <source>The saved carrier is unavailable. Select an active PrestaShop carrier and save again.</source>
+        <target state="needs-review-translation">De opgeslagen vervoerder is niet beschikbaar. Selecteer een actieve PrestaShop-vervoerder en sla opnieuw op.</target>
+      </trans-unit>
+      <trans-unit id="9a4f52c48cd7d53a4a9bec217229e1e8" resname="The saved seller profile is missing. Select a ready profile and save the checkout settings.">
+        <source>The saved seller profile is missing. Select a ready profile and save the checkout settings.</source>
+        <target state="needs-review-translation">Het opgeslagen verkopersprofiel ontbreekt. Selecteer een gereed profiel en sla de bestelformulierinstellingen op.</target>
+      </trans-unit>
+      <trans-unit id="ee133d2dbb7cb1e4f9640fa55d295d8b" resname="The saved seller profile is ready and has changed. Save the checkout settings to apply the updated profile.">
+        <source>The saved seller profile is ready and has changed. Save the checkout settings to apply the updated profile.</source>
+        <target state="needs-review-translation">Het opgeslagen verkopersprofiel is klaar en is gewijzigd. Sla de bestelformulierinstellingen op om het bijgewerkte profiel toe te passen.</target>
+      </trans-unit>
+      <trans-unit id="fcc247e9b21c3f72d7ff96d7ab673912" resname="The saved seller profile needs attention. Correct it in the profile table or select another ready profile, then save.">
+        <source>The saved seller profile needs attention. Correct it in the profile table or select another ready profile, then save.</source>
+        <target state="needs-review-translation">Het opgeslagen verkopersprofiel heeft aandacht nodig. Corrigeer dit in de profieltabel of selecteer een ander kant-en-klaar profiel en sla het vervolgens op.</target>
+      </trans-unit>
+      <trans-unit id="b70f33ad08ef3c3cc375c07eb733480a" resname="The selected carrier is unavailable. Choose an active standard PrestaShop carrier.">
+        <source>The selected carrier is unavailable. Choose an active standard PrestaShop carrier.</source>
+        <target state="needs-review-translation">De geselecteerde vervoerder is niet beschikbaar. Kies een actieve standaard PrestaShop-vervoerder.</target>
+      </trans-unit>
+      <trans-unit id="fe37cdccab1878e21f9fcaf48d77e71b" resname="The selected seller profile needs attention. Follow the instruction in the profile table and save the checkout settings again.">
+        <source>The selected seller profile needs attention. Follow the instruction in the profile table and save the checkout settings again.</source>
+        <target state="needs-review-translation">Het geselecteerde verkopersprofiel heeft aandacht nodig. Volg de instructies in de profieltabel en sla de bestelformulierinstellingen opnieuw op.</target>
+      </trans-unit>
+      <trans-unit id="728dcecda3b17d3c3c6fe53f8be0d02b" resname="The seller dropdown is empty">
+        <source>The seller dropdown is empty</source>
+        <target state="needs-review-translation">De vervolgkeuzelijst met verkopers is leeg</target>
+      </trans-unit>
+      <trans-unit id="5f123c2fb08e3ce9155efbd74fc7aae6" resname="The total still includes VAT">
+        <source>The total still includes VAT</source>
+        <target state="needs-review-translation">Het totaal is nog inclusief BTW</target>
+      </trans-unit>
+      <trans-unit id="96cce2fbe504ce548d87f888b42264e8" resname="The VAT review could not be saved. Reload the order and try again.">
+        <source>The VAT review could not be saved. Reload the order and try again.</source>
+        <target state="needs-review-translation">De BTW-herziening kon niet worden opgeslagen. Laad de bestelling opnieuw en probeer het opnieuw.</target>
+      </trans-unit>
+      <trans-unit id="3dc2530f5817757ef66b3b10e6b46e81" resname="The VIES check is more than 30 days old. Verify the VAT number again.">
+        <source>The VIES check is more than 30 days old. Verify the VAT number again.</source>
+        <target state="needs-review-translation">De VIES-cheque is meer dan 30 dagen oud. Controleer het BTW-nummer opnieuw.</target>
+      </trans-unit>
+      <trans-unit id="0ae936e45549aa6d4805d81953bdfcd8" resname="The warehouse is where the parcel physically leaves for the buyer. Choose its country or region and enter its postcode. In Northern Ireland use the Northern Ireland region, a BT postcode and an XI VAT number. Where the warehouse has a different registration from the seller profile, fill in VAT number for the dispatch warehouse.">
+        <source>The warehouse is where the parcel physically leaves for the buyer. Choose its country or region and enter its postcode. In Northern Ireland use the Northern Ireland region, a BT postcode and an XI VAT number. Where the warehouse has a different registration from the seller profile, fill in VAT number for the dispatch warehouse.</source>
+        <target state="needs-review-translation">Het magazijn is de plek waar het pakket fysiek naar de koper vertrekt. Kies het land of de regio en voer de postcode in. Gebruik in Noord-Ierland de regio Noord-Ierland, een BT-postcode en een XI BTW-nummer. Als het magazijn een andere registratie heeft dan het verkopersprofiel, vult u het BTW-nummer van het verzendmagazijn in.</target>
+      </trans-unit>
+      <trans-unit id="2b84a829ed43f68db821f252bf700578" resname="There are no draft profiles for this shop.">
+        <source>There are no draft profiles for this shop.</source>
+        <target state="needs-review-translation">Er zijn geen conceptprofielen voor deze winkel.</target>
+      </trans-unit>
+      <trans-unit id="cec9fe2e8385351c48ae1d772a83e406" resname="This free GitHub module is provided without individual technical support. Installation, configuration, production testing, updates and troubleshooting are available to customers of Joobox PrestaShop Cloud or another paid service expressly agreed with JOO INTERNET MEDIA LTD.">
+        <source>This free GitHub module is provided without individual technical support. Installation, configuration, production testing, updates and troubleshooting are available to customers of Joobox PrestaShop Cloud or another paid service expressly agreed with JOO INTERNET MEDIA LTD.</source>
+        <target state="needs-review-translation">Deze gratis GitHub-module wordt geleverd zonder individuele technische ondersteuning. Installatie, configuratie, productietests, updates en probleemoplossing zijn beschikbaar voor klanten van Joobox PrestaShop Cloud of een andere betaalde dienst die uitdrukkelijk is overeengekomen met JOO INTERNET MEDIA LTD.</target>
+      </trans-unit>
+      <trans-unit id="10a5f746bac9ffba740dfcff24c86d77" resname="This payment module does not provide a compatible VAT checkout integration.">
+        <source>This payment module does not provide a compatible VAT checkout integration.</source>
+        <target state="needs-review-translation">Deze betalingsmodule biedt geen compatibele btw-bestelformulierintegratie.</target>
+      </trans-unit>
+      <trans-unit id="cd5a4e670d6e65659d1fb1bae69688cf" resname="This PrestaShop or PHP version is outside the module target range.">
+        <source>This PrestaShop or PHP version is outside the module target range.</source>
+        <target state="needs-review-translation">Deze PrestaShop- of PHP-versie valt buiten het doelbereik van de module.</target>
+      </trans-unit>
+      <trans-unit id="23fc12a85fa2ebe7bbc52f0642fb7d27" resname="This will permanently remove the draft profile from this shop.">
+        <source>This will permanently remove the draft profile from this shop.</source>
+        <target state="needs-review-translation">Hierdoor wordt het conceptprofiel definitief uit deze winkel verwijderd.</target>
+      </trans-unit>
+      <trans-unit id="cd2da4738b1b4138a0b1a3f414816d18" resname="To verify a dispatch VAT number, enter one eligible warehouse with its postcode and use the VAT number issued for that territory.">
+        <source>To verify a dispatch VAT number, enter one eligible warehouse with its postcode and use the VAT number issued for that territory.</source>
+        <target state="needs-review-translation">Om een ​​btw-nummer voor verzending te verifiëren, voert u één in aanmerking komend magazijn in met de bijbehorende postcode en gebruikt u het btw-nummer dat voor dat gebied is uitgegeven.</target>
+      </trans-unit>
+      <trans-unit id="3c2e6e89a99440041841a2d64518f19d" resname="Total (VAT exempt)">
+        <source>Total (VAT exempt)</source>
+        <target state="needs-review-translation">Totaal (btw vrijgesteld)</target>
+      </trans-unit>
+      <trans-unit id="cf654974efca562548f8e4bbd16d4dc3" resname="UK VAT registration">
+        <source>UK VAT registration</source>
+        <target state="needs-review-translation">Britse BTW-registratie</target>
+      </trans-unit>
+      <trans-unit id="e3746da3a9eefd0dbc429382b36767cf" resname="Unable to access the draft profiles. Reload and try again.">
+        <source>Unable to access the draft profiles. Reload and try again.</source>
+        <target state="needs-review-translation">Kan geen toegang krijgen tot de conceptprofielen. Herlaad en probeer het opnieuw.</target>
+      </trans-unit>
+      <trans-unit id="251d1bf591103fc94608a46f00dd964d" resname="Unable to save the checkout settings. Try again.">
+        <source>Unable to save the checkout settings. Try again.</source>
+        <target state="needs-review-translation">Kan de instellingen van het bestelformulier niet opslaan. Probeer het opnieuw.</target>
+      </trans-unit>
+      <trans-unit id="ddc725eae7cbd49e09089df5f6cd7f50" resname="Unable to verify the latest version from GitHub. Check releases manually.">
+        <source>Unable to verify the latest version from GitHub. Check releases manually.</source>
+        <target state="needs-review-translation">De nieuwste versie op GitHub kon niet worden gecontroleerd. Controleer de releases handmatig.</target>
+      </trans-unit>
+      <trans-unit id="b12248e0f317a39022579b94dd46ce7f" resname="Unnamed profile">
+        <source>Unnamed profile</source>
+        <target state="needs-review-translation">Naamloze profiel</target>
+      </trans-unit>
+      <trans-unit id="e2b8575e1fd2467e8d1ee9749a57513c" resname="Update check">
+        <source>Update check</source>
+        <target state="needs-review-translation">Updatecontrole</target>
+      </trans-unit>
+      <trans-unit id="f5359d1dd07def542aa9b0577fb27068" resname="Update status">
+        <source>Update status</source>
+        <target state="needs-review-translation">Updatestatus</target>
+      </trans-unit>
+      <trans-unit id="3a182c9afbfbce31b7e3d51ab9ef7d06" resname="Use a supported version of the PrestaShop payment module and configure its unpaid order status.">
+        <source>Use a supported version of the PrestaShop payment module and configure its unpaid order status.</source>
+        <target state="needs-review-translation">Gebruik een ondersteunde versie van de PrestaShop-betalingsmodule en configureer de onbetaalde bestelstatus.</target>
+      </trans-unit>
+      <trans-unit id="2629141de12fdad9fc37081ba67e6ae6" resname="Use Save and verify VAT number to obtain a VIES result for the warehouse territory.">
+        <source>Use Save and verify VAT number to obtain a VIES result for the warehouse territory.</source>
+        <target state="needs-review-translation">Gebruik Btw-nummer opslaan en controleren om een ​​VIES-resultaat voor het magazijngebied te verkrijgen.</target>
+      </trans-unit>
+      <trans-unit id="cfe3556b7d6f3f09ee339d1e203d51bb" resname="Use the compatible eCard VÚB 1.7.8 build. It requires the order-before-payment mode, Hash Version 2, Auth, valid order states and debugging off.">
+        <source>Use the compatible eCard VÚB 1.7.8 build. It requires the order-before-payment mode, Hash Version 2, Auth, valid order states and debugging off.</source>
+        <target state="needs-review-translation">Gebruik de compatibele eCard VÚB 1.7.8 build. Het vereist de bestel-voor-betalingsmodus, Hash-versie 2, Auth, geldige bestelstatussen en foutopsporing uitgeschakeld.</target>
+      </trans-unit>
+      <trans-unit id="ef138a53efce18375dfc93452db98b51" resname="Use the number issued in the selected country. Save and verify sends it to the relevant official register where automatic verification is available.">
+        <source>Use the number issued in the selected country. Save and verify sends it to the relevant official register where automatic verification is available.</source>
+        <target state="needs-review-translation">Gebruik het nummer dat in het geselecteerde land is uitgegeven. Opslaan en verifiëren stuurt het naar het relevante officiële register waar automatische verificatie beschikbaar is.</target>
+      </trans-unit>
+      <trans-unit id="3046e8bb489b76bfb2db61a50a5b5bc9" resname="Use the registered business name that identifies the seller on legal and tax records.">
+        <source>Use the registered business name that identifies the seller on legal and tax records.</source>
+        <target state="needs-review-translation">Gebruik de geregistreerde bedrijfsnaam die de verkoper identificeert in juridische en fiscale documenten.</target>
+      </trans-unit>
+      <trans-unit id="eb902cf204f3e4dfffeb56d92a9b5c26" resname="Valid from">
+        <source>Valid from</source>
+        <target state="needs-review-translation">Geldig vanaf</target>
+      </trans-unit>
+      <trans-unit id="edfb9301e37e67b3b16da2783aaa78d5" resname="Valid until (optional)">
+        <source>Valid until (optional)</source>
+        <target state="needs-review-translation">Geldig tot (optioneel)</target>
+      </trans-unit>
+      <trans-unit id="a8799e9ae54a587350af56155cc6dd98" resname="VAT exempt · Review required">
+        <source>VAT exempt · Review required</source>
+        <target state="needs-review-translation">Btw-vrijgesteld · Controle vereist</target>
+      </trans-unit>
+      <trans-unit id="8d4e003d7f7a49daab6420f2a7a40565" resname="VAT exempt · Reviewed">
+        <source>VAT exempt · Reviewed</source>
+        <target state="needs-review-translation">Btw-vrijgesteld · Gecontroleerd</target>
+      </trans-unit>
+      <trans-unit id="713da9f821a60f239c7de23c115ba238" resname="VAT exemption is disabled for this shop. Select the seller and carrier, confirm the dispatch conditions and save.">
+        <source>VAT exemption is disabled for this shop. Select the seller and carrier, confirm the dispatch conditions and save.</source>
+        <target state="needs-review-translation">Btw-vrijstelling is uitgeschakeld voor deze winkel. Selecteer de verkoper en vervoerder, bevestig de verzendvoorwaarden en sla op.</target>
+      </trans-unit>
+      <trans-unit id="7a318ee0950d6f18b81a06961a806df1" resname="VAT exemption is enabled. In checkout, confirm the addresses and the configured carrier to recalculate the total.">
+        <source>VAT exemption is enabled. In checkout, confirm the addresses and the configured carrier to recalculate the total.</source>
+        <target state="needs-review-translation">Btw-vrijstelling is ingeschakeld. Bevestig in het bestelformulier de adressen en de geconfigureerde vervoerder om het totaal opnieuw te berekenen.</target>
+      </trans-unit>
+      <trans-unit id="7cb32e708d6b961d476baced73d362bb" resname="VAT number">
+        <source>VAT number</source>
+        <target state="needs-review-translation">BTW-nummer</target>
+      </trans-unit>
+      <trans-unit id="9d61fad240f9d3c87f0e87cb54ac7753" resname="VAT number for the dispatch warehouse (optional)">
+        <source>VAT number for the dispatch warehouse (optional)</source>
+        <target state="needs-review-translation">Btw-nummer voor het verzendmagazijn (optioneel)</target>
+      </trans-unit>
+      <trans-unit id="aece559014b09928bdbbf7e5a3f6e6c2" resname="VAT number missing">
+        <source>VAT number missing</source>
+        <target state="needs-review-translation">BTW-nummer ontbreekt</target>
+      </trans-unit>
+      <trans-unit id="7174337b944e08b03b53488fe065880e" resname="VAT registration">
+        <source>VAT registration</source>
+        <target state="needs-review-translation">BTW-registratie</target>
+      </trans-unit>
+      <trans-unit id="05fe3b719a49e40b9a799c7190a29498" resname="VAT review">
+        <source>VAT review</source>
+        <target state="needs-review-translation">BTW herziening</target>
+      </trans-unit>
+      <trans-unit id="83cff57c0f09dfdc649605f6119b675e" resname="VAT territory %s → %s">
+        <source>VAT territory %s → %s</source>
+        <target state="needs-review-translation">Btw-gebied %s → %s</target>
+      </trans-unit>
+      <trans-unit id="0d92f53ade11536f217be5c9621ede7c" resname="VAT verification">
+        <source>VAT verification</source>
+        <target state="needs-review-translation">BTW-verificatie</target>
+      </trans-unit>
+      <trans-unit id="09434bc19af9e9d41eff3980c1b87f3a" resname="Verify VAT number">
+        <source>Verify VAT number</source>
+        <target state="needs-review-translation">BTW-nummer verifiëren</target>
+      </trans-unit>
+      <trans-unit id="26b556b0e2b75076f0b31b363833d178" resname="VIES confirmed the number for EU cross-border VAT">
+        <source>VIES confirmed the number for EU cross-border VAT</source>
+        <target state="needs-review-translation">VIES bevestigde het nummer voor grensoverschrijdende btw in de EU</target>
+      </trans-unit>
+      <trans-unit id="39eaa719507510fd8ff73a9336ae1755" resname="VIES did not confirm the number for EU cross-border VAT">
+        <source>VIES did not confirm the number for EU cross-border VAT</source>
+        <target state="needs-review-translation">VIES heeft het nummer voor grensoverschrijdende btw in de EU niet bevestigd</target>
+      </trans-unit>
+      <trans-unit id="abd8b9ee8c07d92152fc53c6eeac4b52" resname="VIES did not confirm this VAT number. Check it and verify again.">
+        <source>VIES did not confirm this VAT number. Check it and verify again.</source>
+        <target state="needs-review-translation">VIES heeft dit BTW-nummer niet bevestigd. Controleer het en verifieer opnieuw.</target>
+      </trans-unit>
+      <trans-unit id="ab64bced351b21d9cc83a4d289d37ce2" resname="VIES did not return a result. Verify the VAT number again when the service is available.">
+        <source>VIES did not return a result. Verify the VAT number again when the service is available.</source>
+        <target state="needs-review-translation">VIES heeft geen resultaat geretourneerd. Controleer het BTW-nummer opnieuw zodra de dienst beschikbaar is.</target>
+      </trans-unit>
+      <trans-unit id="c3a683c512e16c36fe33d76001ad19e4" resname="Warehouse name">
+        <source>Warehouse name</source>
+        <target state="needs-review-translation">Naam magazijn</target>
+      </trans-unit>
+      <trans-unit id="f55b609e108112480cdb3424e88ee3f0" resname="When checkout needs attention">
+        <source>When checkout needs attention</source>
+        <target state="needs-review-translation">Wanneer het bestelformulier aandacht nodig heeft</target>
+      </trans-unit>
+      <trans-unit id="6310f8e1d84bcafe0262f372d92fae68" resname="Yukon">
+        <source>Yukon</source>
+        <target state="needs-review-translation">Yukon</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
