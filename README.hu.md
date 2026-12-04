@@ -1,4 +1,6 @@
-# JOObox VAT Manager – PrestaShop modul a közösségi adószám VIES-ellenőrzéséhez és a B2B-rendelésekhez
+# Adószám ellenőrzése
+
+Ellenőrizze az ÁFA-számokat a VIES-en keresztül, és számolja újra az ÁFA-t a határokon átnyúló, támogatható üzleti vásárlások esetén.
 
 A JOObox VAT Manager a PrestaShop 8.x és 9.x modulja. A VIES-en keresztül ellenőrzi az áfaazonosító számokat, és újra tudja számítani a határokon átnyúló, támogatható üzleti megrendelések végösszegét. A multishopban minden üzletnek saját eladói profilja és beállításai vannak. A modulhoz 64 bites PHP 8.1 vagy újabb szükséges. Használjon a PrestaShop kiadása által támogatott PHP-verziót.
 

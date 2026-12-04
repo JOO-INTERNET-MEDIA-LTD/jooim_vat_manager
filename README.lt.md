@@ -1,4 +1,6 @@
-# JOObox VAT Manager – PrestaShop modulis PVM mokėtojo kodo patikrai VIES ir B2B užsakymams
+# PVM mokėtojo numerio tikrinimas
+
+Patikrinkite PVM mokėtojo numerius per VIES ir perskaičiuokite PVM tinkamiems tarpvalstybiniams verslo pirkimams.
 
 JOObox VAT Manager yra PrestaShop 8.x ir 9.x modulis. Jis tikrina PVM mokėtojo kodus per VIES ir gali perskaičiuoti bendrą tinkamų tarptautinių verslo užsakymų sumą. Daugelyje parduotuvių kiekviena parduotuvė turi savo pardavėjo profilius ir nustatymus. Modulis reikalauja 64 bitų PHP 8.1 arba naujesnės versijos. Naudokite PHP versiją, kurią palaiko jūsų PrestaShop leidimas.
 

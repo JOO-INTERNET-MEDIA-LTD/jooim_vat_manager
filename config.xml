@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <module>
   <name>jooim_vat_manager</name>
-  <displayName><![CDATA[JOObox VAT Manager – International Tax Compliance]]></displayName>
-  <version>1.00.00</version>
-  <description>Manage international tax profiles and configure VAT treatment for eligible cross-border business deliveries.</description>
+  <displayName><![CDATA[VAT Number Verification]]></displayName>
+  <version>1.00.01</version>
+  <description>Verify VAT numbers through VIES and recalculate VAT for eligible cross-border business purchases.</description>
   <author>JOO INTERNET MEDIA LTD</author>
   <tab>billing_invoicing</tab>
   <is_configurable>1</is_configurable>

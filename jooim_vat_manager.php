@@ -37,7 +37,7 @@ final class Jooim_vat_manager extends Module
     {
         $this->name = 'jooim_vat_manager';
         $this->tab = 'billing_invoicing';
-        $this->version = '1.00.00';
+        $this->version = '1.00.01';
         $this->author = 'JOO INTERNET MEDIA LTD';
         $this->bootstrap = true;
         $this->need_instance = 0;
@@ -48,8 +48,8 @@ final class Jooim_vat_manager extends Module
             require_once __DIR__ . '/src/bootstrap.php';
         }
 
-        $this->displayName = $this->getTranslator()->trans('JOObox VAT Manager – International Tax Compliance', [], 'Modules.Jooimvatmanager.Admin');
-        $this->description = $this->getTranslator()->trans('Manage international tax profiles and configure VAT treatment for eligible cross-border business deliveries.', [], 'Modules.Jooimvatmanager.Admin');
+        $this->displayName = $this->getTranslator()->trans('VAT Number Verification', [], 'Modules.Jooimvatmanager.Admin');
+        $this->description = $this->getTranslator()->trans('Verify VAT numbers through VIES and recalculate VAT for eligible cross-border business purchases.', [], 'Modules.Jooimvatmanager.Admin');
     }
 
     public function isUsingNewTranslationSystem()

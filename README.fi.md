@@ -1,4 +1,6 @@
-# JOObox VAT Manager – PrestaShop-moduuli ALV-tunnisteen VIES-tarkistukseen ja B2B-tilauksiin
+# ALV-tunnisteen tarkistus
+
+Tarkista ALV-numerot VIES:n kautta ja laske arvonlisävero uudelleen hyväksytyille rajatylittäville yritysostoille.
 
 JOObox VAT Manager on moduuli PrestaShop 8.x:lle ja 9.x:lle. Se tarkistaa ALV-tunnistenumerot VIES:n kautta ja voi laskea uudelleen hyväksyttävien rajat ylittävien yritystilausten kokonaissumman. Multishopissa jokaisella kaupalla on omat myyjäprofiilinsa ja -asetuksensa. Moduuli vaatii 64-bittisen PHP 8.1:n tai uudemman. Käytä PrestaShop-julkaisusi tukemaa PHP-versiota.
 

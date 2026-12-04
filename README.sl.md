@@ -1,4 +1,6 @@
-# JOObox VAT Manager – Modul PrestaShop za preverjanje identifikacijske številke za DDV v VIES in naročila B2B
+# Preverjanje identifikacijske številke za DDV
+
+Preverite številke za DDV prek VIES in ponovno izračunajte DDV za upravičene čezmejne poslovne nakupe.
 
 JOObox VAT Manager je modul za PrestaShop 8.x in 9.x. Preverja identifikacijske številke za DDV prek VIES in lahko ponovno izračuna skupno vsoto za primerna čezmejna poslovna naročila. V multishopu ima vsaka trgovina svoje profile prodajalcev in nastavitve. Modul zahteva 64-bitni PHP 8.1 ali novejši. Uporabite različico PHP, ki jo podpira vaša izdaja PrestaShop.
 

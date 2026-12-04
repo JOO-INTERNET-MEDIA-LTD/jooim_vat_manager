@@ -382,9 +382,9 @@
         <source>Joobox support for this module</source>
         <target state="needs-review-translation">Podpora Joobox za ta modul</target>
       </trans-unit>
-      <trans-unit id="31c92412fc28795e21461e39949b5f22" resname="JOObox VAT Manager – International Tax Compliance">
-        <source>JOObox VAT Manager – International Tax Compliance</source>
-        <target state="needs-review-translation">JOObox DDV Manager – Mednarodna davčna skladnost</target>
+      <trans-unit id="fbe9e5f780f4ab5f5d5b0220667f96ec" resname="VAT Number Verification">
+        <source>VAT Number Verification</source>
+        <target state="needs-review-translation">Preverjanje identifikacijske številke za DDV</target>
       </trans-unit>
       <trans-unit id="712bd563f4ec14a3e9f63cd426a8f515" resname="Last checked">
         <source>Last checked</source>
@@ -402,9 +402,9 @@
         <source>Location name</source>
         <target state="needs-review-translation">Ime lokacije</target>
       </trans-unit>
-      <trans-unit id="bcd17076203b3cd37e25ef2e09625e52" resname="Manage international tax profiles and configure VAT treatment for eligible cross-border business deliveries.">
-        <source>Manage international tax profiles and configure VAT treatment for eligible cross-border business deliveries.</source>
-        <target state="needs-review-translation">Upravljajte mednarodne davčne profile in konfigurirajte obravnavo DDV za upravičene čezmejne poslovne dostave.</target>
+      <trans-unit id="bc6c8e877cddbcacdb3a69ca48818edc" resname="Verify VAT numbers through VIES and recalculate VAT for eligible cross-border business purchases.">
+        <source>Verify VAT numbers through VIES and recalculate VAT for eligible cross-border business purchases.</source>
+        <target state="needs-review-translation">Preverite številke za DDV prek VIES in ponovno izračunajte DDV za upravičene čezmejne poslovne nakupe.</target>
       </trans-unit>
       <trans-unit id="b8b460926221fddc28bf9ab30e83db2d" resname="Manitoba retail sales tax (RST)">
         <source>Manitoba retail sales tax (RST)</source>

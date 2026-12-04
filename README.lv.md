@@ -1,4 +1,6 @@
-# JOObox VAT Manager – PrestaShop modulis PVN numuru pārbaudei VIES un B2B pasūtījumiem
+# PVN numura pārbaude
+
+Pārbaudiet PVN numurus, izmantojot VIES, un pārrēķiniet PVN piemērotiem pārrobežu uzņēmumu pirkumiem.
 
 JOObox VAT Manager ir PrestaShop 8.x un 9.x modulis. Tas pārbauda PVN identifikācijas numurus, izmantojot VIES, un var pārrēķināt kopējo atbilstošo pārrobežu biznesa pasūtījumu summu. Multiveikalā katram veikalam ir savi pārdevēju profili un iestatījumi. Modulim nepieciešama 64 bitu PHP 8.1 vai jaunāka versija. Izmantojiet PHP versiju, ko atbalsta jūsu PrestaShop laidiens.
 

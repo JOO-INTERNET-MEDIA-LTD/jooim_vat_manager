@@ -1,4 +1,6 @@
-# JOObox VAT Manager – Módulo PrestaShop para consultar el NIF-IVA en VIES y gestionar pedidos B2B
+# Verificación del número de IVA
+
+Verificar los números de IVA a través de VIES y recalcular el IVA para compras comerciales transfronterizas elegibles.
 
 JOObox VAT Manager es un módulo para PrestaShop 8.x y 9.x. Verifica los números de identificación del IVA a través de VIES y puede recalcular el total de los pedidos comerciales transfronterizos elegibles. En multitienda, cada tienda tiene sus propios perfiles y configuraciones de vendedor. El módulo requiere PHP 8.1 de 64 bits o posterior. Utilice una versión de PHP compatible con su versión de PrestaShop.
 

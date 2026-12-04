@@ -1,4 +1,6 @@
-# JOObox VAT Manager – Modul PrestaShop na overovanie IČ DPH vo VIES a B2B objednávky bez DPH
+# Overovanie IČ DPH
+
+Overujte IČ DPH cez VIES a prepočítavajte DPH pri oprávnených cezhraničných nákupoch firiem.
 
 JOObox VAT Manager je modul pre PrestaShop 8.x a 9.x. Overuje IČ DPH cez VIES a pri oprávnených cezhraničných B2B objednávkach prepočíta sumu bez DPH. V multishope má každý obchod vlastné profily predajcov a nastavenia. Modul vyžaduje 64-bitové PHP 8.1 alebo novšie podľa podporovanej verzie vášho PrestaShopu.
 

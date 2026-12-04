@@ -1,4 +1,6 @@
-# JOObox VAT Manager – Modul PrestaShop pro ověření DIČ ve VIES a B2B objednávky bez DPH
+# Ověřování DIČ
+
+Ověřte DIČ prostřednictvím VIES a přepočítejte DPH pro způsobilé přeshraniční obchodní nákupy.
 
 JOObox VAT Manager je modul pro PrestaShop 8.x a 9.x. Ověřuje DIČ ve VIES a u způsobilých přeshraničních B2B objednávek přepočítá částku bez DPH. V multishopu má každý obchod vlastní profily prodejců a nastavení. Modul vyžaduje 64bitové PHP 8.1 nebo novější. Použijte verzi PHP podporovanou vaší verzí PrestaShopu.
 

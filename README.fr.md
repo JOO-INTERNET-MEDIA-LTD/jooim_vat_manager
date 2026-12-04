@@ -1,4 +1,6 @@
-# JOObox VAT Manager – Module PrestaShop de vérification du numéro de TVA dans VIES et de gestion des commandes B2B
+# Vérification du numéro de TVA
+
+Vérifiez les numéros de TVA via VIES et recalculez la TVA pour les achats professionnels transfrontaliers éligibles.
 
 JOObox VAT Manager est un module pour PrestaShop 8.x et 9.x. Il vérifie les numéros de TVA dans VIES et recalcule le total des commandes B2B transfrontalières éligibles. En mode multiboutique, chaque boutique conserve ses propres profils de vendeur et paramètres. Le module nécessite PHP 8.1 ou ultérieur en 64 bits, selon la version prise en charge par votre PrestaShop.
 
