@@ -1,4 +1,6 @@
-# JOObox VAT Manager – Modúl PrestaShop chun uimhreacha CBL a fhíorú in VIES agus orduithe B2B a bhainistiú
+# Fíorú uimhir CBL
+
+Fíoraigh uimhreacha CBL trí VIES agus athríomh CBL do cheannacháin ghnó trasteorann incháilithe.
 
 Is modúl é JOObox VAT Manager do PrestaShop 8.x agus 9.x. Seiceálann sé uimhreacha aitheantais CBL trí VIES agus féadann sé an t-iomlán d’orduithe gnó trasteorann incháilithe a athríomh. In multishop, tá a phróifílí agus a socruithe díoltóra féin ag gach siopa. Éilíonn an modúl PHP 64-giotán 8.1 nó níos déanaí. Úsáid leagan PHP le tacaíocht ó d'eisiúint PrestaShop.
 

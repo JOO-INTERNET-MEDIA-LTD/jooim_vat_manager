@@ -1,4 +1,6 @@
-# JOObox VAT Manager – PrestaShop modul za VIES provjeru PDV broja i B2B narudžbe
+# Provjera PDV broja
+
+Provjerite PDV brojeve putem VIES-a i ponovno izračunajte PDV za prihvatljive prekogranične poslovne kupnje.
 
 JOObox VAT Manager je modul za PrestaShop 8.x i 9.x. Provjerava PDV identifikacijske brojeve putem VIES-a i može ponovno izračunati ukupni iznos za prihvatljive prekogranične poslovne naloge. U multishopu svaka trgovina ima svoje profile prodavača i postavke. Modul zahtijeva 64-bitni PHP 8.1 ili noviji. Upotrijebite PHP verziju koju podržava vaše PrestaShop izdanje.
 

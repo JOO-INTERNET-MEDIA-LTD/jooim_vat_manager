@@ -1,4 +1,6 @@
-# JOObox VAT Manager – Modulu PrestaShop għall-verifika tan-numru tal-VAT fil-VIES u għall-ordnijiet B2B
+# Verifika tan-numru tal-VAT
+
+Ivverifika n-numri tal-VAT permezz tal-VIES u ikkalkula mill-ġdid il-VAT għal xiri kummerċjali transkonfinali eliġibbli.
 
 JOObox VAT Manager huwa modulu għal PrestaShop 8.x u 9.x. Tiċċekkja n-numri ta' identifikazzjoni tal-VAT permezz tal-VIES u tista' terġa' tikkalkula t-total għal ordnijiet kummerċjali transkonfinali eliġibbli. Fil-multishop, kull ħanut għandu l-profili u s-settings tal-bejjiegħ tiegħu stess. Il-modulu jeħtieġ 64-bit PHP 8.1 jew aktar tard. Uża verżjoni PHP appoġġjata mir-rilaxx PrestaShop tiegħek.
 

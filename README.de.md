@@ -1,4 +1,6 @@
-# JOObox VAT Manager – PrestaShop-Modul zur Prüfung der USt-IdNr. in VIES und für B2B-Bestellungen
+# Prüfung der Umsatzsteuer-Identifikationsnummer
+
+Überprüfen Sie die Umsatzsteuer-Identifikationsnummern über VIES und berechnen Sie die Umsatzsteuer für berechtigte grenzüberschreitende Geschäftskäufe neu.
 
 JOObox VAT Manager ist ein Modul für PrestaShop 8.x und 9.x. Es überprüft die Umsatzsteuer-Identifikationsnummern in VIES (MIAS) und kann den Gesamtbetrag für zulässige grenzüberschreitende Geschäftsaufträge neu berechnen. Im Multishop verfügt jeder Shop über eigene Verkäuferprofile und Einstellungen. Das Modul erfordert 64-Bit PHP 8.1 oder höher. Verwenden Sie eine PHP-Version, die von Ihrer PrestaShop-Version unterstützt wird.
 

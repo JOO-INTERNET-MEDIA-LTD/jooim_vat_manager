@@ -505,7 +505,7 @@ namespace {
     $db->executeStatement('INSERT INTO ps_jooim_vat_profile_audit VALUES (?, ?, ?, ?)', [1, 2, 10, '2026-01-01 00:00:00']);
     $store = new ShopProfileStore($db, _DB_PREFIX_);
 
-    Configuration::$values['JOOIM_VAT_GITHUB_RELEASE'] = json_encode(['version' => '1.00.01', 'status' => 'ok', 'checked' => time()]);
+    Configuration::$values['JOOIM_VAT_GITHUB_RELEASE'] = json_encode(['version' => '1.00.02', 'status' => 'ok', 'checked' => time()]);
     $html = $module->getContent();
     check(str_contains($html, 'PrestaShop taxes are disabled for this shop.'), 'The current shop tax blocker appears before activation');
     Configuration::$shopValues[1]['PS_TAX'] = '1';
@@ -534,7 +534,7 @@ namespace {
     check(str_contains($html, 'views/css/portfolio-admin.css?v=')
         && str_contains($html, 'logo.png?v=') && str_contains($html, 'width="64" height="64"'),
         'Shared portfolio stylesheet and module logo are linked');
-    check(str_contains($html, '<div class="jb-update-metadata"><p>Current module version: 1.00.00</p><p>Latest version on GitHub: 1.00.01</p>')
+    check(str_contains($html, '<div class="jb-update-metadata"><p>Current module version: 1.00.01</p><p>Latest version on GitHub: 1.00.02</p>')
         && preg_match('/<p>Last checked: [0-9-]+ [0-9:]+ UTC<\/p>/', $html)
         && str_contains($html, '<p class="jb-update-status" role="status"><strong>')
         && str_contains($html, '<button class="btn btn-default" type="submit">Check now</button>')
@@ -547,11 +547,11 @@ namespace {
         'error' => 'Unable to verify the latest version from GitHub.',
     ] as $status => $text) {
         Configuration::$values['JOOIM_VAT_GITHUB_RELEASE'] = json_encode([
-            'version' => $status === 'ok' || $status === 'missing_assets' ? '1.00.00' : '', 'status' => $status, 'checked' => time(),
+            'version' => $status === 'ok' || $status === 'missing_assets' ? '1.00.01' : '', 'status' => $status, 'checked' => time(),
         ]);
         check(str_contains($module->getContent(), $text), 'Release panel distinguishes ' . $status);
     }
-    Configuration::$values['JOOIM_VAT_GITHUB_RELEASE'] = json_encode(['version' => '1.00.01', 'status' => 'ok', 'checked' => time()]);
+    Configuration::$values['JOOIM_VAT_GITHUB_RELEASE'] = json_encode(['version' => '1.00.02', 'status' => 'ok', 'checked' => time()]);
     check(str_contains($html, 'Legacy &amp; Co') && str_contains($html, 'jooim-vat-table')
         && !str_contains($html, 'Save draft profile'), 'Default view renders an escaped table and preserves the legacy profile');
     $legacy = $store->all(1)[0];

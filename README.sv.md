@@ -1,4 +1,6 @@
-# JOObox VAT Manager – PrestaShop-modul för kontroll av momsnummer i VIES och B2B-beställningar
+# Kontroll av momsregistreringsnummer
+
+Verifiera momsnummer genom VIES och beräkna om moms för kvalificerade gränsöverskridande företagsköp.
 
 JOObox VAT Manager är en modul för PrestaShop 8.x och 9.x. Den kontrollerar momsregistreringsnummer genom VIES och kan räkna om summan för kvalificerade gränsöverskridande affärsorder. I multishop har varje butik sina egna säljarprofiler och inställningar. Modulen kräver 64-bitars PHP 8.1 eller senare. Använd en PHP-version som stöds av din PrestaShop-version.
 

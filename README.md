@@ -1,6 +1,8 @@
-# JOObox VAT Manager for PrestaShop
+# VAT Number Verification
 
-**Community preview · 1.00.00**
+Verify VAT numbers through VIES and recalculate VAT for eligible cross-border business purchases.
+
+**Community preview · 1.00.01**
 
 Targets PrestaShop 8.x from 8.0.0 and PrestaShop 9.x. The module requires 64-bit PHP 8.1 or later. Use a PHP version supported by your PrestaShop release. The EU business checkout is an opt-in community preview. [PrestaShop 8 requirements](https://devdocs.prestashop-project.org/8/basics/installation/system-requirements/) · [PrestaShop 9 requirements](https://devdocs.prestashop-project.org/9/basics/installation/system-requirements/)
 

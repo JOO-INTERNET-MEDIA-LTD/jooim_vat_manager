@@ -1,4 +1,6 @@
-# JOObox VAT Manager – PrestaShop-module voor btw-nummercontrole via VIES en B2B-bestellingen
+# Btw-nummercontrole
+
+Controleer BTW-nummers via VIES en herbereken de BTW voor in aanmerking komende grensoverschrijdende zakelijke aankopen.
 
 JOObox VAT Manager is een module voor PrestaShop 8.x en 9.x. Het controleert btw-identificatienummers via VIES en kan het totaal herberekenen voor in aanmerking komende grensoverschrijdende zakelijke bestellingen. In multishop heeft elke winkel zijn eigen verkopersprofielen en instellingen. De module vereist 64-bit PHP 8.1 of hoger. Gebruik een PHP-versie die wordt ondersteund door uw PrestaShop-release.
 

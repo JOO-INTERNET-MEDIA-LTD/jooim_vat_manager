@@ -1,4 +1,6 @@
-# JOObox VAT Manager – PrestaShopi moodul KMKR-numbri kontrolliks VIESis ja B2B-tellimusteks
+# Käibemaksukohustuslase numbri kontrollimine
+
+Kontrollige käibemaksukohustuslasena numbreid VIES-i kaudu ja arvutage käibemaks ümber abikõlblike piiriüleste ettevõtete ostude puhul.
 
 JOObox VAT Manager on moodul PrestaShop 8.x ja 9.x jaoks. See kontrollib käibemaksukohustuslasena registreerimise numbreid VIES-i kaudu ja saab ümber arvutada kõlblike piiriüleste äritellimuste kogusumma. Multishopis on igal poel oma müüjaprofiilid ja seaded. Moodul nõuab 64-bitist PHP 8.1 või uuemat versiooni. Kasutage PHP versiooni, mida teie PrestaShopi väljalase toetab.
 

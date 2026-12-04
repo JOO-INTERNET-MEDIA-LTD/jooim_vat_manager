@@ -1,4 +1,6 @@
-# JOObox VAT Manager – PrestaShop-eining fyrir VIES-staðfestingu VSK-númers og B2B-pantanir
+# Staðfesting VSK-númers
+
+Staðfestu virðisaukaskattsnúmer í gegnum VIES og endurreiknaðu virðisaukaskatt fyrir gjaldgeng viðskiptakaup yfir landamæri.
 
 JOObox VAT Manager er eining fyrir PrestaShop 8.x og 9.x. Það athugar VSK-auðkennisnúmer í gegnum VIES og getur endurreiknað heildartöluna fyrir gjaldgengar viðskiptapantanir yfir landamæri. Í multishop hefur hver verslun sína eigin seljandasnið og stillingar. Einingin krefst 64-bita PHP 8.1 eða nýrri. Notaðu PHP útgáfu sem studd er af PrestaShop útgáfunni þinni.
 
